@@ -1,5 +1,179 @@
 # ITSM Changelog & Archive History
 
+## Constrained perturbations and reservoir-response controls — 27 November 2026
+
+- **A09.2 initial reconstruction.** The first auxiliary datum fails the original
+  weighted row, including after correcting the compensated source assembly.
+  The actual four-mode residual matrix gives a positive longitudinal pivot
+  and a compatible odd density direction with trace error below 0.00126 in
+  the registered norm. The residual spatial and phase gauges were checked.
+  [Residual matrix and error bound](Theory/Gates/RES-001/RES001_RTAU_DENSITY_RESIDUAL_MATRIX_V1_REPORT_2026-11-27.md).
+- **A09.2 ordinary and quartic test pairs.** The prepared initial slice now
+  has named ordinary and quartic pairs satisfying the original constraint
+  and charge rows. The quartic pairing after subtracting the ordinary plane
+  lies in (0.0614, 0.1123) in the declared normalization. The failed first
+  symbolic check and corrected verification are retained. The moving-lift
+  direct-action versus Ward/Schur comparison is prepared as a two-by-two
+  projected test. The dynamical cross blocks and evolving domain remain open.
+  [Ordinary pair](Theory/Gates/RES-001/RES001_RTAU_DENSITY_SYMPLECTIC_PAIR_V2_REPORT_2026-11-27.md) · [Quartic pair](Theory/Gates/RES-001/RES001_RTAU_CONSTRAINED_FAST_TEST_LIFT_V2_REPORT_2026-11-27.md) ·
+  [Comparison contract](Theory/Gates/RES-001/RES001_RTAU_ORDINARY_QUARTIC_PROJECTED_COMPARISON_V2_CONTRACT_2026-11-27.md).
+- **A16.3/A14 thermal and response controls.** The driven example raises phase
+  coherence from 0.367879 to 0.416862 with positive entropy production. An
+  ordinary gyroscopic oscillator reproduces the result. Matching the
+  target-mode marginal at equilibrium also reproduces the coherence with
+  zero throughput. A separate frequency-response note distinguishes ordinary
+  potential, inertia and gyroscopic terms with the same probe conventions.
+  [Thermal benchmark](Theory/Gates/RES-001/RES001_TWO_MODE_THERMAL_ORDERING_V1_REPORT_2026-11-27.md) · [Ordinary response controls](Theory/Gates/RES-001/RES001_TWO_MODE_RESPONSE_CONTROLS_V1_NOTE_2026-11-27.md).
+- **R4C1 portal probes.** The radial and reservoir lifts satisfy all 22 original
+  linear equations at the registered B1 event on the ell=4 shell. The pure
+  reservoir drive gives a Ward-required matter-density rate source of -5/4
+  per unit drive, with zero immediate coordinate flux-rate increment. A
+  source-free match fails for this probe pair. The reflected zero-reservoir
+  preparation gives zero initial cross blocks. The primary and separate
+  audit pass 43 and 11 checks and both replay byte for byte.
+  [Probe calculation and controls](Theory/Gates/RES-001/RES001_R4C1_PORTAL_PROBE_LIFT_V1_REPORT_2026-11-27.md).
+- The research routes, handoff, dashboard and public site sources now point to
+  these results. The current retained P1/P2 versions remain rc8/rc5. The
+  restored pre-redesign site theme is retained. R-tau remains unadopted.
+  MAT-001 remains blocked, physical susceptibility and the evolving physical
+  window are open, and Rule-9 review remains deferred.
+
+## Approved research-goal continuation plan — 26 November 2026
+
+- Recheck the latest A09.2 handoff/owner and competing route priorities. Keep
+  actual-coefficient, non-symmetry reconstruction ahead of further optional
+  A16 refinements or fits that cannot supply missing matching inputs.
+- Save the [seven-milestone execution plan](Theory/Core/ITSM_A09_EXECUTION_GOAL_V1_2026-11-26.md)
+  and link it from the standing routes/current handoff. Preserve planning-file
+  preimages and scientific holds. This adds no calculation or gate clearance.
+- Native goal launch was rejected because an unfinished `usageLimited` goal
+  already exists. That goal was not falsely completed or reset; execution
+  requires resuming the existing goal in the app. No commit, push, deployment,
+  publication, external dispatch or vault mutation.
+
+## A09.2 constructive projected joint solve and original residuals — 25 November 2026
+
+- Establish the complete initial projected weak-space trace inverse using
+  separate global coefficient maxima, including the negative reference mean.
+  Base contraction <0.358199498 and projected joint contraction <0.002180553;
+  joint weak-source gain <2.652. These broader norms use a more conservative
+  bound than the preceding compatible-data estimate; prior evidence is retained.
+- Construct the convergent static joint Neumann solve with source/field spaces,
+  regularity and explicit truncation/oracle-error budgets. Export auxiliary,
+  three momentum and original I/U1 charge residuals. On rejected auxiliary
+  data, original total current includes -b N Z R_aux; the projected other-sector
+  density is not silently equated with physical compensated density off range.
+- Verify nonzero weighted means, incompatible row controls and an unquotiented
+  global-U1 symmetry tangent. This is not a new healthy propagating mode or
+  an actual source-specific numerical field. A validated actual-coefficient
+  oracle and non-symmetry datum run remain next, followed by physical admission,
+  drift and the full cross pairing. [Owner](Theory/Gates/RES-001/RES001_RTAU_PROJECTED_JOINT_SOLVE_V1_REPORT_2026-11-25.md).
+- Main packages 15/15, 22/22 and 8/8; separate endpoint/range audit 12/12.
+  All four replay byte-identically; source counts 554/557/560/563. Update routes,
+  handoff, dashboard and deferred-review scope. Preserve original evidence and
+  mutable preimages. R-tau UNADOPTED; physical/evolving domain and matching OPEN.
+  No README, paper, live-site, vault, commit or push changes.
+
+## A09.2 compensated operator, weak range and initial feedback — 25 November 2026
+
+- Derive the actual general-planar other-sector canonical operator. Its local
+  compensated clock column vanishes after ordinary Legendre reconstruction;
+  the full momentum-mediated clock feedback remains. Two nonconformal
+  mixed-modulus raw-action controls validate twelve-rate inverses and direct
+  canonical variations. Main 34/34, separate analytic audit 9/9; 541/543 pins.
+  [Operator owner](Theory/Gates/RES-001/RES001_RTAU_OTHER_PLANAR_OPERATOR_V2_REPORT_2026-11-25.md).
+- Derive a weak periodic flux reconstruction controlling the clock gradient
+  by an L2 trace perturbation. Retain the integration constant, weighted
+  clock mean and explicit auxiliary/momentum/charge range conditions.
+  Main 21/21, separate matrix/trigonometric audit 10/10; 542/544 pins.
+  [Range owner](Theory/Gates/RES-001/RES001_RTAU_WEAK_JOINT_RANGE_V2_REPORT_2026-11-25.md).
+- Evaluate actual prepared initial coefficients with the full root uncertainty:
+  feedback q<0.002156 and absorbed trace gain <2.621. This is an initial
+  compatible-range a priori/uniqueness result, not arbitrary-source existence
+  or a future physical-domain theorem. Main 9/9, separate endpoint/rational
+  audit 11/11; 545/547 pins. [Initial-bound owner](Theory/Gates/RES-001/RES001_RTAU_INITIAL_WEAK_FEEDBACK_V1_REPORT_2026-11-25.md).
+- Preserve V1 implementation failures, original files, sidecars and mutable
+  documentation preimages. Update routes, handoff, dashboard and deferred
+  review. Generic/evolving inversion, full cross blocks, physical window and
+  matching remain OPEN. HYP-T3-CEL-01 stays separate. No README, paper,
+  live-site, vault, commit or push changes.
+- Verify all six byte-identical replays and the union of 554 scientific source
+  pins. [Replay checkpoint](Theory/Verification/ITSM_RTAU_THREE_TASK_REPLAY_V1_2026-11-25.md).
+
+## A09.2 corrected-density chart bridge — 25 November 2026
+
+- Convert the total-current trace/clock equations to the actual corrected
+  compensated density w, retaining force, lapse, volume and auxiliary terms.
+  The regulator compensation cancels on the complete auxiliary tangent;
+  its raw clock second derivative cannot be carried unchanged into w feedback.
+- Derive the transported canonical-momentum primitive with both its residual
+  profile and weighted normalization constant. An omission control changes
+  the corrected input even when the primitive derivative remains correct.
+- Reuse the earlier initial compatible-range estimate: stored feedback <0.002129;
+  fixed initial pullback gives clock H2 <2.006 times the sum of the original
+  eight input norms. This is no generic/evolving inverse or admission proof.
+- Main 26/26, separate local audit 13/13, cancellation V2 11/11; exact replays,
+  526/528/534 source pins. Preserve V1's structural polynomial-comparison
+  failure. Update routes, handoff, dashboard and deferred-review dependencies.
+  [Owner](Theory/Gates/RES-001/RES001_RTAU_DENSITY_CHART_BRIDGE_V1_REPORT_2026-11-25.md).
+  Full cross blocks/domain and matching remain OPEN; no commit, push, paper,
+  README, live-site or vault changes.
+
+## A09.2 joint trace/clock reconstruction dependency — 25 November 2026
+
+- Derive the auxiliary metric response and necessary coupled trace/clock
+  current equations. A fixed fast auxiliary perturbation generally requires
+  clock response; the earlier fixed-clock inverse alone does not establish
+  the new joint Schur inverse.
+- Check generic metric variation, weighted periodic inversion with its flux
+  constant, an off-shell mixed-modulus example and block ordering. Main 14/14,
+  separate local audit 9/9; exact replays and 521/522 preserved source pins.
+  These are component checks, not physical tangent or background admission.
+- Keep the actual ordinary lift, full reduced cross blocks, nonlinear domain
+  and matching OPEN. Next bound the joint inverse and compose the corrected
+  density map. [Owner](Theory/Gates/RES-001/RES001_RTAU_JOINT_LIFT_V1_REPORT_2026-11-25.md).
+  Update routes, handoff, dashboard and deferred-review scope. Preserve prior
+  evidence; no README, paper, live-site, vault, commit or push changes.
+
+## A09.2 raw regulator pairing — 24 November 2026
+
+- Derive the general-planar metric/clock regulator mixed functional with
+  actual lapse and volume response, including its auxiliary-Schur correction.
+- Check generic direct-action algebra and a separately implemented jet/Schur
+  calculation, with exact omission-sensitive periodic controls and expression-
+  level dimensions. Main 11/11, audit 11/11, exact replays; 514/517 source pins.
+- Keep the full ordinary lift and reduced cross pairing OPEN; no physical
+  clearance, time-domain theorem or matching input follows. Preserve the V1
+  report; V2 corrects only wording about the fixture's nonzero means.
+- Update routes, dashboard and review dependencies. [Owner](Theory/Gates/RES-001/RES001_RTAU_REGULATOR_MIXED_PAIRING_V2_REPORT_2026-11-24.md).
+  README, papers and live site unchanged. No commit, push or vault mutation.
+
+
+## A09.2 pairing preparation and separate hypothesis — 24 November 2026
+
+- Recheck the local owning report and freeze one ordinary-to-quartic pairing
+  comparison, with direct-action and reduction-based constructions and
+  omission-sensitive controls. New derivation awaits High confirmation.
+- Verify 511 source pins including 497 inherited and exact preparation replay;
+  preserve the V1/V2 checker failures. No new mathematical result or gate closure.
+- Keep HYP-T3-CEL-01 separately Open, with geometry/observable prerequisites;
+  no holographic mechanism or matching input is adopted.
+- Update routes and deferred-review dependencies. [Owning preparation](Theory/Gates/RES-001/RES001_RTAU_ORDINARY_QUARTIC_PAIRING_V1_PREPARATION_2026-11-24.md).
+  README, papers and live site unchanged; no commit or push.
+
+
+## Documentation organization — 24 November 2026
+
+- Move detailed dated research and website updates out of the recovery-branch
+  README into this changelog. Preserve differing checkpoint summaries in the
+  [relocated history](#readme-checkpoint-archive), including evidence links and
+  scientific limitations; avoid duplicating records already present verbatim.
+- Keep the README as project orientation: physical concept, current status,
+  research navigation, draft versions and repository map.
+- Research routes remain the execution handoff. This is documentation editing;
+  no scientific result, paper, live-site change, commit or push is included.
+
+
 
 ## Full website theme rollback — 20 November 2026
 
@@ -2718,3 +2892,323 @@ not override the live fail-closed dashboard.
 
 ## Version 3.x
 - Foundational hypothesis: Challenging the necessity of non-baryonic dark matter through Superfluid Plenum dynamics.
+
+
+<a id="readme-checkpoint-archive"></a>
+## Historical checkpoint summaries relocated from the README
+
+Moved on 24 November 2026. These are dated records, not current execution
+instructions. Their paper versions, next steps, reasoning-setting references
+and goal states describe the original checkpoint. Use [research routes](RESEARCH_ROUTES.md)
+for the current handoff. Summaries already present verbatim above are not duplicated.
+
+## Physical-domain continuation checkpoint — 19 November 2026
+
+The R-tau comparison route now has general-planar gauge/current calculations
+and a bounded initial operator change. A nonlinear test exposed why the
+linear momentum norm alone cannot control a squared-momentum density term.
+Stronger conditional scalar/quartic energy estimates and an exact curvature
+trace identity now identify a more concrete continuation calculation.
+
+The [latest report](Theory/Gates/RES-001/RES001_RTAU_COUPLED_REGULARITY_V2_REPORT_2026-11-19.md) separates those mathematical results from
+the still-open full constrained evolution. Next is the general-planar
+ordinary energy and coupling blocks from the full action, followed by the
+actual higher-regularity remainder and compatible domain. A future time
+interval, physical stability, interactions and identifying matching remain
+unproved. R-tau remains unadopted; G1–G6 incomplete; MAT-001 blocked;
+K_Q not derived; V not computed; independent review deferred.
+
+## Condensate state and causal-history checkpoint — 19 November 2026
+
+The conditional R4C1/B1 calculation now has a controlled state/history
+description. Hidden condensate motion changes pressure even when the smaller
+retained state initially agrees. Actual two-time kernels and an independently
+advanced Volterra history law reproduce the full registered response for five
+modes through t=0.05. The eight retained values carry four memory integrals;
+this is a computational equivalence, not a memory-free or new-force claim.
+
+The [latest owner](Theory/Gates/RES-001/RES001_A16_VOLTERRA_EVOLUTION_V2_REPORT_2026-11-19.md) records 66/66 calculation controls and 148/148
+separate exact-integer/rational audit controls, byte-identical replay and 779
+preserved source hashes. The [checkpoint evidence map](Theory/Verification/ITSM_RESEARCH_CHECKPOINT_2026-11-19.md)
+records the full 14–19 November sequence, including earlier failures and
+corrections. These checks are not independent peer review or physical clearance.
+
+The [standing routes](RESEARCH_ROUTES.md) retain the main physical-domain and
+matching priorities. The separate R-tau route remains unadopted and its actual
+evolving domain is open. G1–G6 remain incomplete; MAT-001 is blocked, K_Q is
+not derived and V is not computed. Rule-9 review remains deferred.
+
+## Current research checkpoint — 13 November 2026
+
+The [research routes](RESEARCH_ROUTES.md) collect the current priorities,
+older unfinished pathways and their owning evidence. The next A09.1 task
+is the differentiated free-source and physical-map composition, with
+[408 verified preparation inputs](Theory/Gates/RES-001/RES001_RTAU_FREE_SOURCE_COMPOSITION_V1_PREPARATION_2026-11-13.md).
+
+- **Initial constraints have stronger control.** The differentiated
+  compensated trace equation agrees with the direct metric rate on exact
+  compatible initial jets. Material-velocity, normalized momentum-lift and
+  local-current drifts now compose in an initial weak operator estimate.
+  The [13 November result](Theory/Gates/RES-001/RES001_RTAU_LOCAL_TRACE_DRIFT_V3_REPORT_2026-11-13.md)
+  retains the moving trace shape, lapse flux, measure and certified shift
+  jets. Its conservative bound leaves useful evolution accuracy unresolved.
+- **Corrections are preserved.** The rho/Sigma reconstruction repair and
+  later interval and omitted-jet failures have separate owning records.
+  Held attempts remain distinct from the verified replacement versions.
+- **SPARC convergence work remains conditional.** The
+  [saved-chain audit](Theory/Gates/STAT-001/SPARC_18_CHAIN_DIAGNOSTIC_V1_REPORT_2026-11-09.md)
+  diagnoses the 18 unresolved cases. The existing 157/175 diagnostic total
+  still applies to the empirical comparator.
+
+R-tau remains an unadopted comparison action. A09.1, the coupled energy and
+evolving domain remain incomplete. MAT-001 is BLOCKED, K_Q NOT_DERIVED and
+V NOT_COMPUTED. Independent Rule-9 review remains DEFERRED. The research
+continuation has High confirmed on 13 November; the route handoff records
+the remaining source-composition work.
+
+### Preserved 4 November research checkpoint
+
+The [4 November evidence map](Theory/Verification/ITSM_RESEARCH_CHECKPOINT_2026-11-04.md)
+records the research and SPARC work since the last delivered recovery
+checkpoint. The main advance is better mathematical control of a candidate's
+coupled perturbations, with a separate observational comparator now sampled:
+
+- **Density forcing is controlled initially:** an action-derived change of
+  variables retains density in L2 and supplies its complete initial source
+  estimate, including force, regulator, mean and gauge terms.
+- **The prepared R-tau principal calculation retains every direction:** a
+  positive ordinary-sector principal energy now includes both zero-speed
+  modes. The coupled calculation retains all 20 ordinary/force directions;
+  its periodic variable-coefficient change preserves means without a Fourier
+  cutoff. These results concern the initial principal operator, not the full
+  evolving system. R-tau remains an unadopted comparison action.
+- **Full-SPARC conditional MCMC is recorded:** all 175 galaxies were sampled
+  with distance, inclination and stellar mass-to-light nuisance parameters.
+  Targeted continuation brought convergence diagnostics to **157/175**;
+  **18 remain unresolved**. This uses a fixed empirical simple-nu comparator,
+  not an action-derived ITSM force prediction or a model-preference test.
+- **An unsuitable norm was rejected:** weakening density alone creates a
+  defective zero-speed principal control. That adverse result is preserved;
+  the stronger density calculation does not erase it.
+
+**Next physical question:** can the full actual generator, moving constraints
+and time-dependent energy be controlled on a preserved background domain?
+The [coupled-energy contract](Theory/Gates/RES-001/RES001_RTAU_PREPARED_COUPLED_ENERGY_V1_CONTRACT_2026-11-04.md)
+remains open. The goal is currently **paused by the operator** for assessment.
+No new finite-time theorem, healthy interaction window, microscopic matching,
+numerical acceleration prediction or canonical promotion follows yet.
+
+The checkpoint preserves original inputs, failed attempts and independent
+review debt. Paper versions are unchanged; no website deployment or paper
+submission is part of this documentation update.
+
+### Preserved 1 November research checkpoint
+
+The [new checkpoint and evidence map](Theory/Verification/ITSM_RESEARCH_CHECKPOINT_2026-11-01.md)
+record work since recovery commit `57d4f302` on 30 October. The main advance
+is a more complete connection between the action, initial constraints and
+the density/current evolution equations:
+
+- **Repair choices have been tested:** the additional alignment restriction
+  is not preserved by the original coupled dynamics. Two explicit,
+  unadopted action variants were compared. The whole-frame clock restriction
+  (F-tau) fails a high-frequency gradient test on the homogeneous control;
+  the regulator-only clock variant (R-tau) supports further investigation.
+- **R-tau has stronger bounded results:** a physical mixed-regularity linear
+  estimate exists on the separate homogeneous control through `t=0.05`.
+  A nontrivial periodic initial slice also has a constraint-existence
+  certificate. Neither result establishes nonlinear evolution of the
+  spatially varying prepared background.
+- **The prepared calculation now retains the coupled density map:** the
+  compatible periodic inverse, weak symplectic chart, auxiliary and gauge
+  rows, clock current and canonical density-time variation have been
+  calculated in their stated scopes. Local integration checks preserve
+  charge/constraint terms, coordinate drift and known off-constraint defects.
+
+**Next physical question:** does this actual variable-coefficient system
+admit a controlled physical norm and evolving compatible domain? The
+[next contract](Theory/Gates/RES-001/RES001_R4C1_RTAU_PHYSICAL_NORM_V1_CONTRACT_2026-11-01.md)
+retains the zero-speed and quartic sectors; its hard derivation awaits the
+operator's High-setting confirmation. R-tau remains an unadopted comparator.
+Matching, interactions, a physical validity window and canonical gates
+remain open; these checks do not produce a numerical acceleration prediction.
+
+P1 remains `0.2.0-rc7`, P2 `0.2.0-rc4`, Thermodynamics
+`0.7.1-conditional-draft`; the R4C1 draft is now `0.1.2-conditional-draft`
+after a [solo-author declaration correction](papers/R4C1-Covariant-Exchange-Model/REVISION_NOTES_v0.1.2.md).
+Its scientific body and earlier version remain preserved. No paper is newly
+submitted or cleared, and this Git checkpoint does not deploy the website.
+
+### Preserved 30 October research checkpoint
+
+The [30 October checkpoint and complete evidence map](Theory/Verification/ITSM_RESEARCH_CHECKPOINT_2026-10-30.md)
+collect the work since the last pushed recovery revision on 21 October.
+The main advance is a clearer separation between a calculation that can now
+be evolved reliably and the physical-domain questions it does not answer:
+
+- **Controlled coupled linear evolution:** on the existing homogeneous B1
+  background, the [full twenty-component propagator](Theory/Gates/RES-001/RES001_R4C1_B1_PROPAGATOR_V1_REPORT_2026-10-29.md)
+  has certified continuous error bounds on $0\le t\le0.05$ for comoving
+  controls $k=1,7,40$. It retains all ten reduced fields, fast modes, changing
+  coefficients and the action-derived matter/constraint reconstruction.
+- **A substantive physical limitation:** the [alignment-domain diagnostic](Theory/Gates/RES-001/RES001_R4C1_B1_ALIGNMENT_DOMAIN_V1_REPORT_2026-10-29.md)
+  finds a negative reduced kinetic direction on dust-clock slices of nearby
+  charge-preserving tilted data. This obstructs an unrestricted healthy
+  neighbourhood allowing those tilts. It does not invalidate the aligned
+  linear result or establish a foliation-independent, all-ITSM no-go.
+- **The registered nodal state remains open:** quartic initial extensions,
+  complete Euler/Jacobi and matter-current calculations are now recorded.
+  Cusp, auxiliary-pole, principal-characteristic and interface tests reject
+  specified regularity/domain shortcuts. No full on-shell weak evolution of
+  that preparation has been established; failed and corrected attempts remain.
+- **Alternative architecture and matching:** the [P0-B comparison](Theory/Core/ITSM_FORCE_ARCHITECTURE_COMPARISON_V1_REPORT_2026-10-23.md)
+  adds conditional local-gravity restrictions, not a replacement physical
+  winner. The [matching-input screen](Theory/Gates/MAT-001/MAT001_NEXT_STAGE_INPUT_SCREEN_V1_2026-10-27.md)
+  still finds no identifying matter-residue/nonlinear-force inputs.
+
+**Direction:** test an action-justified restricted Cauchy/low-energy domain
+before further derivative hierarchies or observational fits. If that requires
+an added restriction, cutoff or parent, make an explicit research decision.
+The [saved goal reassessment](Theory/Core/ITSM_GOAL_DIRECTION_REASSESSMENT_2026-10-30.md)
+preserves G1–G6 and recommends changing their immediate priority. The native
+goal is paused at the operator's request for this documentation/commit checkpoint.
+
+P1 remains `0.2.0-rc7`, P2 `0.2.0-rc4`, Thermodynamics
+`0.7.1-conditional-draft`, and R4C1 `0.1.1-conditional-draft`.
+The [release decisions](papers/Selective-Publishing-Plan/ITSM_P1_P2_RELEASE_DECISIONS_V1_2026-10-27.md)
+remain separate from research closure. No paper is newly submitted or cleared.
+All canonical holds in the dashboard above remain.
+
+### Preserved 21 October research checkpoint
+
+The [21 October checkpoint and evidence map](Theory/Verification/ITSM_RESEARCH_CHECKPOINT_2026-10-21.md)
+preserve the research since 18 October, including negative results, execution
+failures and unfinished spectrum calculations. The main new result is a
+**first-order compatibility check for perturbations on a changing background**:
+the [material-seed calculation](Theory/Gates/RES-001/RES001_R4C1_MATERIAL_SEED_FEASIBILITY_V1_REPORT_2026-10-21.md)
+retains both terms and finds that the changing constraint operator cancels the
+previously nonzero frozen forcing for the declared amplitude-momentum seeds.
+Its 453/453 local checks and exact replay support that bounded identity; they
+do not establish a physical evolving solution.
+
+The preceding [canonical-seed result](Theory/Gates/RES-001/RES001_R4C1_CANONICAL_SEED_ADMISSION_V1_REPORT_2026-10-21.md)
+remains true: these seeds belong to the declared frozen operator domain but
+not its squared domain. That frozen warning is not a proof of failed
+time-dependent evolution. The new [weak-generator construction](Theory/Gates/RES-001/RES001_R4C1_WEAK_GENERATOR_REALIZATION_V2_REPORT_2026-10-21.md)
+and two-node domain results supply further conditional mathematical structure,
+not a positive physical energy or a complete Cauchy theory.
+
+**Next physical question:** can the exact implicit initial data satisfy the
+higher/rank-changing constraints and support controlled short-time coupled
+background and perturbation evolution? Existing energy and weak-source warnings
+remain binding. Stage 2 is `INCOMPLETE`, Stage 3 `NOT_ENTERED`, and both
+identifying matter-residue and nonlinear-force matching inputs remain absent.
+No physical family, numerical acceleration prediction or publication is cleared.
+
+### Preserved 18 October initial-constraint and paper checkpoint
+
+The [18 October checkpoint and evidence map](Theory/Verification/ITSM_RESEARCH_CHECKPOINT_2026-10-18.md)
+record the latest initial-constraint work and P1 revision. The
+[finite-tilt checkpoint](Theory/Verification/ITSM_FINITE_TILT_CHECKPOINT_2026-10-17.md) and
+[earlier 17 October checkpoint](Theory/Verification/ITSM_RESEARCH_CHECKPOINT_2026-10-17.md)
+preserve the preceding canonical, cubic-response and paper revisions. These are bounded
+mathematical advances, not a physical viability verdict:
+
+- **Known initial constraints now have a certified construction:** the
+  [initial-surface report](Theory/Gates/RES-001/RES001_R4C1_INITIAL_ADMISSION_V1_REPORT_2026-10-18.md)
+  establishes a unique mean-expansion root, both global charges and positive
+  local dust density for all nine registered family/parameter cases and the
+  continuous amplitude range $|e|\leq1/500$ on the declared planar initial slice.
+  The 217/217 local checks do not establish full initial-data admission:
+  higher/rank-changing consistency, acceleration compatibility and evolution
+  remain open. The first CLI replay failure is preserved; a separately
+  instrumented fresh replay matched all eight original payload/sidecar files.
+- **Wave nodes are tested without dividing through zero tilt:** the
+  [regulator-node report](Theory/Gates/RES-001/RES001_R4C1_REGULATOR_NODE_V1_REPORT_2026-10-17.md)
+  supplies necessary alignment/transport conditions and retains all 72 archived
+  full-response events. The [exact initial system](Theory/Gates/RES-001/RES001_R4C1_INITIAL_CONSTRAINT_V1_REPORT_2026-10-18.md)
+  retains the local lapse flux and a controlled shift inverse. These are
+  constraint results, not a proof of persistence or physical stability.
+- **Finite-tilt canonical formulas are now explicit:** the
+  [owning report](Theory/Gates/RES-001/RES001_R4C1_FINITE_TILT_CANONICAL_V2_REPORT_2026-10-17.md)
+  supplies the coupled lapse and shift constraints, including the local
+  lapse-gradient flux. Its 204/204 checks and a separate 397/397 backend
+  comparison have recorded exact replays. Periodic planar bracket controls
+  are not an arbitrary-three-dimensional constraint-closure proof.
+- **The regular inverse has a real boundary:** the
+  [complete velocity-map audit](Theory/Gates/RES-001/RES001_R4C1_FINITE_TILT_CONSTRAINT_V1_REPORT_2026-10-17.md)
+  passes 243/243 local checks but does not classify physical modes. Alignment
+  points of the registered wave lie outside the regular inverse. The new
+  node and initial-surface results above do not yet resolve full admission or
+  evolution through them. The original canonical V1 failure is retained unchanged.
+
+- **Cubic fields are now summable in the registered calculation:** the
+  [source-aware estimate](Theory/Gates/RES-001/RES001_R4C1_CUSP3_SOURCE_AWARE_WINDOW_V1_REPORT_2026-10-17.md)
+  improves the sufficient weighted Fourier bound from $O(|m|^{-1})$ to
+  $O(|m|^{-3})$. All 22 reconstructed field series are absolutely summable
+  at this perturbative order across the nine registered family/parameter
+  cases. All 336 checks and the complete summary reproduced exactly using
+  the restartable replay companion. This is not a full nonlinear solution,
+  useful physical accuracy, a physical cutoff or healthy GR recovery.
+- **Constraint and energy warnings remain explicit:** the three-family
+  [finite-wavenumber analysis](Theory/Gates/RES-001/RES001_R4C1_THREE_FAMILY_FINITE_K_V3_REPORT_2026-10-16.md)
+  retains the defective zero-speed branch and negative instantaneous
+  dust-clock energy direction. A positive homogeneous block in a separately
+  fixed two-charge ensemble does not remove those nonzero-mode findings.
+- **Topology supplies an interface, not a coefficient:** the
+  [compact-torus control](Analysis/MasterTests/COMPACT_T3_CONTROL/REPORT_2026-10-14.md)
+  checks mode geometry and normalization, while showing why those alone do
+  not identify the physical matter response or force coefficient.
+
+The next substantive boundary is acceleration/higher-constraint compatibility
+and persistence of the candidate data, followed by the physical reduction and
+validity-domain assessment of the unchanged action. Stage 2 is
+incomplete; numerical Stage 3 has not been entered. Matter-residue and
+nonlinear-force matching inputs are still missing. Earlier failed proof
+constructions and their original receipts are retained, not relabelled.
+
+P1's current review candidate is
+[`v0.2.0-rc7`](papers/P1-Scale-Matching-Reconstruction/README.md), and P2's is
+[`v0.2.0-rc4`](papers/P2-Rectangular-T3-Casimir/README.md). Their revisions and
+preserved earlier packages are documented; author verification and applicable
+independent review remain pending. P2's sensitivity receipt remains 18/19
+`FAIL`. No submission or publication readiness is implied.
+
+### Preserved 13 October checkpoint
+
+The [checkpoint and exact-byte evidence map](Theory/Verification/ITSM_RESEARCH_CHECKPOINT_2026-10-13.md)
+collect the previously uncommitted research and paper-preparation work.
+The physical progress and its limits are separate:
+
+- **Bounded dust calculation complete:** the [Stage-1 acceptance report](Theory/Gates/RES-001/RES001_R4C1_G3N5_DUST_STAGE1_ACCEPTANCE_REPORT_2026-10-12.md)
+  consolidates the evolving slow/complement split, finite-wavenumber correction,
+  retained fast forcing, operator-order result and certified error control for
+  the five registered modes on $0\leq t\leq0.05$. This is the linear rotating
+  B1 prepared-data calculation, not physical/canonical dust closure.
+- **Physical-domain decision still open:** the [same-action GR-family survey](Theory/Gates/RES-001/RES001_R4C1_GR_FAMILY_SURVEY_REPORT_2026-10-11.md)
+  and subsequent coupled response work retain all three diagnostic families.
+  The [quadratic fixed-charge comparison](Theory/Gates/RES-001/RES001_R4C1_FIXED_CHARGE_RETARDED_V3_REPORT_2026-10-13.md)
+  does not remove the registered cubic timing warning. No family has physical
+  GO; complete physical energy/constraint admission, nonlinear error control,
+  a frequency/momentum window and justified GR recovery remain required.
+- **Matching mechanisms screened, not identified:** [RM1](Theory/Gates/MAT-001/MAT001_RM1_RADIAL_MASS_SCREEN_REPORT_2026-10-13.md)
+  rejects the tested radial portal as a nonzero soft static phase source;
+  [ST1](Theory/Gates/MAT-001/MAT001_ST1_INDUCED_SCALE_SCREEN_REPORT_2026-10-13.md)
+  supplies a parameterized static source with an unfixed physical kinetic ratio;
+  [ST2](Theory/Gates/MAT-001/MAT001_ST2_HEAVY_THRESHOLD_SCREEN_REPORT_2026-10-13.md)
+  computes a finite heavy-field threshold but leaves renormalized inputs and
+  the physical background open. These separate controls do not select a new
+  canonical parent or determine numerical $K_Q$, $V$, $C_\chi$ or $a_0$.
+
+Stage 2 remains incomplete under the approved unchanged-action continuation;
+Stage 3 has not been entered. The earlier negative homogeneous canonical
+direction and different-ensemble positive control remain unchanged in the
+[11 October report](Theory/Gates/RES-001/RES001_R4C1_G3N5_MEAN_MODE_ENERGY_REPORT_2026-10-11.md).
+The [dated recovery evidence guide](docs/ITSM_RECOVERY_EVIDENCE_GUIDE.md) preserves
+that snapshot rather than replacing its failures with later successes.
+
+The 13 October checkpoint retains P1/P2 `v0.2.0-rc3`, Thermodynamics `v0.7.1-conditional-draft` and R4C1
+`v0.1.1-conditional-draft` are retained with their preparation/review records.
+The [local P1/P2 critique](papers/ReleasePackages/2026-10-09/P1_P2_LOCAL_REFEREE_REVIEW_AND_GROK_RECONCILIATION_2026-10-09.md)
+still requires targeted revisions and author decisions. These are drafts and
+release candidates, not independent peer-review clearance or publication readiness.

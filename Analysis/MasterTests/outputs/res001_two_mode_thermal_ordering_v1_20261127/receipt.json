@@ -1,0 +1,542 @@
+{
+  "Rule9_cleared": false,
+  "checks": [
+    {
+      "name": "exact_stationary_covariance",
+      "passed": true
+    },
+    {
+      "name": "exact_ordinary_canonical_drift_equivalence",
+      "passed": true
+    },
+    {
+      "name": "exact_canonical_noise_equivalence",
+      "passed": true
+    },
+    {
+      "name": "deterministic_energy_identity",
+      "passed": true
+    },
+    {
+      "name": "gyroscopic_channel_has_zero_power",
+      "passed": true
+    },
+    {
+      "name": "trace_contraction_matches_two_baths",
+      "passed": true
+    },
+    {
+      "name": "exact_steady_energy_current_balance",
+      "passed": true
+    },
+    {
+      "name": "exact_steady_positive_entropy_formula",
+      "passed": true
+    },
+    {
+      "name": "equal_temperature_stationary_Gibbs",
+      "passed": true
+    },
+    {
+      "name": "driven_Hurwitz_and_positive_stationarity",
+      "passed": true
+    },
+    {
+      "name": "driven_independent_steady_Lyapunov",
+      "passed": true
+    },
+    {
+      "name": "driven_ordinary_and_ledger_crosschecks",
+      "passed": true
+    },
+    {
+      "name": "driven_sampled_entropy_nonnegative",
+      "passed": true
+    },
+    {
+      "name": "reversed_bath_entropy_sign_rejected",
+      "passed": true
+    },
+    {
+      "name": "channel_off_Hurwitz_and_positive_stationarity",
+      "passed": true
+    },
+    {
+      "name": "channel_off_independent_steady_Lyapunov",
+      "passed": true
+    },
+    {
+      "name": "channel_off_ordinary_and_ledger_crosschecks",
+      "passed": true
+    },
+    {
+      "name": "channel_off_sampled_entropy_nonnegative",
+      "passed": true
+    },
+    {
+      "name": "equal_temperature_Hurwitz_and_positive_stationarity",
+      "passed": true
+    },
+    {
+      "name": "equal_temperature_independent_steady_Lyapunov",
+      "passed": true
+    },
+    {
+      "name": "equal_temperature_ordinary_and_ledger_crosschecks",
+      "passed": true
+    },
+    {
+      "name": "equal_temperature_sampled_entropy_nonnegative",
+      "passed": true
+    },
+    {
+      "name": "unmatched_bath_noise_rejected_by_equilibrium_Gibbs",
+      "passed": true
+    },
+    {
+      "name": "steady_control_heats_and_entropy_exact",
+      "passed": true
+    },
+    {
+      "name": "driven_target_coherence_increases_over_channel_off",
+      "passed": true
+    },
+    {
+      "name": "immutable_sources_and_sidecars",
+      "passed": true
+    }
+  ],
+  "continuous_entropy_production": "NONNEGATIVE_BY_GAUSSIAN_DISSIPATIVE_SQUARE",
+  "details": {
+    "channel_off": {
+      "max_errors_covariance_heat_energy_energy_rate_entropy_rate": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stationary_covariance": [
+        [
+          0.5,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "stationary_entropy_production_rate": -0.0,
+      "stationary_heat_rates_into_system": [
+        0.0,
+        0.0
+      ],
+      "stationary_phase_coherence": 0.367879441171,
+      "transients": [
+        {
+          "bath_entropy_change": -0.0,
+          "cumulative_heat_into_system": [
+            0.0,
+            0.0
+          ],
+          "heat_rates_into_system": [
+            0.0,
+            0.0
+          ],
+          "mean_system_energy": 3.0,
+          "mechanical_work_in_registered_interval": 0,
+          "phase_coherence": 0.367879441171,
+          "system_entropy_change": 0.0,
+          "target_phase_variance": 0.5,
+          "time": 0,
+          "total_entropy_change": 0.0,
+          "total_entropy_production_rate": 0.0
+        },
+        {
+          "bath_entropy_change": -0.0,
+          "cumulative_heat_into_system": [
+            0.0,
+            0.0
+          ],
+          "heat_rates_into_system": [
+            0.0,
+            0.0
+          ],
+          "mean_system_energy": 3.0,
+          "mechanical_work_in_registered_interval": 0,
+          "phase_coherence": 0.367879441171,
+          "system_entropy_change": 0.0,
+          "target_phase_variance": 0.5,
+          "time": 1,
+          "total_entropy_change": 0.0,
+          "total_entropy_production_rate": 0.0
+        },
+        {
+          "bath_entropy_change": -0.0,
+          "cumulative_heat_into_system": [
+            0.0,
+            0.0
+          ],
+          "heat_rates_into_system": [
+            0.0,
+            0.0
+          ],
+          "mean_system_energy": 3.0,
+          "mechanical_work_in_registered_interval": 0,
+          "phase_coherence": 0.367879441171,
+          "system_entropy_change": 0.0,
+          "target_phase_variance": 0.5,
+          "time": 2,
+          "total_entropy_change": 0.0,
+          "total_entropy_production_rate": 0.0
+        },
+        {
+          "bath_entropy_change": -0.0,
+          "cumulative_heat_into_system": [
+            0.0,
+            0.0
+          ],
+          "heat_rates_into_system": [
+            0.0,
+            0.0
+          ],
+          "mean_system_energy": 3.0,
+          "mechanical_work_in_registered_interval": 0,
+          "phase_coherence": 0.367879441171,
+          "system_entropy_change": 0.0,
+          "target_phase_variance": 0.5,
+          "time": 5,
+          "total_entropy_change": 0.0,
+          "total_entropy_production_rate": 0.0
+        },
+        {
+          "bath_entropy_change": -0.0,
+          "cumulative_heat_into_system": [
+            0.0,
+            0.0
+          ],
+          "heat_rates_into_system": [
+            0.0,
+            0.0
+          ],
+          "mean_system_energy": 3.0,
+          "mechanical_work_in_registered_interval": 0,
+          "phase_coherence": 0.367879441171,
+          "system_entropy_change": 0.0,
+          "target_phase_variance": 0.5,
+          "time": 10,
+          "total_entropy_change": 0.0,
+          "total_entropy_production_rate": 0.0
+        }
+      ]
+    },
+    "driven": {
+      "max_errors_covariance_heat_energy_energy_rate_entropy_rate": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stationary_covariance": [
+        [
+          0.4375,
+          -0.0625,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0625,
+          0.3125,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.75,
+          -0.25
+        ],
+        [
+          0.0,
+          0.0,
+          -0.25,
+          1.25
+        ]
+      ],
+      "stationary_entropy_production_rate": 0.125,
+      "stationary_heat_rates_into_system": [
+        0.25,
+        -0.25
+      ],
+      "stationary_phase_coherence": 0.416862019679,
+      "transients": [
+        {
+          "bath_entropy_change": -0.0,
+          "cumulative_heat_into_system": [
+            0.0,
+            0.0
+          ],
+          "heat_rates_into_system": [
+            0.0,
+            0.0
+          ],
+          "mean_system_energy": 3.0,
+          "mechanical_work_in_registered_interval": 0,
+          "phase_coherence": 0.367879441171,
+          "system_entropy_change": 0.0,
+          "target_phase_variance": 0.5,
+          "time": 0,
+          "total_entropy_change": 0.0,
+          "total_entropy_production_rate": 0.0
+        },
+        {
+          "bath_entropy_change": 0.031450306466,
+          "cumulative_heat_into_system": [
+            0.062900612931,
+            -0.062900612931
+          ],
+          "heat_rates_into_system": [
+            0.090136132876,
+            -0.090136132876
+          ],
+          "mean_system_energy": 3.0,
+          "mechanical_work_in_registered_interval": 0,
+          "phase_coherence": 0.397926208148,
+          "system_entropy_change": 0.018902641458,
+          "target_phase_variance": 0.460744348775,
+          "time": 1,
+          "total_entropy_change": 0.050352947923,
+          "total_entropy_production_rate": 0.069030803022
+        },
+        {
+          "bath_entropy_change": 0.12000129711,
+          "cumulative_heat_into_system": [
+            0.24000259422,
+            -0.24000259422
+          ],
+          "heat_rates_into_system": [
+            0.243693506245,
+            -0.243693506245
+          ],
+          "mean_system_energy": 3.0,
+          "mechanical_work_in_registered_interval": 0,
+          "phase_coherence": 0.408135182979,
+          "system_entropy_change": 0.042678752328,
+          "target_phase_variance": 0.448078414312,
+          "time": 2,
+          "total_entropy_change": 0.162680049438,
+          "total_entropy_production_rate": 0.142362700608
+        },
+        {
+          "bath_entropy_change": 0.500233326523,
+          "cumulative_heat_into_system": [
+            1.000466653046,
+            -1.000466653046
+          ],
+          "heat_rates_into_system": [
+            0.250145614492,
+            -0.250145614492
+          ],
+          "mean_system_energy": 3.0,
+          "mechanical_work_in_registered_interval": 0,
+          "phase_coherence": 0.417442528449,
+          "system_entropy_change": 0.061527181166,
+          "target_phase_variance": 0.436804200288,
+          "time": 5,
+          "total_entropy_change": 0.561760507689,
+          "total_entropy_production_rate": 0.124332042879
+        },
+        {
+          "bath_entropy_change": 1.124990942594,
+          "cumulative_heat_into_system": [
+            2.249981885189,
+            -2.249981885189
+          ],
+          "heat_rates_into_system": [
+            0.250029715324,
+            -0.250029715324
+          ],
+          "mean_system_energy": 3.0,
+          "mechanical_work_in_registered_interval": 0,
+          "phase_coherence": 0.416864157104,
+          "system_entropy_change": 0.060625500318,
+          "target_phase_variance": 0.437497436298,
+          "time": 10,
+          "total_entropy_change": 1.185616442913,
+          "total_entropy_production_rate": 0.125007047334
+        }
+      ]
+    },
+    "equal_temperature": {
+      "max_errors_covariance_heat_energy_energy_rate_entropy_rate": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stationary_covariance": [
+        [
+          0.25,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "stationary_entropy_production_rate": -0.0,
+      "stationary_heat_rates_into_system": [
+        0.0,
+        0.0
+      ],
+      "stationary_phase_coherence": 0.606530659713,
+      "transients": [
+        {
+          "bath_entropy_change": -0.0,
+          "cumulative_heat_into_system": [
+            0.0,
+            0.0
+          ],
+          "heat_rates_into_system": [
+            0.0,
+            0.0
+          ],
+          "mean_system_energy": 2.0,
+          "mechanical_work_in_registered_interval": 0,
+          "phase_coherence": 0.606530659713,
+          "system_entropy_change": 0.0,
+          "target_phase_variance": 0.25,
+          "time": 0,
+          "total_entropy_change": 0.0,
+          "total_entropy_production_rate": 0.0
+        },
+        {
+          "bath_entropy_change": -0.0,
+          "cumulative_heat_into_system": [
+            0.0,
+            0.0
+          ],
+          "heat_rates_into_system": [
+            0.0,
+            0.0
+          ],
+          "mean_system_energy": 2.0,
+          "mechanical_work_in_registered_interval": 0,
+          "phase_coherence": 0.606530659713,
+          "system_entropy_change": 0.0,
+          "target_phase_variance": 0.25,
+          "time": 1,
+          "total_entropy_change": 0.0,
+          "total_entropy_production_rate": 0.0
+        },
+        {
+          "bath_entropy_change": -0.0,
+          "cumulative_heat_into_system": [
+            0.0,
+            0.0
+          ],
+          "heat_rates_into_system": [
+            0.0,
+            0.0
+          ],
+          "mean_system_energy": 2.0,
+          "mechanical_work_in_registered_interval": 0,
+          "phase_coherence": 0.606530659713,
+          "system_entropy_change": 0.0,
+          "target_phase_variance": 0.25,
+          "time": 2,
+          "total_entropy_change": 0.0,
+          "total_entropy_production_rate": 0.0
+        },
+        {
+          "bath_entropy_change": -0.0,
+          "cumulative_heat_into_system": [
+            0.0,
+            0.0
+          ],
+          "heat_rates_into_system": [
+            0.0,
+            0.0
+          ],
+          "mean_system_energy": 2.0,
+          "mechanical_work_in_registered_interval": 0,
+          "phase_coherence": 0.606530659713,
+          "system_entropy_change": 0.0,
+          "target_phase_variance": 0.25,
+          "time": 5,
+          "total_entropy_change": 0.0,
+          "total_entropy_production_rate": 0.0
+        },
+        {
+          "bath_entropy_change": -0.0,
+          "cumulative_heat_into_system": [
+            0.0,
+            0.0
+          ],
+          "heat_rates_into_system": [
+            0.0,
+            0.0
+          ],
+          "mean_system_energy": 2.0,
+          "mechanical_work_in_registered_interval": 0,
+          "phase_coherence": 0.606530659713,
+          "system_entropy_change": 0.0,
+          "target_phase_variance": 0.25,
+          "time": 10,
+          "total_entropy_change": 0.0,
+          "total_entropy_production_rate": 0.0
+        }
+      ]
+    }
+  },
+  "gate_effect": "NONE",
+  "kind": "RES001_TWO_MODE_THERMAL_ORDERING_V1",
+  "microscopic_exchange": "OPEN",
+  "ordinary_control_reproduces_candidate": true,
+  "physics_pass": false,
+  "review_status": "DEFERRED",
+  "scope": "CLASSICAL_TWO_MODE_FIXED_BATHS_REFERENCE_ONLY",
+  "source_pins": {
+    "Analysis/MasterTests/res001_two_mode_thermal_ordering_v1.py": "08616641277768ba718988fae15af8dc7407801064398fa7312c9a6993a23064",
+    "GEMINI.md": "5b23de4b87b910da85beba6aab0e71abcd23dab20586ef5c2957e8dea7c6fb12",
+    "Theory/Core/ITSM_CORE_IDENTITY_BRIEFING.md": "d6195c4e4472c5473e43246e583dbb3f648bdf5a47740d44845fb9cc854250fa",
+    "Theory/Core/ITSM_FOUNDING_SYNTROPY_MOTIVATION_2026-11-05.md": "32f3dc21ffa5fe80c5c750e90223d6c8a571635a45d358db46d16c792ce8e287",
+    "Theory/Gates/RES-001/RES001_A16_VOLTERRA_EVOLUTION_V2_REPORT_2026-11-19.md": "0ee09ac4b71de5b7c31167697e043f52c20ab2bfb7be6a645a6a005e8a8d3d19",
+    "Theory/Gates/RES-001/RES001_TWO_MODE_THERMAL_ORDERING_V1_SPEC_2026-11-27.md": "6be611b10c9ef05738ddc17576a3806b85a8c9267d357db9ce436c5746b99da0",
+    "papers/Syntropic-Thermodynamics/ITSM_Covariant_Entropy_Accounting_v0.7.1-conditional-draft.tex": "d7d0514c87744ad6f8c1efbdb788f385b3672da060349b42e5476664225f9dd3"
+  }
+}

@@ -1,5 +1,103 @@
 # Active Research & Gate Dashboard
 
+## Constrained test pairs and portal probes — 27 November 2026
+
+- **A09.2, initial slice.** The projected joint solve now has a compatible
+  odd density witness and two constrained symplectic pairs. The ordinary
+  complement retains a quartic pairing in (0.0614, 0.1123) on the prepared
+  slice. The earlier auxiliary rejection survives the source correction.
+  Next compare the two-by-two ordinary-to-quartic response by direct action
+  and Ward/Schur with moving reconstruction.
+  [Quartic test owner](Theory/Gates/RES-001/RES001_RTAU_CONSTRAINED_FAST_TEST_LIFT_V2_REPORT_2026-11-27.md) · [Prepared comparison](Theory/Gates/RES-001/RES001_RTAU_ORDINARY_QUARTIC_PROJECTED_COMPARISON_V2_CONTRACT_2026-11-27.md).
+- **A16.3/A14, separate B1 control.** An ordinary oscillator reproduces the
+  thermal coherence increase. The two conservative portal probe lifts
+  satisfy the original 22 equations. The reservoir probe includes a sourced
+  dust-current term and fails a source-free match even with zero immediate
+  flux-rate increment. The evolving response and physical bath remain open.
+  [Thermal control](Theory/Gates/RES-001/RES001_TWO_MODE_THERMAL_ORDERING_V1_REPORT_2026-11-27.md) · [Portal owner](Theory/Gates/RES-001/RES001_R4C1_PORTAL_PROBE_LIFT_V1_REPORT_2026-11-27.md).
+
+These results leave R-tau unadopted and MAT-001 blocked. The physical
+evolution domain, identifying matching and full cross generator remain open.
+Review DEFERRED. `physics_pass=false`. `gate_effect=NONE`.
+
+## Constructive initial projected joint solve — 25 November 2026
+
+[Latest component owner](Theory/Gates/RES-001/RES001_RTAU_PROJECTED_JOINT_SOLVE_V1_REPORT_2026-11-25.md).
+The initial projected corrected system now has a convergent H1-trace/H2-clock
+construction with all-mode reference inverse and explicit error budgets.
+Separate global envelopes give base contraction <0.358199498, joint contraction
+<0.002180553 and weak-source gain <2.652. Six original constraint/charge rows
+are explicit, including the off-auxiliary original-current correction.
+Checks 15/22/8 plus separate audit 12; exact replays, 554/557/560/563 pins.
+The unquotiented U1 control is not a new propagating mode. Next implement a
+validated actual-coefficient oracle and test a specified non-symmetry datum;
+then admit physical data, control actual drift and finish the cross pairing.
+No source-specific actual numerical field, nonlinear/on-shell admission or
+evolving domain is certified. R-tau UNADOPTED; G1-G6 INCOMPLETE;
+MAT-001 BLOCKED; K_Q NOT_DERIVED; V NOT_COMPUTED; review DEFERRED;
+physics_pass=false; gate_effect=NONE. HYP-T3-CEL-01 remains separate.
+
+## Actual compensated operator and initial weak feedback — 25 November 2026
+
+[Operator](Theory/Gates/RES-001/RES001_RTAU_OTHER_PLANAR_OPERATOR_V2_REPORT_2026-11-25.md),
+[weak range](Theory/Gates/RES-001/RES001_RTAU_WEAK_JOINT_RANGE_V2_REPORT_2026-11-25.md),
+[latest initial-bound owner](Theory/Gates/RES-001/RES001_RTAU_INITIAL_WEAK_FEEDBACK_V1_REPORT_2026-11-25.md).
+The local compensated clock column vanishes under ordinary Legendre
+reconstruction; total momentum feedback remains. A weak auxiliary flux solve
+controls Dchi by the L2 trace and retains weighted range/means. Actual
+prepared initial coefficients give q<0.002156 and trace absorption gain <2.621
+on compatible data, with homogeneous uniqueness when retained inputs/means
+are specified. This is not arbitrary-source existence or an evolving domain.
+Primary/audit checks: 34/9, 21/10 and 9/11; all six replay byte-identically,
+with 554 unique scientific pins; [checkpoint](Theory/Verification/ITSM_RTAU_THREE_TASK_REPLAY_V1_2026-11-25.md).
+Scientific holds retained.
+Next construct the consistently projected corrected joint solve and export
+all range residuals, then admit physical data and control actual drift before
+the full ordinary/quartic pairing. Full cross blocks and nonlinear domain OPEN;
+R-tau UNADOPTED; G1-G6 INCOMPLETE; MAT-001 BLOCKED; K_Q NOT_DERIVED;
+V NOT_COMPUTED; review DEFERRED; physics_pass=false; gate_effect=NONE.
+
+## Corrected-density and initial chart bridge — 25 November 2026
+
+[Latest component owner](Theory/Gates/RES-001/RES001_RTAU_DENSITY_CHART_BRIDGE_V1_REPORT_2026-11-25.md).
+The actual w input changes the total-current joint operator. Regulator
+compensation cancels on the complete auxiliary tangent; total momentum
+feedback remains. The transported primitive retains its weighted constant,
+as well as the residual profile. Earlier initial feedback <0.002129 is reused;
+clock H2 <2.006 U8_old in the equivalent fixed initial chart, on compatible
+data only. Main 26/26, separate local audit 13/13, cancellation V2 11/11;
+exact replays, 526/528/534 source pins. Failed V1 comparison retained.
+Next actual general-planar corrected operator, joint range and inverse bound;
+generic/evolving inverse, full cross blocks and physical domain OPEN.
+R-tau UNADOPTED; G1-G6 INCOMPLETE; MAT-001 BLOCKED; K_Q NOT_DERIVED;
+V NOT_COMPUTED; review DEFERRED; physics_pass=false; gate_effect=NONE.
+
+## Necessary joint trace/clock reconstruction — 25 November 2026
+
+[Owner](Theory/Gates/RES-001/RES001_RTAU_JOINT_LIFT_V1_REPORT_2026-11-25.md).
+Auxiliary preservation couples the metric trace to the clock response and
+therefore to the current equation. The necessary joint Schur system, weighted
+periodic range and flux constant are explicit. Main 14/14, separate local
+audit 9/9, exact replays and 521/522 source pins. Off-shell and algebraic
+controls do not establish an admitted background or the actual joint inverse.
+Next bound that inverse and compose the corrected-density input map before
+completing the ordinary lift and reduced cross pairing. Full domain OPEN;
+R-tau UNADOPTED; G1-G6 INCOMPLETE; MAT-001 BLOCKED; K_Q NOT_DERIVED;
+V NOT_COMPUTED; review DEFERRED; physics_pass=false; gate_effect=NONE.
+
+## Raw regulator mixed pairing — 24 November 2026
+
+[Owner](Theory/Gates/RES-001/RES001_RTAU_REGULATOR_MIXED_PAIRING_V2_REPORT_2026-11-24.md). The general-planar regulator metric/clock pairing agrees
+between direct auxiliary elimination and a separate jet-Hessian auxiliary
+Schur calculation. The explicit correction is omission-sensitive; 11 main
+and 11 audit controls replay exactly with 514/517 source pins preserved.
+This is a raw spatial-functional component, not the full constraint reduction
+or a physical admitted background. Next the compatible general-planar
+ordinary lift and complete cross pairing. R-tau UNADOPTED; full coupled
+domain OPEN; MAT-001 BLOCKED; K_Q NOT_DERIVED; V NOT_COMPUTED;
+review DEFERRED; physics_pass=false; gate_effect=NONE.
+
+
 
 ## Coupled regularity prerequisites — 19 November 2026
 

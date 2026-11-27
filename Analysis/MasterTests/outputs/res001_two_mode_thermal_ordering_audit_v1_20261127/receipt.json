@@ -1,0 +1,68 @@
+{
+  "Rule9_cleared": false,
+  "checks": [
+    {
+      "name": "unique_stationary_scalar_solution",
+      "passed": true
+    },
+    {
+      "name": "positive_stationary_covariance",
+      "passed": true
+    },
+    {
+      "name": "local_entropy_down_joint_entropy_up",
+      "passed": true
+    },
+    {
+      "name": "correlation_ledger_with_nonzero_mutual_information",
+      "passed": true
+    },
+    {
+      "name": "steady_entropy_production_positive_with_balanced_heat",
+      "passed": true
+    },
+    {
+      "name": "equilibrium_control_has_higher_coherence_at_zero_throughput",
+      "passed": true
+    },
+    {
+      "name": "independent_steady_phase_observable_matches_receipt",
+      "passed": true
+    },
+    {
+      "name": "ordinary_control_matches_candidate",
+      "passed": true
+    },
+    {
+      "name": "all_source_sidecar_bytes_and_timestamps_preserved",
+      "passed": true
+    }
+  ],
+  "details": {
+    "entropy_accounting_scope": "GAUSSIAN_MODE_SUBSYSTEMS_FIXED_BATHS",
+    "joint_entropy_change": 0.060624621816,
+    "joint_entropy_ratio": "17/16",
+    "mutual_information_change": 0.028987536873,
+    "mutual_information_ratio": "35/34",
+    "other_entropy_change": 0.223143551314,
+    "other_entropy_ratio": "5/4",
+    "target_entropy_change": -0.133531392625,
+    "target_entropy_ratio": "7/8"
+  },
+  "gate_effect": "NONE",
+  "kind": "RES001_TWO_MODE_THERMAL_ORDERING_AUDIT_V1",
+  "physics_pass": false,
+  "review_status": "DEFERRED",
+  "scope": "EXACT_STEADY_GAUSSIAN_LEDGER_CONTROL",
+  "source_pins": {
+    "Analysis/MasterTests/audit_res001_two_mode_thermal_ordering_v1.py": "499b10acb944224c0dec0edb43834f891740eb623d37dfe862cbd40376d9ff30",
+    "Analysis/MasterTests/outputs/res001_two_mode_thermal_ordering_v1_20261127/receipt.json": "868bcdc3c011fc87c3a64657223120ee49a38694aafd3be065e10cbdad35dfd4",
+    "Analysis/MasterTests/res001_two_mode_thermal_ordering_v1.py": "08616641277768ba718988fae15af8dc7407801064398fa7312c9a6993a23064",
+    "GEMINI.md": "5b23de4b87b910da85beba6aab0e71abcd23dab20586ef5c2957e8dea7c6fb12",
+    "Theory/Core/ITSM_CORE_IDENTITY_BRIEFING.md": "d6195c4e4472c5473e43246e583dbb3f648bdf5a47740d44845fb9cc854250fa",
+    "Theory/Core/ITSM_FOUNDING_SYNTROPY_MOTIVATION_2026-11-05.md": "32f3dc21ffa5fe80c5c750e90223d6c8a571635a45d358db46d16c792ce8e287",
+    "Theory/Gates/RES-001/RES001_A16_VOLTERRA_EVOLUTION_V2_REPORT_2026-11-19.md": "0ee09ac4b71de5b7c31167697e043f52c20ab2bfb7be6a645a6a005e8a8d3d19",
+    "Theory/Gates/RES-001/RES001_TWO_MODE_THERMAL_ORDERING_V1_SPEC_2026-11-27.md": "6be611b10c9ef05738ddc17576a3806b85a8c9267d357db9ce436c5746b99da0",
+    "papers/Syntropic-Thermodynamics/ITSM_Covariant_Entropy_Accounting_v0.7.1-conditional-draft.tex": "d7d0514c87744ad6f8c1efbdb788f385b3672da060349b42e5476664225f9dd3"
+  }
+}

@@ -25,7 +25,21 @@ scientific failures and missing-input holds for affected uses. The review
 backlog is outside the active research critical path until the operator
 resumes it; canonical closure and publication readiness still require review.
 
-## Current checkpoint and handoff — 19 November 2026
+## Current checkpoint and handoff — 27 November 2026
+
+Use the [standing routes](../../RESEARCH_ROUTES.md) and
+[prepared-slice handoff](../../ITSM_HANDOFF_HOLOGRAPHY_AND_PROOF_2026-11-24.md).
+A09.2 has an exact compatible ordinary and quartic test basis on the
+prepared initial charge slice. The next step is the
+[projected action-versus-Ward/Schur comparison](../Gates/RES-001/RES001_RTAU_ORDINARY_QUARTIC_PROJECTED_COMPARISON_V2_CONTRACT_2026-11-27.md).
+A16.3/A14 has separate conventional thermal controls and
+[constrained B1 portal probes](../Gates/RES-001/RES001_R4C1_PORTAL_PROBE_LIFT_V1_REPORT_2026-11-27.md).
+The reservoir probe has a Ward-required clock source. Any response
+comparison must carry that ledger or justify a different source-free setup.
+The complete cross operator, evolving physical window and MAT identification
+remain open, with no action adoption or canonical promotion.
+
+## Earlier checkpoint and handoff — 19 November 2026
 
 Use the [standing routes](../../RESEARCH_ROUTES.md) for the current eligible
 work. The [checkpoint evidence map](../Verification/ITSM_RESEARCH_CHECKPOINT_2026-11-19.md)

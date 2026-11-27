@@ -5971,3 +5971,146 @@ Inherits current/drift, gauge/momentum, canonical-density/action, initial-energy
 ## R9-MT1-RTAU-COUPLED-REGULARITY-V1 — 19 November 2026
 
 [Owner](../Gates/RES-001/RES001_RTAU_COUPLED_REGULARITY_V2_REPORT_2026-11-19.md). PROCEED_PROVISIONALLY for raw general-planar fast energy identities, differentiated weight, periodic H1 algebra and conditional weak coupled r coefficients/source bounds. Main 23/23 SHA-256 `6bf27cb5d4f5caa584b64d73fde2f50721da2d5921378eb2017803e072c83d3c`; extended audit 28/28 SHA-256 `6b432a8781afe3bb9773b017c03be4a98f76c63acbbe549558bb8b1ae3886790`; exact replays, 492/497 pins. Inherits nonlinear continuation, current/drift, general-planar gauge/momentum, initial ordinary/cross energy and symplectic/charge dependencies. HOLD_SUBSTANTIVE for identifying the raw block with the final constrained nonconformal generator, actual ordinary/cross energy, full H1 remainder, fixed-I/U1 nonlinear admission, background/domain/energy continuation, interactions/window, GR and identifying matching. Later review must check force/auxiliary versus constraint-reconstructed orders, all differentiated weight and finite-rank terms, weak coefficient assumptions and transverse versus Schur determinant. Same-assistant exact audits are not external review. R-tau UNADOPTED; review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+
+## R9-MT1-RTAU-OQ-PREP1 — 24 November 2026
+
+[Preparation](../Gates/RES-001/RES001_RTAU_ORDINARY_QUARTIC_PAIRING_V1_PREPARATION_2026-11-24.md). Source readiness only:
+511 pins, including the coupled-regularity audit's 497 inherited pins, and
+exact preparation replay. No new pairing identity or physics calculation.
+Inherits R9-MT1-RTAU-COUPLED-REGULARITY-V1 and its ordinary, force,
+current/gauge, symplectic/charge dependencies. Review DEFERRED;
+Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+Permitted next use: provisional action-level derivation under the frozen
+one-direction contract after the operator's required High confirmation.
+HOLD_SUBSTANTIVE for claiming that the actual general-planar cross block,
+ordinary energy, nonlinear domain, physical window or MAT matching is closed.
+Review must distinguish raw and reduced pairings, actual metric/auxiliary
+response, weighted means and omitted rank/drift terms. Preparation failures
+V1/V2 were implementation errors and remain preserved. No panel is requested.
+
+
+## R9-MT1-RTAU-REGULATOR-PAIR1 — 24 November 2026
+
+[Owner](../Gates/RES-001/RES001_RTAU_REGULATOR_MIXED_PAIRING_V2_REPORT_2026-11-24.md). PROCEED_PROVISIONALLY for the
+raw periodic regulator mixed functional and its stationary auxiliary Schur
+correction only. Main 11/11, separate algebraic/dimensional audit 11/11,
+exact replays; 514/517 source pins preserved. Inherits the A09.2 preparation,
+coupled-regularity, canonical-density and action/gauge review dependencies.
+HOLD_SUBSTANTIVE for identification with the complete reduced cross block,
+physical tangent admission, ordinary energy, full H1/domain continuation or
+MAT matching. Later review must inspect the lapse-gradient integration by
+parts, measure variation, auxiliary correction, actual ordinary lift and the
+off-shell scope of the fixture. Two same-assistant implementations are not
+external review. Review DEFERRED; Rule9_cleared=false; physics_pass=false;
+gate_effect=NONE. The celestial hypothesis supplies no assumption.
+
+## R9-MT1-RTAU-JOINT-LIFT1 — 25 November 2026
+
+[Owner](../Gates/RES-001/RES001_RTAU_JOINT_LIFT_V1_REPORT_2026-11-25.md).
+PROCEED_PROVISIONALLY for the necessary joint auxiliary/current reconstruction
+system, exact metric variation and compatible periodic auxiliary inverse.
+Main 14/14, separate local audit 9/9, exact replays, 521/522 source pins.
+Inherits preparation, raw regulator pairing, general-planar current/gauge,
+canonical density and symplectic/charge review dependencies. HOLD_SUBSTANTIVE
+for the actual joint inverse, completed corrected-density lift and reduced
+cross block, physical tangent/background admission, full H1 nonlinear domain,
+interactions/window, GR or matching. Later review must inspect weighted range,
+retained flux and clock constants, source ordering, full current coefficients,
+density dictionary and off-shell fixture scope. Two same-assistant local
+implementations are not external review. No panel requested; review DEFERRED;
+Rule9_cleared=false; physics_pass=false; gate_effect=NONE. HYP-T3-CEL-01
+remains separately Open and supplies no input.
+
+## R9-MT1-RTAU-DENSITY-CHART-BRIDGE1 — 25 November 2026
+
+[Owner](../Gates/RES-001/RES001_RTAU_DENSITY_CHART_BRIDGE_V1_REPORT_2026-11-25.md).
+PROCEED_PROVISIONALLY for the exact corrected-density dictionary, constrained
+regulator cancellation and fixed-chart primitive transport, and for reuse of
+the earlier compatible initial a priori estimate in that equivalent chart.
+Main 26/26, separate local audit 13/13, cancellation V2 11/11; exact replays,
+526/528/534 source pins. V1 polynomial structural-comparison failure preserved.
+Inherits total-current joint-system, raw regulator, strong-force V3,
+corrected-density/action, gauge/current and symplectic/charge review debt.
+HOLD_SUBSTANTIVE for actual generic/evolving joint inversion, surjectivity
+or physical admission, completed ordinary/cross generator, full H1 nonlinear
+domain, interactions/window, GR and matching. Review must check implicit
+Legendre differentiation, correct input variable, use of the full auxiliary
+tangent, density rather than scalar transformation, residual AND weighted
+primitive normalization, norm convention and initial-versus-future scope.
+Local implementations are not external review. Review DEFERRED;
+Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## R9-MT1-RTAU-OTHER-PLANAR-WEAK-RANGE1 — 25 November 2026
+
+Owners: [actual operator](../Gates/RES-001/RES001_RTAU_OTHER_PLANAR_OPERATOR_V2_REPORT_2026-11-25.md),
+[weak range](../Gates/RES-001/RES001_RTAU_WEAK_JOINT_RANGE_V2_REPORT_2026-11-25.md),
+[initial bound](../Gates/RES-001/RES001_RTAU_INITIAL_WEAK_FEEDBACK_V1_REPORT_2026-11-25.md).
+PROCEED_PROVISIONALLY for actual other-action coefficients and structural local
+clock cancellation, weak periodic flux/range estimates, and initial compatible-
+range a priori absorption/uniqueness with q<0.002156. Main/audit checks 34/9,
+21/10, 9/11; source pins 541/543, 542/544, 545/547. V1 arithmetic-context and
+symbolic equality failures retained. Inherits corrected-density/chart,
+regulator/joint-system, current/gauge, strong-lift V4, force branch/normal form,
+symplectic/charge and original action review dependencies.
+HOLD_SUBSTANTIVE for arbitrary-source existence, new physical admission,
+generic/evolving inverse, full ordinary/cross generator, actual nonlinear
+H1-domain persistence, interactions/window, GR or matching. Later review must
+check the isolated other-sector expression, full lapse improvement, twelve-
+rate inverse, density/mean transformations, distributional flux and rank term,
+actual coefficient enclosures and the a priori-versus-existence distinction.
+The local analytic/arithmetic audits are not independent full-action
+implementations or external review. Review DEFERRED; Rule9_cleared=false;
+physics_pass=false; gate_effect=NONE. HYP-T3-CEL-01 remains separately Open.
+All six immutable replays are verified in the
+[three-task checkpoint](ITSM_RTAU_THREE_TASK_REPLAY_V1_2026-11-25.md);
+this supplies reproducibility evidence only.
+
+## R9-MT1-RTAU-PROJECTED-JOINT1 — 25 November 2026
+
+[Owner](../Gates/RES-001/RES001_RTAU_PROJECTED_JOINT_SOLVE_V1_REPORT_2026-11-25.md).
+PROCEED_PROVISIONALLY for the constructive initial projected weak-space
+trace/clock solve, regularity, error budgets and explicit original-row map.
+The global coefficient-envelope certificate is separate from the preceding
+compatible-data estimate. Packages 15/22/8 plus audit 12 replay exactly;
+source pins 554/557/560/563. Inherits corrected V4 trace, weak graph,
+other-action/current/gauge, initial feedback, density-chart/auxiliary,
+symplectic/charge and original action review dependencies.
+HOLD_SUBSTANTIVE for source-specific validated actual numerical field,
+non-symmetry physical admission, full on-shell/nonlinear/evolving domain,
+full cross generator, interactions/window, GR or matching. Later review must
+inspect global maxima versus local cell bounds, the retained reference mean,
+H^-1 multiplication/dual chart transform, convergent construction and oracle
+errors, off-auxiliary physical current correction, all six rows and the
+distinction between a symmetry control and a healthy propagating mode.
+Local endpoint/row audits are not independent full-action implementations
+or external review. Review DEFERRED; Rule9_cleared=false;
+physics_pass=false; gate_effect=NONE. HYP-T3-CEL-01 stays separately Open.
+
+## A09.2 actual auxiliary coefficient and range check · 27 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_ACTUAL_AUXILIARY_ORACLE_V1_REPORT_2026-11-27.md) records the frozen datum, exact scope, executable receipts and source pins. The actual auxiliary coefficient and zero-trace forcing result is complete in scope. The frozen datum was rejected by the original auxiliary equation and may only be reused as a negative control. Inherits the projected joint solve, weak auxiliary range, corrected density and prepared canonical geometry obligations. The complete trace/current oracle, remaining original rows and physical admission are substantive open work. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE. Provisional follow-through may use the evaluator within this initial scope.
+
+## A09.2 actual trace and density source kernel · 27 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_ACTUAL_TRACE_RECONSTRUCTION_V1_REPORT_2026-11-27.md) records the actual initial trace enclosure, original six-row diagnostic and four-mode compatible-kernel existence result. The second pure density datum has three exact original zeros and three inconclusive intervals. The kernel proof inherits the actual prepared root, joint inverse, momentum ranges, corrected density and original charge correction. Computing a named compatible combination and admitting physical perturbations remain substantive open work. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE. Use this result provisionally only within the registered initial linear chart.
+
+## A09.2 actual density residual matrix and compatible witness · 27 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_DENSITY_RESIDUAL_MATRIX_V1_REPORT_2026-11-27.md) records the prepared root, original matrix, reflection reduction, positive sine pivot, exact source function, trace enclosure and spatial/phase gauge exclusion. The initial root-specific witness is locally verified. Inherits prepared action and root, projected inverse, momentum range, corrected density and six-row charge dependencies. Physical symplectic normalization, full time gauge, nonlinear admission and evolution are substantive open work. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE. Continue within the declared initial scope without treating the witness as a propagating mode.
+
+## A09.2 constrained density symplectic pair · 27 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_DENSITY_SYMPLECTIC_PAIR_V2_REPORT_2026-11-27.md) records the exact partner, two original lifts, nonzero bounded symplectic form, charge witnesses, separated Fourier/rational controls and inherited pins. Reuse provisionally as a named initial control on the registered fixed-charge slice. The actual projector is local to this plane; physical kinetic signatures, fast lift, full cross blocks and an evolving domain remain substantive open work. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE. The physical clock flow retains the charge-frame scope.
+
+## RES-001 two-mode thermal ordering control · 27 November 2026
+
+[Owning report](../Gates/RES-001/RES001_TWO_MODE_THERMAL_ORDERING_V1_REPORT_2026-11-27.md) records the fixed classical baths, phase observable, analytical heat/entropy ledger, ordinary gyroscopic comparison and independent steady audit. The benchmark is reusable as an ordinary reference within its assumptions. It supplies neither an actual ITSM reservoir coupling nor a finite-reservoir closure, microscopic matter matching, universal acceleration or physical stability result. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## A09.2 constrained quartic test pair · 27 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_CONSTRAINED_FAST_TEST_LIFT_V2_REPORT_2026-11-27.md) records the prepared root, corrected compensated trace source, exact configuration and momentum lifts, verification against the six original rows, and the initial two-form on the ordinary and quartic pairs. The earlier auxiliary rejection stands under the corrected forcing. Provisional reuse is limited to the registered fixed-charge initial linear slice and inherits the root, projected joint solve, momentum-range, charge and ordinary symplectic dependencies. The full dynamical cross pairing, kinetic signatures and evolving physical domain remain substantive open work. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## A16.3/A14 conservative portal probes · 27 November 2026
+
+[Owning report](../Gates/RES-001/RES001_R4C1_PORTAL_PROBE_LIFT_V1_REPORT_2026-11-27.md) records the original action and Euler source lifts, exact dust current and flux-rate controls, and the null checks at a separately constrained reflection-symmetric event. Provisional reuse inherits the old B1 nonzero-mode chart, registered background, reduced action and current reconstruction. The pure reservoir drive has an explicit Ward-required clock source. The evolving response, any source-free or matched comparator, physical window, driven thermal state and MAT identification remain substantive open work. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
