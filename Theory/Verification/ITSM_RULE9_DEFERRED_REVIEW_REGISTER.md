@@ -6114,3 +6114,87 @@ physics_pass=false; gate_effect=NONE. HYP-T3-CEL-01 stays separately Open.
 ## A16.3/A14 conservative portal probes · 27 November 2026
 
 [Owning report](../Gates/RES-001/RES001_R4C1_PORTAL_PROBE_LIFT_V1_REPORT_2026-11-27.md) records the original action and Euler source lifts, exact dust current and flux-rate controls, and the null checks at a separately constrained reflection-symmetric event. Provisional reuse inherits the old B1 nonzero-mode chart, registered background, reduced action and current reconstruction. The pure reservoir drive has an explicit Ward-required clock source. The evolving response, any source-free or matched comparator, physical window, driven thermal state and MAT identification remain substantive open work. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## A09.2 actual auxiliary lift drift · 27 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_AUXILIARY_LIFT_DRIFT_V1_REPORT_2026-11-27.md) records the first jet of the original auxiliary trace/clock map, the actual ordinary and raw quartic coefficient bounds, the normalized fixed-trace clock derivative and a conditional longitudinal correction. Reuse is limited to the fixed-coordinate prepared event with its actual root, profile rates, projected solve, ordinary and quartic lifts and certified odd pivot. The corrected trace/current rate, common compatible lift, physical generator and evolving domain remain substantive open work. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## A09.2 longitudinal lift drift · 27 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_LONGITUDINAL_LIFT_DRIFT_V1_REPORT_2026-11-27.md) records the original first-jet longitudinal equation, periodic primitive and momentum mean, whole-root background clock and trace momentum coefficient rates, and exact harmonic fixed-slot controls. This component inherits the prepared coordinate, root, charge, odd pivot and auxiliary reconstruction scope. The actual trace/current solve and remaining free-slot, projector, charge and domain derivatives are open. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## A09.2 actual compensated trace operator rate · 27 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_COMPENSATED_TRACE_RATE_V2_REPORT_2026-11-27.md) records the whole-root prepared normalized other-action coefficient rates, ordinary material inverse, original momentum normalization and weak operator bound. Reuse requires the original chart, action, prepared root, signed geometry first jet, supported ordinary momentum rate and compensated density. The clock and free-slot source rates, solved moving reconstruction, cross generator and evolving physical domain remain open. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## A09.2 clock and joint trace first jet · 27 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_CLOCK_JOINT_TRACE_RATE_V1_REPORT_2026-11-27.md) records the canonical clock-momentum-derived force rate, compensated clock coefficient and changing weighted momentum image, fixed A projected trace-rate equation and conditional longitudinal correction. Inherit the original chart, prepared root, positive force branch, projected inverse and original charge and mean dependencies. The actual signed numerical fields, other free-slot rates, full cross generator and evolving domain remain open. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## A09.2 signed ordinary trace rate · 27 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_SIGNED_TRACE_RATE_V1_REPORT_2026-11-27.md) records the certified A trace-rate enclosure and original longitudinal mean before repair, with separate audit and exact replays. Reuse is limited to the registered corrected-density seed, prepared root, positive force branch, normalizations and projected inverse. The full corrected lift, other test derivatives, cross-generator comparison and evolving domain remain open. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## A09.2 compatible momentum first jets and B subtraction · 27 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_MOVING_MOMENTUM_PROBES_V1_REPORT_2026-11-27.md) records the prepared canonical B/G first jets, G harmonic compatibility repair, normalized A source correction, and both entries of the B moving-frame subtraction. Reuse requires the fixed canonical chart and prepared reflection-preserving conformal first jet, original root and probe labels, actual trace inverse and symplectic normalizations. The direct and Ward/Schur action rates, corrected A pairing and evolving domain remain open. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## A09.2 prepared B action column · 27 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_B_ACTION_COLUMN_V1_REPORT_2026-11-27.md) records the original Euler and Ward/Schur identity, independently validated Legendre solves and actual prepared B column including its moving-frame subtraction. Reuse is limited to the original canonical chart, whole-root certificate, admitted test lifts and fixed probe continuation. Signs, A column, off-plane leakage, reverse block and evolving domain remain open. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## A09.2 actual quartic cofactor and signed B entry · 28 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_QUARTIC_COFACTOR_V1_REPORT_2026-11-28.md) records the whole-root quartic cofactor, actual clock overlap and positive signed configuration entry of the B column. Reuse is limited to the prepared event, actual lift normalization and phase convention, original canonical charge and current constraints and previously audited action column. B momentum sign, A column, leakage, reverse block and evolving domain remain open. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## A09.2 prepared action matrix and reverse pairing · 28 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_A_COLUMN_REVERSE_V1_REPORT_2026-11-28.md) records the bounded actual prepared 2-by-2 projection, independently derived Euler and Ward/Schur forms, compatible first jets and reverse weighted rate maps. Inherit the registered root, original chart and normalizations, fixed actions, temporal pivots, signed data and scope. Off-plane response, persistence, and coupled physical evolution remain open. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## A16.3/A14 sourced portal injection jet · 28 November 2026
+
+[Owning report](../Gates/RES-001/RES001_R4C1_PORTAL_RETARDED_JET_V1_REPORT_2026-11-28.md) records the two initial-observation-time retarded cross jets, original sourced current injection and matched-event constant-strength control. Reuse is limited to the registered old B1 event and shell, original probe lift, moving readouts and declared local quadratic comparison. Finite-time kernel, sustained matching and physical validity window remain open. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## A16.3/A14 conditional two-time portal kernel · 28 November 2026
+
+[Owning report](../Gates/RES-001/RES001_R4C1_PORTAL_TWO_TIME_V1_REPORT_2026-11-28.md) records the continuous conditional shell-4 kernels, independently reconstructed current and reflected control, equal impulse work, and original sustained-current failure of the registered constant-strength comparator. Reuse is limited to old B1 and the declared initial data, time interval, relational sources and quadratic control. Cross-preparation matching, physical response window, thermal exchange and matter-force matching remain open. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## A09.2 neutral energy H2 spatial coefficient criterion · 28 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_H2_COEFFICIENT_ENERGY_V1_REPORT_2026-11-28.md) records the weaker spatial coefficient criterion for the actual neutral-sector energy, explicit source and log-rate estimates and checked nonconformal and Fourier controls. Reuse requires positive coefficients, the normalized periodic chart and the common spatial/material regularity; no finite-time coupled solution follows. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## A09.2 material velocity and periodic shift domain · 28 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_MATERIAL_SHIFT_DOMAIN_V1_REPORT_2026-11-28.md) records the whole-root nonlinear Legendre neighborhood, original periodic momentum/gauge regularity and transverse-momentum derivative-order obstruction. Reuse requires the prepared profile, force and temporal branches, bounded geometry and compatible supplied states with moving means and harmonics. Coupled energy, physical persistence and off-plane evolution remain open. Review DEFERRED; Rule9_cleared=false; physics_pass=false; gate_effect=NONE.
+
+## A09.2 frozen quartic-force energy · 28 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_FROZEN_FAST_GRAPH_ENERGY_V1_REPORT_2026-11-28.md) records the adjoint structure, explicit H1 norm equivalence and retained periodic kernels on frozen coefficients. Moving force mass, constraints, mixed terms and physical persistence remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 raw force-mass rate · 29 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_FAST_MASS_RATE_V1_REPORT_2026-11-29.md) certifies the momentum sensitivity and nonzero second derivative coefficient on the prepared regular force branch. The loss control is force-only. Coupled constraints and energy persistence remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 compatible force-mass rate · 29 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_COMPATIBLE_MASS_RATE_V1_REPORT_2026-11-29.md) records an initial compatible linear sequence with unbounded L2 mass-rate variation and retains the original constraint and charge witnesses. Direct moving energy, nonlinear admission and physical persistence remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 moving fast energy form · 29 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_MOVING_FAST_FORM_V1_REPORT_2026-11-29.md) rejects an independent bound for the instantaneous fast graph coefficient-rate form on the prepared compatible linear domain. Coupled action energy, admission and evolution remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 coupled energy coefficient drift · 29 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_COUPLED_FORM_DRIFT_V1_REPORT_2026-11-29.md) retains the known ordinary Ward and cross-map terms and projected original-momentum density lift in the prepared coefficient-rate test. The high/low contribution remains unbounded for this energy. Full evolution, moving constraint domain and action-based alternative remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 direct cubic correction test · 29 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_FAST_CUBIC_CORRECTION_V1_REPORT_2026-11-29.md) excludes the bounded trilinear frozen-principal transport correction to the isolated graph rate on compatible high/high/low inputs. Other coupled action terms, stronger domain and time persistence remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A16.3/A14 B1 preparation matching · 29 November 2026
+
+[Fixed-control report](../Gates/RES-001/RES001_R4C1_PORTAL_PREPARATION_MATCH_V1_REPORT_2026-11-29.md) and [original ledger report](../Gates/RES-001/RES001_R4C1_PORTAL_LEDGER_MATCH_V1_REPORT_2026-11-29.md) prove infeasibility of a different portal strength under the exact matching conditions at fixed initial scale and conformal factor. Physical response, changed dynamics/geometry and independent matching remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 local energy and stronger background · 29 November 2026
+
+[Owning report](../Gates/RES-001/RES001_RTAU_LOCAL_ENERGY_AND_BACKGROUND_V1_REPORT_2026-11-29.md) establishes relocation of the loss and an H1 reciprocal-block estimate conditional on separate stronger background regularity. Background persistence and full coupled sources remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.

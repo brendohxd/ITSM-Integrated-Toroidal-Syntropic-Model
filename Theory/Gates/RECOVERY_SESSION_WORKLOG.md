@@ -3386,3 +3386,8 @@ Completed the [general-planar gauge/momentum component](RES-001/RES001_RTAU_PLAN
 ## 19 November 2026 — Coupled regularity component
 
 [Owner](RES-001/RES001_RTAU_COUPLED_REGULARITY_V2_REPORT_2026-11-19.md). Derived raw general-planar quartic differentiated weights, periodic H1 commutator/inverse and remainder formulas with means, weak second-coefficient r-energy bounds and explicit condensate source estimates. Verified the exact transverse-determinant curvature flux. Main 23/23, extended audit 28/28, exact replays; 492/497 sources preserved. V1 report draft preserved; V2 explicitly distinguishes raw self rows from final constraint-reduced operator identification. Next full-action general-planar ordinary Ward/Schur and cross-block calculation, then actual H1 remainder/domain. Full background/energy continuation OPEN. Subsequent operator instruction authorizes a signed documentation/research checkpoint and push; website assessment is requested separately. No scientific promotion is implied.
+
+
+## 2026-11-29 - RES-001 prepared comparison and energy checkpoint
+
+Checkpoint the 28–29 November prepared action comparison, B1 conditional response and matching exclusion, and evolving-energy estimate tests. Preserve failed controls and the original projection and action choices. Continue only under the existing physical and review holds.

@@ -65,10 +65,10 @@ pathways, and the [active research dashboard](active_research.md) for gate statu
 The physical-domain and identifying matter-matching work remain open; bounded
 calculation results do not by themselves close those requirements.
 
-The [27 November checkpoint](CHANGELOG.md#constrained-perturbations-and-reservoir-response-controls--27-november-2026)
-records constrained ordinary and quartic test directions, an ordinary thermal
-control, and the R4C1 reservoir-probe current result. The coupled response and
-physical validity window are still open.
+The [28–29 November checkpoint](CHANGELOG.md#prepared-coupling-evolution-bounds-and-b1-matching--2829-november-2026)
+records a prepared ordinary/quartic coupling matrix, limits on its evolution
+estimates and a conditional two-way B1 reservoir response. The full coupled
+evolution and physical response window remain open.
 
 Detailed dated updates, calculation counts, corrections and delivery records
 belong in the [changelog](CHANGELOG.md). Earlier checkpoint summaries are retained
