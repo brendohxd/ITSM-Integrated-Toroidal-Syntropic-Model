@@ -218,7 +218,7 @@ def check():
         target = DOCS / asset
         if not target.exists():
             failures.append({"page": "sw.js", "error": "Missing precache asset: " + asset})
-    if "itsm-pwa-v20-20261127" not in sw:
+    if "itsm-pwa-v21-20261129" not in sw:
         failures.append({"page": "sw.js", "error": "Stale service-worker cache"})
     print(json.dumps({"validation": "FAIL_WEBSITE_SOURCE" if failures else "PASS_WEBSITE_SOURCE_ONLY",
                       "pages_checked": len(pages), "references_checked": references,

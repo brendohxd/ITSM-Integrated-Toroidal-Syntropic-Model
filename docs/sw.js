@@ -1,4 +1,4 @@
-const CACHE_NAME = 'itsm-pwa-v20-20261127';
+const CACHE_NAME = 'itsm-pwa-v21-20261129';
 const ASSETS = [
   './',
   './index.html',
