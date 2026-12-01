@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Progress & next steps — ITSM</title>
-  <meta name="description" content="ITSM progress through 19 November 2026: controlled condensate state/history calculations, R-tau continuation research and SPARC sampling; physical validity and matching remain open." />
+  <meta name="description" content="ITSM progress through 1 December 2026, including the conditional R-tau energy estimate, B1 reservoir response controls, and open physical validity tests." />
   <link rel="canonical" href="https://itsm-cosmology.com/research.html" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="icon" type="image/png" sizes="192x192" href="android-chrome-192x192.png" />
@@ -30,14 +30,21 @@
   <header class="page-hero"><div class="wrap"><p class="breadcrumb"><a href="index.html">Home</a> / Progress</p><h1>What we have learned.<br /><em>What remains to test.</em></h1><p class="lede">There has been real progress in the calculations. The key distinction is between completing a controlled mathematical problem and establishing a physically viable cosmology.</p></div></header>
 
   <main class="wrap" id="main">
-    <p class="update-line">Updated <time datetime="2026-11-29">29 November 2026</time></p>
+    <p class="update-line">Updated <time datetime="2026-12-01">1 December 2026</time></p>
+    <section class="section prose" id="coupled-energy" aria-labelledby="coupled-energy-title">
+      <p class="section-kicker">Coupled evolution · 1 December 2026</p>
+      <h2 id="coupled-energy-title">A bound for the coupled equations</h2>
+      <p>The R-tau comparison now has a single energy estimate for the ordinary and quartic perturbations, including the original weighted means and metric moduli. The estimate applies to smooth evolution that satisfies the constraints. Its bound is too coarse to certify evolution through the target interval, and the numerical scheme still needs a check that remains valid as more modes are included.</p>
+      <p><a href="https://github.com/brendohxd/ITSM-Integrated-Toroidal-Syntropic-Model/blob/9289f9d8d59f10d2e5821f1fa20df8615ad8eda1/Theory/Gates/RES-001/RES001_RTAU_MIXED_FINITE_PARTNER_ENERGY_V1_REPORT_2026-12-01.md">Read the derivation and checks</a></p>
+    </section>
     <section class="section prose" id="portal-probes" aria-labelledby="portal-probes-title">
-      <p class="section-kicker">Conservative response · 28–29 November 2026</p>
+      <p class="section-kicker">Conservative response · 28–30 November 2026</p>
       <h2 id="portal-probes-title">How the reservoir and condensate respond</h2>
       <p>In one conditional R4C1 background, the calculation follows both responses after small impulses. A constant-strength control matches the initial impulse and work, then fails to reproduce the evolving dust current. The branch with zero reservoir amplitude and velocity has zero cross response.</p>
       <p>A second test asks whether we can vary the portal strength while matching the dust number, flux and diagonal responses. At the same initial scale and conformal factor those conditions recover the original preparation, even when the clock rate and dust density can vary.</p>
       <details class="technical-details"><summary>Scope and controls</summary><div><p>The two-time result covers shell 4 of the old B1 diagnostic through t = 0.05 in its benchmark units. The cross entries were held out of the preparation match. An ordinary oscillator separately reproduces the thermal coherence example. A physical response window and a driven thermodynamic state remain open.</p></div></details>
       <p><a href="https://github.com/brendohxd/ITSM-Integrated-Toroidal-Syntropic-Model/blob/b5a845cb7aa818ed5016f2416fd50a8375a73076/Theory/Gates/RES-001/RES001_R4C1_PORTAL_TWO_TIME_V1_REPORT_2026-11-28.md">Two-way calculation</a> · <a href="https://github.com/brendohxd/ITSM-Integrated-Toroidal-Syntropic-Model/blob/b5a845cb7aa818ed5016f2416fd50a8375a73076/Theory/Gates/RES-001/RES001_R4C1_PORTAL_LEDGER_MATCH_V1_REPORT_2026-11-29.md">Dust-current matching</a></p>
+      <p class="section-followup">The free-geometry B1 comparison found that changing the initial conformal factor preserves the normalized response and the matched portal strength on this homogeneous branch. <a href="https://github.com/brendohxd/ITSM-Integrated-Toroidal-Syntropic-Model/blob/9289f9d8d59f10d2e5821f1fa20df8615ad8eda1/Theory/Gates/RES-001/RES001_R4C1_PORTAL_FREE_GEOMETRY_MATCH_V1_REPORT_2026-11-30.md">Read the independent comparison</a></p>
     </section>
     <section class="section prose" id="latest-result" aria-labelledby="latest-result-title">
       <p class="section-kicker">Condensate state and history · 19 November 2026</p>
