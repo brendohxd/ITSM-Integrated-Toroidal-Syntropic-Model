@@ -1,5 +1,10 @@
 # ITSM Changelog & Archive History
 
+## Fixed-charge clock reconstruction — 1 December 2026
+
+- **Fixed-chart residence.** The weighted clock mean grows faster than 1/12 and exceeds the certified fixed width by t = 2.4e-440. This bounds the certificate in benchmark time. [Residence calculation](Theory/Gates/RES-001/RES001_RTAU_FIXED_BALL_CLOCK_EXIT_V1_REPORT_2026-12-01.md).
+- **Exact charge reconstruction.** The conserved charge determines the clock mean from the shape, with the off-auxiliary term and original lapse retained. Both packages and their audits replay byte for byte. Useful evolution time, coupling error and physical admission remain open. [Clock reconstruction](Theory/Gates/RES-001/RES001_RTAU_CLOCK_MEAN_ELIMINATION_V1_REPORT_2026-12-01.md).
+
 ## Coupled energy and B1 matching — 30 November–1 December 2026
 
 - **A09.2 constraints and inverse.** The certified compatible spatial neighborhood now includes the original constraints and charges, the weighted Green inverse, and a [combined spatial potential inverse](Theory/Gates/RES-001/RES001_RTAU_FULL_POTENTIAL_ON_ACTUAL_BALL_V1_REPORT_2026-12-01.md) bounded by 1.05 in the original norm.

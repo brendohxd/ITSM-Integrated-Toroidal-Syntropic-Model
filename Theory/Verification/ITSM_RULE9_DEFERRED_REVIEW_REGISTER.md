@@ -6414,3 +6414,11 @@ physics_pass=false; gate_effect=NONE. HYP-T3-CEL-01 stays separately Open.
 ## A09.2 coupled energy with original finite partners (1 December 2026)
 
 [Owning report](../Gates/RES-001/RES001_RTAU_MIXED_FINITE_PARTNER_ENERGY_V1_REPORT_2026-12-01.md) includes the original finite partner equations in the compatible autonomous tangent energy. Inherits full mixed energy, chart, canonical rate and weighted shift review dependencies. Both receipts passed and replayed exactly. Higher cutoff recovery, numerical residence and physical validity stay open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 fixed compatible chart residence (1 December 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_FIXED_BALL_CLOCK_EXIT_V1_REPORT_2026-12-01.md) excludes target residence in the present fixed quantitative ball using the original weighted clock mean and actual shift. Inherits the prepared profile, finite chart and canonical clock evidence. Both receipts replay exactly. Wider or moving domain, dynamical coupling error and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 fixed-charge scalar clock reconstruction (1 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_CLOCK_MEAN_ELIMINATION_V1_REPORT_2026-12-01.md) derives the exact clock mean, preserved charge and tangent from three remaining shape residuals. Inherits original projected constraints and force clock dependencies. Both receipts replay exactly. Wider validated domain and dynamical coupling remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
