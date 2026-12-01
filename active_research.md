@@ -1,5 +1,9 @@
 # Active Research & Gate Dashboard
 
+### 1 December 2026 checkpoint
+
+A09.2 now has a [conditional coupled energy estimate](Theory/Gates/RES-001/RES001_RTAU_MIXED_FINITE_PARTNER_ENERGY_V1_REPORT_2026-12-01.md) including the original weighted means and metric moduli. The bound is too coarse to certify evolution to `t=0.05`. The next step is [higher recovery and consistency at cutoff](Theory/Gates/RES-001/RES001_RTAU_DISCRETE_FAST_RECOVERY_V1_REPORT_2026-11-30.md). The [B1 free-geometry test](Theory/Gates/RES-001/RES001_R4C1_PORTAL_FREE_GEOMETRY_MATCH_V1_REPORT_2026-11-30.md) finds a conformal degeneracy that leaves the normalized response and matched portal strength unchanged. Physical admission and MAT-001 remain open.
+
 ## Prepared coupling matrix and conditional portal response — 28 November 2026
 
 - The registered R-tau ordinary/quartic projection now has a prepared 2-by-2 action comparison and reverse canonical pairing with moving constraints. One coupling sign is resolved. A full evolving background, physical norm and off-plane estimate remain open. [Prepared action and reverse owner](Theory/Gates/RES-001/RES001_RTAU_A_COLUMN_REVERSE_V1_REPORT_2026-11-28.md).

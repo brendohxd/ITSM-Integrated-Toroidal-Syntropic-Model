@@ -6198,3 +6198,219 @@ physics_pass=false; gate_effect=NONE. HYP-T3-CEL-01 stays separately Open.
 ## A09.2 local energy and stronger background · 29 November 2026
 
 [Owning report](../Gates/RES-001/RES001_RTAU_LOCAL_ENERGY_AND_BACKGROUND_V1_REPORT_2026-11-29.md) establishes relocation of the loss and an H1 reciprocal-block estimate conditional on separate stronger background regularity. Background persistence and full coupled sources remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 differentiated geometry and paired shift (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_DIFFERENTIATED_GEOMETRY_REMAINDER_V1_REPORT_2026-11-30.md) verifies the scoped flux/local split and paired shift, with a conditional spatial estimate. Inherits the auxiliary clock and reciprocal-core dependencies. Actual differentiated lift, coupled H1 closure and background persistence remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 background material geometry rate (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_MATERIAL_GEOMETRY_RATE_V1_REPORT_2026-11-30.md) records the conditional H1 material potential-rate component and moving means. Inherits the differentiated geometry and auxiliary clock dependencies. Perturbed metric and ordinary constraint rate, combined inverse and background persistence remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 weak eliminated momentum remainder rate (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_WEAK_MOMENTUM_REMAINDER_RATE_V1_REPORT_2026-11-30.md) records the conditional weak rate estimate and the verified prepared feedback contraction. Inherits the original momentum lift and differentiated geometry dependencies. The gradient trace, complete metric lift and background persistence remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 weak moving trace-gradient rate (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_WEAK_TRACE_GRADIENT_RATE_V1_REPORT_2026-11-30.md) records the conditional compensated-gradient rate with moving curvature projection and original means. Inherits the normalized other-action and weak momentum-constraint dependencies. Full metric lift, actual range and charge persistence and the physical time window remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 ordinary geometry potential rate (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_ORDINARY_GEOMETRY_LIFT_RATE_V1_REPORT_2026-11-30.md) records the conditional composition of the weak constraint rates in the ordinary Legendre and first force rows. The combined inverse, second force row, weak-rate hypotheses and actual background and constraint persistence remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 combined first-force potential inverse (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_COMBINED_POTENTIAL_INVERSE_V1_REPORT_2026-11-30.md) records the prepared fixed-coordinate combined inverse and its scope. Inherits the ordinary geometry, clock and reconstructed constraint dependencies. Second force row, moving inverse and actual background persistence remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 second canonical force row (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_SECOND_FORCE_ROW_V1_REPORT_2026-11-30.md) records the actual spatial split and missing ordinary multiplier rate bound. Inherits the combined potential and reciprocal-core results. The weak product example does not establish a physical obstruction. Actual rate control and compatible background persistence remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 frequency-split second periodic change (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_FREQUENCY_SPLIT_SECOND_CHANGE_V1_REPORT_2026-11-30.md) controls the rough reverse time term on the supplied stronger background, inheriting the second canonical force row and reciprocal-core dependencies. Weak-rate and compatible background persistence, the evolving inverse and physical time window remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 actual weak rates and auxiliary compatibility (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_ACTUAL_WEAK_RATE_COMPOSITION_V1_REPORT_2026-11-30.md) composes the original weak rates on the compatible supplied branch and retains the original auxiliary weighted transport. Inherits the original Euler, corrected density and moving geometry dependencies. Remaining constraint and charge persistence, actual stronger background and the physical time window remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 weak momentum and charge transport (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_WEAK_WARD_CHARGE_TRANSPORT_V1_REPORT_2026-11-30.md) records conditional original momentum-range and fixed-charge transport. Inherits the spatial Ward, full current and weak-rate dependencies. Actual stronger-background existence, moving inverse and physical interval remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 moving projected inverse (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_MOVING_POTENTIAL_INVERSE_V1_REPORT_2026-11-30.md) records the full projected prepared correction and conditional moving inverse neighborhood with all original residuals. Inherits prepared inverse, joint projected solve and Ward compatibility dependencies. Actual stronger background and physical interval remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 balanced higher fast graph (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_BALANCED_HIGHER_FAST_GRAPH_V1_REPORT_2026-11-30.md) records the frozen asymmetric norm rejection and supplied balanced reciprocal graph estimate. Inherits the actual mixed principal and moving-inverse dependencies. Actual coupled higher-order source, nonlinear background and physical interval remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 higher reciprocal geometry (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_HIGHER_GEOMETRY_HALF_WEIGHT_V1_REPORT_2026-11-30.md) records the exact paired stiffness variation and prepared Legendre coefficient bound, with a scoped higher-norm rejection control. Inherits the reciprocal graph and frequency-split dependencies. Matrix and advection variations, nonlinear higher energy and physical interval remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 flattened reciprocal rate (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_FLATTENED_RECIPROCAL_RATE_V1_REPORT_2026-11-30.md) records the exact weighted reciprocal flattening and actual prepared moving coefficient. Inherits the higher geometry and full force-current dependencies. Higher coupled energy, background persistence and physical interval remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 actual time tangent and balanced fast recovery (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_TIME_TANGENT_FAST_RECOVERY_V1_REPORT_2026-11-30.md) records both original fast spatial recoveries and their use with the conditional mixed time tangent. Inherits the full current, weak Ward and supplied-background dependencies. Higher ordinary energy, nonlinear background existence and physical interval remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 general planar higher ordinary Ward (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_GENERAL_ORDINARY_HIGHER_WARD_V1_REPORT_2026-11-30.md) records the mixed-metric curvature/Ward match, conditional positive ordinary principal neighborhood and H2 fast forcing. Inherits the prepared Ward, actual current and time-tangent dependencies. Full ordinary flux remainder, nonlinear existence and physical interval remain open. Review DEFERRED. Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 ordinary mixed time tangent (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_ORDINARY_MIXED_TANGENT_V1_REPORT_2026-11-30.md) establishes the conditional differentiated ordinary flux and corrected-density bounds on the supplied compatible branch. The 6/6 derivation and 5/5 periodic audit replay exactly. Inherited A09.2 review dependencies remain deferred. The fast constraint-induced remainder, actual compatible evolution and uniform physical interval remain substantive holds. R-tau remains unadopted, physics_pass=false and gate_effect=NONE.
+
+## A09.2 full mixed time tangent (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_FULL_MIXED_TANGENT_V1_REPORT_2026-11-30.md) establishes the full conditional mixed tangent and spatial-energy composition on a supplied compatible branch. The calculation 6/6 and periodic audit V2 5/5 replay exactly. Inherited A09.2 review dependencies remain deferred. Initial compatibility for an actual background evolution, construction, inverse residence and the physical interval remain substantive holds. R-tau remains unadopted, physics_pass=false and gate_effect=NONE.
+
+## A09.2 smooth exact prepared initial data (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_SMOOTH_PREPARED_INITIAL_DATA_V1_REPORT_2026-11-30.md) reuses the original continuum root and establishes its smooth initial data, compatible time tangent and formal planar recurrence. The calculation 6/6 and periodic audit 4/4 replay exactly. Inherited A09.2 review dependencies remain deferred. Actual evolution, uniform inverse residence and physical interval remain substantive holds. R-tau remains unadopted, physics_pass=false and gate_effect=NONE.
+
+## A09.2 Fourier approximation and Ward defects (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_GALERKIN_WARD_DEFECT_V1_REPORT_2026-11-30.md) records exact Euler, momentum and clock defect transport, conditional weak convergence on uniformly bounded trajectories, and the Fourier edge obstruction to a small H1-tail argument. The calculation 6/6 and separate audit 5/5 replay exactly. Inherited review dependencies remain deferred. Cutoff-independent energy, actual evolution and physical interval remain substantive holds. R-tau remains unadopted, physics_pass=false and gate_effect=NONE.
+
+## A09.2 compatible tangent trial spaces (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_COMPATIBLE_GALERKIN_ENERGY_V1_REPORT_2026-11-30.md) establishes actual prepared full-chart residual rank four and conditional dimension-independent mixed energy for the compatible moving tangent discretization. The calculation 6/6 and independent control 5/5 replay exactly. Inherited A09.2 review dependencies remain deferred. Nonlinear background discretization, uniform lifespan and physical interval remain substantive holds. R-tau remains unadopted, physics_pass=false and gate_effect=NONE.
+
+## A09.2 nonlinear planar constraint chart (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_NONLINEAR_CONSTRAINT_CHART_V1_REPORT_2026-11-30.md) establishes the nonlinear projected spatial chart at both Sobolev tiers and its original four-row local constraint graph. The inherited auxiliary row gives the unit weighted probe a negative sign, leaving rank and constraints intact. The calculation 6/6 and independent control 4/4 replay exactly. Inherited reviews remain deferred. Uniform nonlinear discretization, lifespan and physical interval remain substantive holds. R-tau remains unadopted, physics_pass=false and gate_effect=NONE.
+
+## A09.2 nonlinear Galerkin time rate (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_NONLINEAR_GALERKIN_RATE_V1_REPORT_2026-11-30.md) derives exact metric-defect work and a cutoff-independent rate estimate on a supplied strong neighborhood. Calculation 6/6 and independent audit 4/4 replay exactly. Inherited reviews remain deferred. Discrete strong-state recovery, consistency, lifespan and physical interval remain substantive holds. R-tau remains unadopted, physics_pass=false and gate_effect=NONE.
+
+## A09.2 compatible discrete fast recovery (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_DISCRETE_FAST_RECOVERY_V1_REPORT_2026-11-30.md) derives cutoff-independent recovery of both fast H3 norms from the projected rate and higher ordinary state. The calculation and separate audit both pass 5/5 with exact replays. Inherited reviews remain deferred. The higher ordinary approximation energy, nonlinear consistency, actual lifespan and physical interval remain substantive holds. R-tau remains unadopted, physics_pass=false and gate_effect=NONE.
+
+## A09.2 ordinary Fourier-edge transfer (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_ORDINARY_EDGE_SCHUR_V1_REPORT_2026-11-30.md) derives the finite compatible Schur transfer, actual nonconstant nodal coefficient and exact correction for the independent conservative Fourier control. Calculation 5/5 and V2 audit 5/5 replay exactly. V1 failed finite-ratio control is preserved. Inherited reviews remain deferred. The actual higher ordinary estimate, nonlinear lifespan and physical interval remain substantive holds. R-tau remains unadopted, physics_pass=false and gate_effect=NONE.
+
+## A09.2 actual finite cutoff correction (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_ACTUAL_CUTOFF_CORRECTION_V1_REPORT_2026-11-30.md) establishes the actual compatible compressed fast inverse, the exact Schur velocity identity and the uniform frozen higher mappings. The calculation 5/5 and independent audit 4/4 replay exactly. Inherited reviews remain deferred. The moving high-rate, ordinary/density closure, lifespan and physical interval remain substantive holds. R-tau remains unadopted, physics_pass=false and gate_effect=NONE.
+
+## A09.2 separated fast trial band (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_BUFFERED_FAST_PROJECTION_V1_REPORT_2026-11-30.md) establishes the actual bounded higher ordinary Schur leakage and mass defect in the compatible separated-band scheme. The calculation 5/5 and independent audit 4/4 replay exactly. Inherited reviews remain deferred. Full-Schur ordinary principal agreement, nonlinear consistency, lifespan and physical interval remain substantive holds. R-tau remains unadopted, physics_pass=false and gate_effect=NONE.
+
+## A09.2 full-Schur ordinary higher energy (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_FULL_SCHUR_ORDINARY_ENERGY_V1_REPORT_2026-11-30.md) records the actual principal Ward/density agreement, one-derivative Schur remainder and supplied-chart H2 energy for the separated approximation. Calculation V2 5/5 and independent audit 4/4 replay exactly. The initial fixture shape error and original sources are recorded. Inherited reviews remain deferred. Nonlinear residence, consistency, lifespan and physical interval remain substantive holds. R-tau remains unadopted, physics_pass=false and gate_effect=NONE.
+
+## A09.2 prepared planar local existence (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_PLANAR_LOCAL_EXISTENCE_V1_REPORT_2026-11-30.md) derives a common positive Sobolev interval and a metric-projection limit solving the original constrained planar equations with both fixed charges. The calculation 5/5 and independent audit 4/4 replay exactly. Inherited reviews remain deferred. Uniqueness, numerical duration, evolved test conditioning and physical validity window remain open. R-tau remains unadopted, physics_pass=false and gate_effect=NONE.
+
+## A09.2 evolving constrained comparison frame (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_EVOLVING_COMPARISON_FRAME_V1_REPORT_2026-11-30.md) preserves the prepared jets, moving canonical Gram, signed B-to-F entry and Gram-weighted reverse on an unquantified planar interval. The full off-plane rate is bounded without assuming an invariant test plane. Both six-check packages replay exactly. Inherits the prepared coupling, nonlinear chart, canonical charge-frame and planar-existence review dependencies. Dynamical tangent propagation, numerical duration and physical EFT window remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 planar variational limit and signed dynamical readout (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_PLANAR_VARIATIONAL_LIMIT_V1_REPORT_2026-11-30.md) constructs full weak constrained canonical tangent solutions for the four prepared data by passing to exact nonlinear trajectories before taking the offset limit. The short-time moving readout has a positive B-to-F slope and equal reverse slope. The V2 calculation and separate audit replay exactly, with the first symbolic comparison failure preserved. Inherits prepared cross-pairing, planar local existence, nonlinear Galerkin energy, original clock current and comparison-frame review dependencies. Uniqueness, numerical duration and the physical EFT validity window remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A16.3/A14 B1 free-geometry portal matching (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_R4C1_PORTAL_FREE_GEOMETRY_MATCH_V1_REPORT_2026-11-30.md) gives global same-action exclusion of a changed-strength preparation for the normalized homogeneous shell-4 experiment. Original sourced ledger, injection-time number slope and diagonal jets fix all deciding slots; the conformal value stays invisible to the specified observables. The original Euler 8/8 and quadratic/Sturm audit 6/6 replay exactly. Inherits original probe, conditional two-time and dust-ledger dependencies. Physical admission, driven thermal state and MAT-001 are open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 exact prepared root Sobolev caps (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_PREPARED_SOBOLEV_CAPS_V1_REPORT_2026-11-30.md) gives whole-root outward interval caps for the shift through fifth derivative and seven adapted spatial Sobolev groups. The original lapse improvement and canonical measure are included. The two verified replays inherit the continuum root, smooth prepared data, original clock density and variational-limit review dependencies. The strong reference rate, numerical time and physical validity window remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 exact prepared strong reference rate (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_PREPARED_STRONG_RATE_V1_REPORT_2026-11-30.md) bounds the full prepared strong reference velocity, including both density compensation terms and finite partners. Original lapse, clock current and gauge dependencies remain inherited. The main and separate audit pass 4/4 and 7/7 with exact replay. Numerical inverse neighborhood, duration, uniqueness and physical EFT window remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 quantitative compatible inverse criteria (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_COMPATIBLE_INVERSE_NEIGHBORHOOD_V1_REPORT_2026-11-30.md) gives the adapted weak projected inverse and original four-row moving right inverse on explicit spatial neighborhoods. It inherits the moving projected inverse, nonlinear chart, canonical mean and prepared-data review dependencies. The 6/6 calculation and separate 5/5 audit replay exactly. Strong fixed-complement radius, actual drift, numerical duration and physical EFT validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 strong projected inverse (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_STRONG_PROJECTED_INVERSE_V1_REPORT_2026-11-30.md) certifies the prepared strong coefficient conditions and provides an adapted strong projected inverse with the original momentum mean and weighted auxiliary constant. Inherits original weak inverse, exact root and nonlinear chart dependencies. The 6/6 calculation and separate 5/5 audit replay exactly. Original fixed-complement radius, actual evolution rates, numerical duration and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 fixed complement for original constraint residuals (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_FIXED_COMPLEMENT_V1_REPORT_2026-11-30.md) bounds the original four-row inverse in fixed source directions, verifies the strong source norm on the exact root, and retains weighted means and off-range clock current. It inherits nonlinear chart, original residual, projected inverse and prepared-root review dependencies. The 6/6 calculation and separate 5/5 audit replay exactly. The source-chart radius, actual evolution rates, time of residence, uniqueness and physical window remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 reconstructed fixed-complement coefficient allowance (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_FIXED_COEFFICIENT_LIFT_V1_REPORT_2026-11-30.md) verifies the ordinary kinetic inverse and mixed derivative caps using the original lapse-gradient frame lift. It transfers all seven fixed-complement coefficient tolerances to an explicit reconstructed strong-field ball. Inherits the continuum root, original ordinary Legendre map, weighted coordinate and fixed-complement review dependencies. Both receipts replay exactly. Source-chart radius, additional projected/energy constants, numerical residence, uniqueness and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 strong nonlinear clock and momentum reconstruction (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_STRONG_CLOCK_MOMENTUM_LIFT_V1_REPORT_2026-11-30.md) integrates the projected negative auxiliary row at finite amplitude and reconstructs the original weighted momentum, retaining all original finite residuals. It quantifies displacement before the scalar trace solve and inherits exact-root, weighted-momentum, fixed-complement and strong projected-inverse review dependencies. Main and separate audit replay exactly. Nonlinear scalar trace inverse radius, full finite charge corrections, numerical duration, uniqueness and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 quantitative nonlinear scalar projected trace solve (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_SCALAR_TRACE_RADIUS_V1_REPORT_2026-11-30.md) bounds the original affine other-action, its lapse improvement and the compensated scalar residual, then gives an explicit local projected source radius and strong derivative bounds. Inherits ordinary action, exact-root, clock/momentum reconstruction and projected inverse dependencies. Both 5/5 receipts replay exactly. Finite compatibility, time, uniqueness and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 quantified full spatial compatibility (30 November 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_FINITE_COMPATIBLE_RADIUS_V1_REPORT_2026-11-30.md) gives the positive-branch clock Legendre solve and nonlinear correction of the four original residuals on a conservative compatible kernel radius. Retains the off-range clock charge, original means and positive reconstructed density. Inherits exact-root, force, projected trace chart, weighted reconstruction and fixed-complement review dependencies. Both receipts replay exactly. Evolution bounds, numerical duration, uniqueness and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 actual uniform clock and auxiliary background rates (1 December 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_UNIFORM_FAST_BACKGROUND_RATE_V1_REPORT_2026-12-01.md) connects the exact prepared force and material fields to the uniform actual clock and auxiliary action rates on the certified compatible ball. Inherits positive-branch Legendre, weighted shift, original clock current and auxiliary/constraint reconstruction dependencies. Both receipts replay exactly. Ordinary/density rates, mixed energy, numerical duration, uniqueness and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 uniform actual compatible reference background rate (1 December 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_UNIFORM_REFERENCE_BACKGROUND_RATE_V1_REPORT_2026-12-01.md) derives ordinary and anchored corrected-density rates and the fixed original residual kernel extraction. Inherits exact prepared and compatible chart, weighted shift, ordinary action, original clock current and force review dependencies. Both receipts replay exactly. Mixed energy and recovery, numerical duration, uniqueness and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 numerical reciprocal graph norm and coefficient rates (1 December 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_RECIPROCAL_GRAPH_NUMERICAL_RATE_V1_REPORT_2026-12-01.md) certifies actual adapted positive-force partials and inserts them in both reciprocal graph norm and drift bounds on the compatible ball. Inherits the full clock force, spatial chart, actual vector field, graph and periodic-weight review dependencies. Both final receipts replay exactly. Mixed metric work, cutoff recovery, time, uniqueness and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 ordinary Ward principal energy on the compatible neighborhood (1 December 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_ORDINARY_WARD_NEIGHBORHOOD_V1_REPORT_2026-12-01.md) continues the V4 Ward symmetrizer and stationary compensation from the prepared root through the general planar curvature trace and actual shift Schur action. Inherits original ordinary action, compatible background, Ward and derivative review dependencies. Both receipts replay exactly. Mixed energy work, cutoff recovery, numerical time, uniqueness and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 numerical first mixed change on the compatible ball (1 December 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_FIRST_MIXED_CHANGE_NEIGHBORHOOD_V1_REPORT_2026-12-01.md) bounds both actual spatial cross coefficients, the first periodic mixed inverse and its time term. Retains the normalized measure, original material geometry, canonical density and means. Inherits full mixed tangent, reciprocal graph, ordinary Ward and positive force review dependencies. Both receipts replay exactly. Potential/second change, mixed work, numerical duration and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 projected constraint block and weighted Green bounds (1 December 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_PROJECTED_GREEN_ON_ACTUAL_BALL_V1_REPORT_2026-12-01.md) bounds the actual fixed-adapted projected trace, momentum and auxiliary reconstruction and the weighted elliptic Green map and its time derivative. Inherits canonical action, positive clock Legendre branch, compatible chart, projected inverse and moving weighted Green review dependencies. Main and separate audit replay exactly. Full coupled potential lift, mixed energy, numerical residence and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 uniform combined spatial potential inverse (1 December 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_FULL_POTENTIAL_ON_ACTUAL_BALL_V1_REPORT_2026-12-01.md) bounds the full spatial first-force potential inverse on the actual compatible ball with free ordinary slots and finite partners fixed. Inherits the canonical weak constraint, positive force, exact geometry lift, prepared projected potential and weighted Green dependencies. Both receipts replay exactly. Coupled energy, numerical residence and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 actual second periodic change and isolated work (1 December 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_SECOND_CHANGE_ON_ACTUAL_BALL_V1_REPORT_2026-12-01.md) quantifies the actual second periodic change and isolated energy work. Inherits the actual canonical second force row, first mixed change, ordinary Ward, reciprocal graph and frequency-split controls. Both final receipts replay exactly. Full mixed remainders, residence and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 full principal commutator remainder of both changes (1 December 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_FIRST_CHANGE_REMAINDER_ON_ACTUAL_BALL_V1_REPORT_2026-12-01.md) quantifies the principal commutators and isolated time terms of both actual periodic changes. Inherits the coupled principal generator, ordinary Ward and reciprocal graph energies, differentiated force row, inverse potential and second-change dependencies. Both final receipts replay exactly. Original reconstructed sources, full mixed energy, residence and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 weighted force potential rate transfer (1 December 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_WEIGHTED_POTENTIAL_RATE_TRANSFER_V1_REPORT_2026-12-01.md) bounds the spatial and weak rate transfer of the actual first-force weighted potential through the canonical material Legendre rates and inherited mean projection. Inherits the first-force and geometry sources, canonical weak reconstruction and weighted Green inverse dependencies. Both final receipts replay exactly. Physical-norm slot rates, complete mixed energy, numerical residence and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 full weighted potential in the physical tangent norm (1 December 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_PHYSICAL_TANGENT_RATE_LIFT_V1_REPORT_2026-12-01.md) composes the exact compatible weak Euler, conserved dust and weighted momentum/curvature rates with the full force-potential transfer. Inherits canonical constraints, compatible density and dust current, original momentum means and first-force potential dependencies. Both final receipts replay exactly. Other source rows, full mixed energy, numerical residence and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 full conditional coupled mixed energy (1 December 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_FULL_MIXED_ENERGY_ACTUAL_BALL_V1_REPORT_2026-12-01.md) composes all ordinary and fast source terms with the two periodic changes and the original finite partners. Inherits original action, compatible tangent, ordinary and graph estimates and projected inverse dependencies. Both receipts passed and replayed exactly. Finite-partner evolution, numerical residence and physical validity stay open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 coupled energy with original finite partners (1 December 2026)
+
+[Owning report](../Gates/RES-001/RES001_RTAU_MIXED_FINITE_PARTNER_ENERGY_V1_REPORT_2026-12-01.md) includes the original finite partner equations in the compatible autonomous tangent energy. Inherits full mixed energy, chart, canonical rate and weighted shift review dependencies. Both receipts passed and replayed exactly. Higher cutoff recovery, numerical residence and physical validity stay open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.

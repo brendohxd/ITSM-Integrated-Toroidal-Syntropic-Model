@@ -1,5 +1,12 @@
 # ITSM Changelog & Archive History
 
+## Coupled energy and B1 matching — 30 November–1 December 2026
+
+- **A09.2 constraints and inverse.** The certified compatible spatial neighborhood now includes the original constraints and charges, the weighted Green inverse, and a [combined spatial potential inverse](Theory/Gates/RES-001/RES001_RTAU_FULL_POTENTIAL_ON_ACTUAL_BALL_V1_REPORT_2026-12-01.md) bounded by 1.05 in the original norm.
+- **A09.2 conditional energy.** Both periodic changes, the reconstructed source rates and the [finite-partner equations](Theory/Gates/RES-001/RES001_RTAU_MIXED_FINITE_PARTNER_ENERGY_V1_REPORT_2026-12-01.md) now fit a single estimate. The estimate applies on smooth compatible jets. Cutoff recovery, residence through the target interval and the dynamical coupling error remain open.
+- **A16.3/A14 independent control.** The [free-geometry comparison](Theory/Gates/RES-001/RES001_R4C1_PORTAL_FREE_GEOMETRY_MATCH_V1_REPORT_2026-11-30.md) excludes a change in the matched bare portal strength on the registered homogeneous B1 branch. The remaining conformal direction preserves the normalized response. The physical response window and independent matter-force matching remain open.
+- **Status.** R-tau remains unadopted. Rule-9 review is deferred. Original rejected and superseded evidence remains available.
+
 ## Prepared coupling, evolution bounds and B1 matching — 28–29 November 2026
 
 - **A09.2 action comparison.** Direct Euler variation and Ward/Schur reduction agree on the prepared two-by-two projection with differentiated constraints. The B configuration entry is strictly positive in the registered phase convention. The other three signed enclosures include zero. The reverse canonical transpose and distinct rate weights were established on the prepared first jets. [Prepared matrix and reverse pairing](Theory/Gates/RES-001/RES001_RTAU_A_COLUMN_REVERSE_V1_REPORT_2026-11-28.md).

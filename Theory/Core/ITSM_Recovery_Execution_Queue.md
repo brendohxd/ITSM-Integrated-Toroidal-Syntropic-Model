@@ -1,5 +1,9 @@
 # ITSM recovery execution queue
 
+### 1 December 2026 checkpoint
+
+A09.2 now has a [conditional coupled energy estimate](../../Theory/Gates/RES-001/RES001_RTAU_MIXED_FINITE_PARTNER_ENERGY_V1_REPORT_2026-12-01.md) including the original weighted means and metric moduli. The bound is too coarse to certify evolution to `t=0.05`. The next step is [higher recovery and consistency at cutoff](../../Theory/Gates/RES-001/RES001_RTAU_DISCRETE_FAST_RECOVERY_V1_REPORT_2026-11-30.md). The [B1 free-geometry test](../../Theory/Gates/RES-001/RES001_R4C1_PORTAL_FREE_GEOMETRY_MATCH_V1_REPORT_2026-11-30.md) finds a conformal degeneracy that leaves the normalized response and matched portal strength unchanged. Physical admission and MAT-001 remain open.
+
 **Branch:** `recovery/v12-core-architecture`
 **Queue opened:** 2026-08-05
 **Queue reconciled:** 2026-09-29
