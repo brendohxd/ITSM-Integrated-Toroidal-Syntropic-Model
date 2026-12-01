@@ -1,17 +1,26 @@
 # ITSM Changelog & Archive History
 
-## Fixed-charge clock reconstruction — 1 December 2026
+<a id="a092-moving-domain-estimates-and-residence-limits-1-december-2026"></a>
 
-- **Fixed-chart residence.** The weighted clock mean grows faster than 1/12 and exceeds the certified fixed width by t = 2.4e-440. This bounds the certificate in benchmark time. [Residence calculation](Theory/Gates/RES-001/RES001_RTAU_FIXED_BALL_CLOCK_EXIT_V1_REPORT_2026-12-01.md).
-- **Exact charge reconstruction.** The conserved charge determines the clock mean from the shape, with the off-auxiliary term and original lapse retained. Both packages and their audits replay byte for byte. Useful evolution time, coupling error and physical admission remain open. [Clock reconstruction](Theory/Gates/RES-001/RES001_RTAU_CLOCK_MEAN_ELIMINATION_V1_REPORT_2026-12-01.md).
-- **Simultaneous trace and shape solve.** The joint static radius is 1e-310 in the combined trace and source norm, with the normalized charge margin stated explicitly. Main and separate controls passed 6/6 and 5/5 and replayed exactly. The actual rate, physical residence and coupling error remain open. [Derivation and receipts](Theory/Gates/RES-001/RES001_RTAU_JOINT_SHAPE_RADIUS_V1_REPORT_2026-12-01.md).
+## A09.2 moving-domain estimates and residence limits — 1 December 2026
 
-## Coupled energy and B1 matching — 30 November–1 December 2026
+- **Conditional evolution estimates**
+  - The first recentered chart follows the prepared action tangent with the registered spatial constraint correction.
+  - The weak predictor residual has integrated bound below \(10^{-434}\) on its registered segment.
+  - Mixed forcing, affine potential transfer, material Green work, reciprocal potential rate and weak auxiliary work have separate bounded components.
+  - Remaining source work still prevents a useful residence-time or coupling-error bound.
+  - **Evidence:** [Recentered chart](Theory/Gates/RES-001/RES001_RTAU_FIRST_MOVING_CENTER_V2_REPORT_2026-12-01.md) · [Predictor defect](Theory/Gates/RES-001/RES001_RTAU_PREDICTOR_DEFECT_V1_REPORT_2026-12-01.md) · [Mixed forcing](Theory/Gates/RES-001/RES001_RTAU_PREDICTOR_MIXED_FORCING_V1_REPORT_2026-12-01.md) · [Affine transfer](Theory/Gates/RES-001/RES001_RTAU_AFFINE_FORCING_NORM_V3_REPORT_2026-12-01.md) · [Material Green work](Theory/Gates/RES-001/RES001_RTAU_MATERIAL_GREEN_WORK_V1_REPORT_2026-12-01.md) · [Reciprocal rate](Theory/Gates/RES-001/RES001_RTAU_RECIPROCAL_POTENTIAL_RATE_V1_REPORT_2026-12-01.md) · [Weak auxiliary work](Theory/Gates/RES-001/RES001_RTAU_WEAK_AUXILIARY_POTENTIAL_V2_REPORT_2026-12-01.md).
+- **Residence obstruction on current certificates**
+  - The static joint trace/shape radius is \(10^{-310}\).
+  - Charge drift exhausts the fixed joint graph before \(10^{-246}\); a separate fixed-chart certificate exits by \(t=2.4\times10^{-440}\).
+  - These are conservative certificate-specific bounds, not physical lifetimes or an all-action no-go.
+  - **Evidence:** [Joint shape radius](Theory/Gates/RES-001/RES001_RTAU_JOINT_SHAPE_RADIUS_V1_REPORT_2026-12-01.md) · [Joint charge drift](Theory/Gates/RES-001/RES001_RTAU_JOINT_CLOCK_DRIFT_V1_REPORT_2026-12-01.md) · [Fixed-chart exit](Theory/Gates/RES-001/RES001_RTAU_FIXED_BALL_CLOCK_EXIT_V1_REPORT_2026-12-01.md).
+- **Disposition and next route**
+  - R-tau remains unadopted; `physics_pass=false`; physical admission, complete source control, useful evolving-domain residence and dynamical coupling error remain open.
+  - When the paused goal is resumed, test an evolving center or wider supported charge domain and close the remaining source/energy estimates.
+  - Rule-9 review remains deferred; no gate clearance follows.
 
-- **A09.2 constraints and inverse.** The certified compatible spatial neighborhood now includes the original constraints and charges, the weighted Green inverse, and a [combined spatial potential inverse](Theory/Gates/RES-001/RES001_RTAU_FULL_POTENTIAL_ON_ACTUAL_BALL_V1_REPORT_2026-12-01.md) bounded by 1.05 in the original norm.
-- **A09.2 conditional energy.** Both periodic changes, the reconstructed source rates and the [finite-partner equations](Theory/Gates/RES-001/RES001_RTAU_MIXED_FINITE_PARTNER_ENERGY_V1_REPORT_2026-12-01.md) now fit a single estimate. The estimate applies on smooth compatible jets. Cutoff recovery, residence through the target interval and the dynamical coupling error remain open.
-- **A16.3/A14 independent control.** The [free-geometry comparison](Theory/Gates/RES-001/RES001_R4C1_PORTAL_FREE_GEOMETRY_MATCH_V1_REPORT_2026-11-30.md) excludes a change in the matched bare portal strength on the registered homogeneous B1 branch. The remaining conformal direction preserves the normalized response. The physical response window and independent matter-force matching remain open.
-- **Status.** R-tau remains unadopted. Rule-9 review is deferred. Original rejected and superseded evidence remains available.
+<a id="prepared-coupling-evolution-bounds-and-b1-matching-2829-november-2026"></a>
 
 ## Prepared coupling, evolution bounds and B1 matching — 28–29 November 2026
 

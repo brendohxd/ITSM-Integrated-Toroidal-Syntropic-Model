@@ -1,0 +1,1244 @@
+% Mutable full-length main manuscript: reader-led alpha.16 revision.
+% Alpha.13 architecture and scoped R4C1 evidence retain distinct status.
+% The preceding working source/PDF and original alpha.13 artifacts are preserved.
+\documentclass[aps,prd,10pt,twocolumn,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
+
+% Silence benign revtex4-2 / nameref collision warning
+\usepackage{silence}
+\WarningFilter{nameref}{The definition of}
+
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage[colorlinks=true, allcolors=blue]{hyperref}
+\usepackage[many]{tcolorbox}
+% \usepackage[section]{placeins}
+
+% This working source is not a frozen release and does not use the legacy
+% auto-synced version file.
+\newcommand{\itsmVersion}{12.0-alpha.16-working}
+
+% Aggressive float relaxation to minimize white space gaps
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\bottomfraction}{0.95}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\floatpagefraction}{0.95}
+
+% Streamlined Graphic Paths: Targets precise Asset subdirectories
+\graphicspath{{./}{../Assets/Figures/}{../Assets/SPARC_Batch_Outputs/}}
+
+
+\begin{document}
+
+\title{The Integrated Toroidal-Syntropic Model: Geometry, Conditional Dynamics, and an Evidence-Bounded Research Programme}
+\hypersetup{pdftitle={The Integrated Toroidal-Syntropic Model: Geometry, Conditional Dynamics, and an Evidence-Bounded Research Programme},pdfauthor={Brendon Boyd}}
+
+\author{Brendon Boyd}
+\email{brendon.boyd@itsm-cosmology.org}
+\thanks{ORCID: 0009-0007-4177-2612 | Licensed under Creative Commons Attribution 4.0 International.}
+\affiliation{Independent Researcher, Burswood, Western Australia, Australia}
+\date{Working main-manuscript draft \itsmVersion\ | Compiled \today}
+
+\begin{abstract}
+The Integrated Toroidal-Syntropic Model (ITSM) investigates whether a finite-density vacuum condensate, circulation on compact spatial sections, and exchange with matter and a reservoir can contribute to gravitational phenomena. This manuscript first introduces that physical proposal, then develops its candidate equations and distinguishes their mathematical consequences from observational hypotheses. A compact flat $T^3$ geometry and Dynamic Scale Matching are postulates. The relations $a_0=cH_0/(2\pi)$ and $C_{\rm proj}=2/3$ define a conditional galactic ansatz; their physical normalization is not yet derived from a completed matter coupling. The current derived state is an \emph{action-derived, fixed-case conditional state}: the separate R4C1 candidate supplies finite-mode identities, finite-time evolution controls, and perturbative reconstructions on declared backgrounds, together with unresolved energy and propagation obstructions.
+
+The SPARC, expansion-history, Casimir-anisotropy, Bullet-Cluster, JWST, and pulsar-timing material is presented as exploratory comparisons and proposed tests. Previously reported values and figures remain identifiable, but neither fitted agreement nor an illustrative mechanism is treated as an established cross-domain prediction. Physical matching, all-mode stability, a healthy general-relativistic limit, and a complete cosmological likelihood remain open. Detailed numerical checks and their domains are collected in an appendix so that the physical argument can be read independently of the verification record.
+\end{abstract}
+
+\maketitle
+
+\section{\label{sec:intro}Introduction}
+
+Galactic rotation curves, the expansion-rate discrepancy, and early structure formation motivate tests of gravitational and matter models beyond the standard $\Lambda$CDM reference \cite{rubin,jwst_labbe,planck,riess2022}. ITSM asks a specific question: can a vacuum condensate with global circulation and compact boundary conditions produce additional gravitational response while retaining the successful local limits of General Relativity? An observational discrepancy motivates this question; it does not select its answer.
+
+The proposed physical picture has three ingredients. A finite-density condensate provides local excitations and possible matter response. Periodic spatial identifications admit winding sectors and affect the allowed modes. An explicitly specified reservoir or exchange sector would make the condensate an open subsystem while conserving the stress-energy of the full system. These ingredients define the research programme. Their identification with dark-matter-like dynamics or an effective dark-energy component must be derived and tested.
+
+\begin{tcolorbox}[colback=blue!3!white,colframe=blue!45!black,title=\textbf{Present result}]
+\textbf{Action-derived, fixed-case conditional state.} Some identities and evolution estimates are established for specified candidate equations and backgrounds. The physical force law and cosmology remain conditional. Section~\ref{sec:current_results} explains that distinction; Appendix~\ref{sec:r4c1} gives the detailed numerical record.
+\end{tcolorbox}
+
+\paragraph{Reading order.}
+Sections~\ref{sec:historical} and \ref{sec:alpha13_mechanisms} introduce the plenum, the wake analogy, and the spatial postulates. Section~\ref{sec:math} sets out candidate action and response formulas, identifying missing steps where they occur. The subsequent sections describe the scoped mathematical results, galaxy comparisons, cosmological controls, and proposed observational tests.
+
+\paragraph{Meaning of a result.}
+Here \emph{postulate} denotes an input to the model; \emph{Conditional} denotes a consequence requiring a stated assumption; and \emph{Derived (scoped)} denotes a mathematical result for declared equations and domains. A reported fit is assessed with its data selection, nuisance treatment, and likelihood. The wider observational ambitions remain hypotheses until the same physically admissible theory predicts them.
+
+
+\section{Proposed plenum architecture}
+\label{sec:historical}
+The physical proposal is that the vacuum has a nonzero condensate order parameter whose excitations and circulation sectors can interact with matter. \emph{Plenum} names this proposed medium. The question is whether its equations produce the gravitational response attributed to unseen matter, with acceptable conservation, propagation, and local-gravity limits.
+
+\begin{tcolorbox}[colback=orange!5!white,colframe=orange!60!black,title=\textbf{Status of the mechanism}]
+The wake, exchange, and scale-matching mechanisms below are proposed physical ingredients. The original alpha.13 source and PDF remain preserved separately. This working text states each ingredient at its current scope rather than reproducing the original claims as established conclusions.
+\end{tcolorbox}
+
+\subsection{The acoustic-wake analogy}
+A moving object can disturb a medium and excite a wake. ITSM uses this analogy to motivate a possible condensate response to baryonic matter (Fig.~\ref{fig:3d_wake_analogy}). Establishing a gravitational wake requires a matter coupling, a solution of the condensate equations, and a relation between that solution and the metric. An acceleration scale $a_0$ is used in the proposed galactic law; it is not itself an energy or a Landau critical velocity.
+
+\begin{figure*}[htbp]
+    \centering
+    \includegraphics[width=\textwidth]{itsm_3d_wake_analogy.png}
+\caption{\footnotesize \textbf{Illustrative acoustic-wake construction.} \textbf{(A)} Prescribed two-dimensional velocity streamlines around a baryonic node, with a nominal $g_N=a_0$ boundary. \textbf{(B)} A surface representing a chosen effective perturbation profile $\Delta\rho_{\rm eff}$. This is a visualization of the proposed mechanism, not an action-derived hydrodynamic or gravitational solution. The lock/shear annotations in the retained artwork are scenario labels. Source: \texttt{itsm\_3d\_fluid\_dynamics.py}.}
+    \label{fig:3d_wake_analogy}
+\end{figure*}
+
+The proposed coefficient $C_{\rm proj}=2/3$ is motivated by comparing a two-dimensional transverse projector with a three-dimensional spatial identity. That trace identity is exact for those projectors. Identifying it with a universal matter response, independent of source morphology, is an additional physical assumption examined in Sec.~\ref{sec:projection}.
+
+The attraction of a common physical origin is its potential for cross-scale tests: the same admissible action and independently fixed inputs would need to describe galaxies, expansion, and perturbations. The proposed $[1.08,\pi]\,\mathrm{nHz}$ resonance, $H_t/H_p=13/12$ comparator, approximately $8.3\%$ anisotropy, and near-constant effective late-time energy density are candidate targets discussed below. Their coexistence in a model sketch does not establish that one mechanism predicts all four.
+
+Figure~\ref{fig:flowchart} organizes the proposed physical ingredients and their route to observables. A common origin for several phenomena would be valuable if the same admissible action and independently fixed inputs supplied all predictions. The diagram identifies that required bridge without treating an uncompleted mechanism as a comparative success.
+
+\begin{figure*}[htbp]
+    \centering
+    \includegraphics[width=0.96\textwidth]{itsm_model_architecture_conditional_v1.pdf}
+    \caption{\footnotesize \textbf{Proposed architecture and physical dependencies.} The condensate, compact geometry, matter, and reservoir are inputs to the candidate programme. A normalized action, admissible modes, matter coupling, and metric response are needed before predicting the listed observables. R4C1 supplies scoped mathematical controls; it does not bypass that bridge. This diagram replaces the older comparative-success matrix.}
+    \label{fig:flowchart}
+\end{figure*}
+
+A distinctive programme would connect these scales without changing its action or retuning its coefficients for each dataset. Such a connection must first yield an observable with a defined null model. A PTA feature or a CMB anomaly alone would neither validate the entire programme nor uniquely identify the spatial topology.
+
+\subsection{\label{sec:bianchi}Conservation and proposed subsystem exchange}
+
+In a generally covariant description, the complete on-shell stress-energy must satisfy $\nabla_\mu T_{\rm total}^{\mu\nu}=0$. Individual matter and plenum sectors may exchange energy-momentum through a current $Q^\nu$. Here \emph{syntropic} is the programme's name for the proposed exchange/reservoir sector; the term does not independently specify an entropy law or a microscopic interaction.
+
+One proposed closure makes $Q^\nu$ proportional to the expansion scalar $\Theta=\nabla_\mu u^\mu$. This makes the exchange vanish when the chosen congruence has $\Theta=0$. It does not by itself derive a redshift dependence, establish that every bound system has zero expansion, or prove agreement with BAO or local conservation tests.
+
+Section~\ref{sec:source_vector} gives the candidate continuity equations and explains the missing action-level identification of the current. Spatial compactness alone supplies no reservoir and no net physical intake through the identified faces of a periodic fundamental domain.
+
+The candidate microphysical sound-speed expression in Sec.~\ref{sec:microphysics}, Eq.~\ref{eq:micro_cs2}, approaches unity in a kinetic-dominated limit under its stated normalization. A proposed scalar-sector limit retained from alpha.13 is
+
+where $X$ is the corresponding normalized kinetic variable. This is a scalar-sector asymptote, rather than an equality between a scalar Lagrangian and the Einstein--Hilbert curvature term:
+
+\begin{equation}
+\lim_{X \to \infty} \mathcal{L}_P(X) = M_P^2 X
+\end{equation}
+
+Recovering General Relativity also requires the metric equations, matter response, constraint structure, and observable PPN parameters to approach the appropriate limit. A high-acceleration asymptote of one scalar expression does not establish that full result.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{itsm_thermodynamic_decoupling_publication.png}
+\caption{\footnotesize \textbf{Illustrative condensation/decoupling profile.} The prescribed state function $\Xi(z)$ uses a nominal transition $z_c\approx3400$ and marks recombination near $z\approx1100$. This profile visualizes an assumption about suppression of the extra response. Preserved CMB peaks require an independently derived perturbation hierarchy and likelihood; the plotted switch is not that test. Source: \texttt{itsm\_thermodynamic\_decoupling.py}.}
+    \label{fig:thermodynamic_decoupling}
+\end{figure}
+
+\section{Geometry and scale-matching postulates}
+\label{sec:alpha13_mechanisms}
+
+Condensed-matter analog gravity provides examples of excitations propagating on effective backgrounds \cite{barcelo,volovik}. ITSM proposes a finite-density vacuum condensate on compact spatial sections. Its intuitive bookkeeping uses the following quantities, while leaving the microscopic parameters and their matching explicit:
+\begin{enumerate}
+\item $M_b$: the baryonic source, informally the stirrer.
+\item $H_0$: the cosmological expansion-rate input used in scale matching.
+\item $\chi=2\pi$: the chosen angular normalization in the circulation construction. It is not the Euler characteristic of $T^3$.
+\end{enumerate}
+
+
+\subsection{The compact flat geometry and observational conditions}
+
+\paragraph{Why the 3-Torus ($T^3$)?}
+The baseline geometry is $T^3$: three independent periodic spatial identifications. A rectangular cell with opposite faces identified is a useful fundamental-domain picture. Neither a preferred rotation axis nor a one-poloidal/two-toroidal split is selected by topology alone. The following assumptions and restrictions must remain distinct:
+\begin{enumerate}
+\item \textbf{Local flatness:} the quoted Planck 2018 curvature constraint $\Omega_k=0.0007\pm0.0019$ \cite{planck} motivates a nearly flat background. It does not uniquely determine the global manifold.
+\item \textbf{Compactness:} $T^3$ is a simple compact flat choice with three periodic directions. Selecting it from other spatial geometries is a model assumption.
+\item \textbf{Circulation:} quantized winding requires a condensate phase and specified boundary conditions. The circulation state and its energy are physical inputs, not consequences of the word torus alone.
+\item \textbf{Scale matching:} $L_T=c/H_0$ is the Dynamic Scale Matching Postulate. Compatibility with CMB topology tests must be calculated on the same geometry and background \cite{planck_topology}; the Hubble radius is not a general causal visibility cutoff.
+\end{enumerate}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{itsm_t3_fundamental_domain.pdf}
+    \caption{\footnotesize \textbf{A flat $T^3$ fundamental domain.} Opposite faces of the three-dimensional cell are identified. The diagram represents compact spatial geometry rather than a doughnut surface embedded in ordinary three-dimensional space. A preferred flow axis, condensate state, domain size, and anisotropic expansion must be specified separately; no $13/12$ expansion result follows from the picture.}
+    \label{fig:toroidal_manifold}
+\end{figure}
+
+Table~\ref{tab:covariant} translates the intuition into candidate mathematical objects. It is a map of proposed roles, not a derivation of their couplings.
+
+\begin{table*}[htbp]
+\centering
+\caption{\footnotesize Proposed correspondence between the plenum intuition and covariant variables.}
+\label{tab:covariant}
+\begin{tabular}{lll}
+\toprule
+\textbf{Analogy} & \textbf{Proposed role} & \textbf{Mathematical object} \\
+\midrule
+Propeller / Stirrer & Acoustic Phonon Emitter (Baryons) & Stress-Energy Tensor ($T_{\mu\nu}^{(b)}$) \\
+Viscous Ocean & Superfluid Plenum (BEC) & Plenum Lagrangian ($\mathcal{L}_P(\phi,\nabla\phi)$) \\
+Acoustic Wake & Candidate extra response & Effective kinetic term ($L_P(X)$) \\
+Continuous Current & Circulation Quantization & Toroidal Constraint ($\chi=2\pi$) \\
+Reservoir / Throughput & Candidate subsystem exchange & Exchange current ($Q^\nu$) \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{\label{sec:math}Candidate actions and conditional dynamics}
+
+\paragraph{Status and notation.}
+The complex-condensate action, scale-compensator proposal, and square-root interpolation below are candidate layers. They have not been matched into one completed physical action, and they are not interchangeable with the R4C1 action. The symbol $X$ is used with different field normalizations. Whenever $X/a_0^2$ occurs, the normalization must give $X$ the dimensions of acceleration squared; a canonical scalar kinetic invariant or a particle kinetic energy cannot be substituted without the missing conversion factors. Similarly, an energy scale, a wavenumber cutoff, and an acceleration must not be identified without units and matching.
+
+\subsection{Circulation and the conditional acceleration scale}
+Quantized circulation is a property of a specified condensate phase. ITSM additionally assigns a macroscopic circulation scale $\kappa_{\rm cosmo}=c^2/H_0$ and uses the angular normalization $2\pi$ to define the following acceleration scale. Those assignments are postulates; dimensional consistency does not select them uniquely:
+\begin{equation}
+a_0 = \frac{c H_0}{2\pi} \approx 1.08 \times 10^{-10} \text{ m/s}^2
+\end{equation}
+The displayed value fixes a candidate scale once $H_0$ and the scale-matching convention are supplied. A derivation of the physical coefficient would have to recover it from the same matter-coupled action without using the observed galactic value as a target. No perfect interpolation or universal force law follows from this identification alone.
+
+\subsection{\label{sec:microphysics}Condensate action and microphysical assumptions}
+
+A complex scalar field $\Phi$ is a possible condensate starting point. The following action records the proposed kinetic, potential, and interaction sectors. A nonzero order parameter, finite density, a state, and the interaction with matter must still be specified; compact boundary conditions alone do not supply them.
+
+\begin{equation}
+\mathcal{S}_{\text{plenum}} = \int d^4x \sqrt{-g} \left[ -\frac{1}{2} g^{\mu\nu} \partial_\mu \Phi^* \partial_\nu \Phi - \mathcal{V}(\Phi) + \mathcal{L}_{\text{int}} \right]
+\end{equation}
+
+Here $\mathcal L_{\rm int}$ denotes the missing matter--condensate interaction. Its coefficient is not fixed by a transverse trace identity. The potential retained for discussion is
+
+\begin{equation}
+\mathcal{V}(\Phi) = -\frac{1}{2} m^2 |\Phi|^2 + \frac{1}{4} \lambda |\Phi|^4
+\end{equation}
+
+The illustrative choice $m\sim10^{-22}\,\mathrm{eV}$ is motivated by ultralight-field models \cite{hui_ultralight}; it is not a derived ITSM mass. Alpha.13 quoted $\xi=\hbar/(mv_{\rm gal})\sim0.1\,\mathrm{kpc}$ for $v_{\rm gal}\sim150\,\mathrm{km/s}$, $\kappa_{\rm OF}=h/m\approx3.72\times10^{24}\,\mathrm{m^2/s}$, and $\kappa_{\rm cosmo}\sim3.8\times10^{34}\,\mathrm{m^2/s}$. Their ratio $n=mc^2/(hH_0)\approx1.02\times10^{10}$ is a comparison of chosen scales. It neither selects an integer winding sector nor demonstrates a dynamically coherent vortex population. With $\Phi=|\Phi|e^{i\theta}$ and a timelike phase gradient, the proposed normalized velocity is
+
+\begin{equation}
+u^\mu = \frac{\partial^\mu \theta}{\sqrt{-g^{\alpha\beta}\partial_\alpha \theta \partial_\beta \theta}}
+\end{equation}
+
+A nonthermal condensate requires a production and thermalization history, including its density, state, and interactions with the CMB. Alpha.13's quoted thermal estimate $\sim10^{-27}\,\mathrm K$ does not supply that history. Its proposed compactification energy estimate was
+
+\begin{equation}
+\Delta E_{\text{topo}} \approx \frac{\hbar c}{R_H} = \frac{\hbar H_0}{2\pi}
+\end{equation}
+
+This displayed estimate is retained as an unresolved normalization issue: with $R_H=c/H_0$, the middle expression is $\hbar H_0$, rather than $\hbar H_0/(2\pi)$. It is not adopted here as a derived gap or as evidence that thermalization is avoided.
+
+The proposed sound-speed expression below also requires a consistent background and potential convention. The earlier choice $v=\sqrt{-m^2/\lambda}$ is not supplied as an admissible vacuum solution of the displayed potential for positive $m^2,\lambda$; its sign and normalization must be reconciled before using this expression physically:
+
+\begin{equation}\label{eq:micro_cs2}
+c_s^2 = \frac{\partial P}{\partial \rho} = \frac{\dot{\theta}^2 - m^2 - \lambda v^2}{\dot{\theta}^2 + m^2 + \lambda v^2}
+\end{equation}
+
+Formally, the displayed ratio approaches unity when $\dot\theta^2$ dominates its mass and potential terms. This algebraic limit does not determine the condensate state, its all-mode stability, or the metric light cone.
+
+\subsection{A square-root interpolation candidate}
+A phenomenological response can be chosen to become a small fraction of the Newtonian contribution at high acceleration. This requirement motivates testing interpolation functions. It neither proves that the response is unique nor derives it from $T^3$ topology.
+
+The kinetic invariant $X=-\tfrac12\nabla_\mu\phi\nabla^\mu\phi$ needs the normalization specified above before comparison with $a_0^2$. Figure~\ref{fig:covariant_stability} contrasts prescribed response profiles. A growing or decaying scalar correction cannot be identified with an observed PPN parameter without deriving the metric response.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{itsm_drag_saturation_publication.png}
+\caption{\footnotesize \textbf{Prescribed response profiles.} The plotted saturation/decay functions illustrate an intended suppression of extra response at large normalized kinetic variable. They are not a comparison of computed PPN parameters and do not establish Cassini compliance. Source: \texttt{itsm\_drag\_saturation.py}.}
+    \label{fig:covariant_stability}
+\end{figure}
+
+One proposed correction uses a function of $X/a_0^2$ that is analytic near zero and scales as $\sqrt X$ at large positive $X$. These are chosen asymptotes of the correction; they do not determine the complete kinetic Lagrangian or its high-acceleration force law.
+
+The Born--Infeld-like root below is one candidate with those qualitative limits. The original uniqueness argument mixed requirements on the correction and on the total Lagrangian; it is not retained as a proof.
+
+\subsubsection{Conditions that the interpolation must satisfy}
+For a specified $P(X)$-type scalar theory, admissibility requires more than a choice of asymptotes. The following conditions must be checked on the same background and normalized action:
+
+\begin{enumerate}
+\item \textbf{Energy and kinetic structure:} $\mathcal H=2Xf'(X)-f(X)$ is a background energy expression in this convention. A physical no-ghost claim also requires the constrained quadratic kinetic form and its domain; $f'(X)>0$ alone is not a general positivity theorem.
+\item \textbf{Characteristics:} the scalar expression $c_s^2=f'(X)/(f'(X)+2Xf''(X))$ must be applied to the complete normalized kinetic function. For positive denominator, $X>0$, and $f'(X)>0$, the condition $c_s^2\le1$ would require $f''(X)\ge0$. The concave square-root correction does not itself satisfy that condition. The retained interpolation diagnostic reports an excursion near $c_s^2\approx1.11$--$1.12$; Sec.~\ref{sec:microcausality} states the unresolved causality question.
+\item \textbf{Domain and ultraviolet control:} periodicity does not imply that $f(X)$ must grow as $\sqrt X$ or that its energy is bounded above. A cutoff and a controlled approximation must be independently specified.
+\item \textbf{Vacuum regularity:} analyticity, $f(0)=0$, and a standard kinetic limit can be imposed as modelling requirements. Together with an asymptotic power they do not establish uniqueness of an interpolating function.
+\end{enumerate}
+
+The retained square-root correction is
+\begin{equation}
+f(X) = a_0^2 \left(\sqrt{1+\frac{X}{a_0^2}} - 1\right)
+\end{equation}
+It is a conditional interpolation ansatz. No topology-only uniqueness, ghost-freedom, or causal completion theorem is claimed for it.
+\subsection{\label{sec:projection}The transverse trace ratio and the missing coupling}
+
+The geometry of a transverse projector gives a simple $2/3$ ratio. The task is to determine whether a matter-coupled condensate action selects that projector, its normalization, and the corresponding force coefficient. The ratio alone does not answer that physical question.
+
+For the assumed condensate and a specified winding sector, the circulation relation is
+
+\begin{equation}
+\oint \mathbf{v} \cdot d\mathbf{l} = n \kappa_{\text{OF}}, \quad \kappa_{\text{OF}} = \frac{h}{m}, \quad n \in \mathbb{Z}
+\end{equation}
+
+The microscopic quantum is $\kappa_{\rm OF}=h/m$. Identifying a macroscopic scale $\kappa_{\rm cosmo}=c^2/H_0$ and a domain $L=c/H_0$ adds the scale-matching postulate. A ratio near $N\approx10^{10}$, as discussed in Sec.~\ref{sec:microphysics}, is not a derived selection rule for the condensate state.
+
+Laboratory toroidal condensates exhibit persistent flow, weak-link phenomena, and phase slips \cite{ryu_persistent_flow,ramanathan_weak_link}. Applying that physics to a cosmological medium requires its own coupling and excitation analysis. In particular, the particle kinetic energy $\tfrac12M_bv^2$, the field invariant $X$, a critical velocity, and an acceleration threshold are distinct quantities.
+
+For a local orthonormal spatial frame the identity metric is
+
+\begin{equation}
+\gamma_{\mu\nu} = \text{diag}(1, 1, 1)
+\end{equation}
+
+which maintains an invariant trace configuration corresponding to the bulk spatial dimensions:
+
+\begin{equation}
+\text{Tr}(\gamma_{\mu\nu}) = \gamma^\mu_\mu = 3
+\end{equation}
+
+Choose a unit spatial direction $n^\mu$. The projector onto its transverse plane is
+
+\begin{equation}
+h_{\mu\nu} = \gamma_{\mu\nu} - n_{\mu}n_{\nu}
+\end{equation}
+
+Its trace is
+
+\begin{equation}
+\text{Tr}(h_{\mu\nu}) = h^\mu_\mu = \gamma^\mu_\mu - n^\mu n_\mu = 3 - 1 = 2
+\end{equation}
+
+Taking the ratio of these traces defines the candidate geometric coefficient
+
+\begin{equation}
+C_{\text{proj}} = \frac{\text{Tr}(h_{\mu\nu})}{\text{Tr}(\gamma_{\mu\nu})} = \frac{2}{3}
+\end{equation}
+
+This identity holds for the chosen rank-two and rank-three projectors and does not require torus topology. A universal matter-response coefficient additionally requires a dynamical reason to average or project the interaction this way. The earlier estimate $\mathcal O((r/L)^2)\sim10^{-11}$ for $r\sim10\,\mathrm{kpc}$ and $L\sim4\,\mathrm{Gpc}$ is retained as a scale comparison, not a derived correction to a force law. Neither source-shape independence nor a physical anisotropic error bound follows from the trace identity.
+
+\textbf{Proposed momentum-exchange closure.}
+A vortex-ring analogy uses an energy scaling $\mathcal E_{\rm ring}\propto\rho_s\kappa_{\rm cosmo}^2\ln(\mathcal R/\xi)$ \cite{barcelo}. Alpha.13 proposed the following expression for momentum transfer:
+\begin{equation}
+\dot{p}_{\text{plenum}} = C_{\text{proj}} \cdot \rho_s \, \kappa_{\text{cosmo}} \cdot |\nabla \times \mathbf{v}_s| = \frac{2}{3}\, \rho_s \, \kappa_{\text{cosmo}} \cdot |\nabla \times \mathbf{v}_s|
+\end{equation}
+This is an unvalidated closure. With ordinary density, circulation, and vorticity units, the right side does not by itself have the units of momentum transfer per unit volume per unit time. Missing normalization and coupling factors must be derived before using it as a force or a rate.
+
+\textbf{Insertion into the candidate Lagrangian.}
+Equation~\ref{eq:plenum_shear_ansatz} inserts the chosen $2/3$ into a square-root correction. This insertion is an assumption about the interaction, rather than an action-derived consequence of the trace calculation.
+The correction $\tfrac23a_0^2(\sqrt{1+X/a_0^2}-1)$ therefore defines a candidate to test. Matter normalization and the map from its solutions to gravitational acceleration remain independent requirements.
+
+\textbf{What selects $2/3$?}
+A two-dimensional transverse subspace has two of the three spatial components. That explains the mathematical trace ratio. It does not determine a dissipative drag law or a coupling constant.
+Periodic boundary conditions alone do not remove longitudinal modes or momentum exchange along the chosen direction.
+The selection of active degrees of freedom must instead follow from the action, background state, and source coupling.
+The comparison with depolarization factors, whose sum is unity, is an analogy rather than a proof that this interaction has the same physical weighting.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\linewidth]{../Assets/Figures/itsm_23_factor_schematic.pdf}
+\caption{\footnotesize \textbf{The transverse-projector identity.} The retained schematic contrasts three bulk spatial components with two transverse components. Their trace ratio is $2/3$. Identifying that ratio with the physical coupling requires an additional derivation; the diagram is not a proof of a universal galactic law.}
+\label{fig:23_factor}
+\end{figure}
+
+Table~\ref{tab:mond_matrix} contrasts proposed interaction forms. A relation with fixed coefficients can be tested without fitting those coefficients, but the parameters of a completed underlying action may still be undetermined.
+
+For ITSM, the phenomenological choices $a_0=cH_0/(2\pi)$ and $C_{\rm proj}=2/3$ are held fixed in some controls. This is narrower than saying that the entire theory has zero free parameters. The compensator normalization, interaction strength, state, and observational nuisance parameters remain separate inputs.
+
+\begin{table*}[htbp]
+\caption{\label{tab:mond_matrix}Candidate interaction forms and their normalization status. The table compares constructions, not verified explanatory performance.}
+\begin{ruledtabular}
+\begin{tabular}{p{0.13\textwidth}p{0.40\textwidth}p{0.21\textwidth}p{0.16\textwidth}}
+\textbf{Framework} & \textbf{Interaction/interpolation example} & \textbf{Coefficient origin} & \textbf{Status} \\
+\hline
+\textbf{ITSM candidate} & $\mathcal{L}_{P} = -\frac{1}{2}f^2(\partial\psi)^2 -\frac{1}{2}V(\psi)\rho^2$ & Scale-compensator proposal & Matching open \\
+Standard MOND & $\mu(x)=x/\sqrt{1+x^2}$, with $x=g/a_0$ & Specified interpolation and acceleration scale & Empirical inputs \\
+SFDM \cite{sf_dm} & $\mathcal{L}_{\rm SF}\propto(2\alpha/3)X\sqrt{|X|}$ & Model-dependent EFT coefficients & Declared parameters \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+Holding a coefficient fixed makes a particular comparator more restrictive; it does not make an uncompleted interaction a fundamental physical constant. A positive result would require the same derived coupling to pass tests across different source geometries and scales.
+
+A further candidate mapping uses the rest-space projector $\Pi_{\mu\nu}=g_{\mu\nu}+u_\mu u_\nu$ for a normalized timelike $u^\mu$. Its rank is three in four-dimensional spacetime; it is distinct from the rank-two spatial transverse projector above. The proposed tensor is
+
+\begin{equation}
+\mathcal{T}_{\mu\nu} = \frac{2}{3} \Pi_{\mu\nu} X \left( 1 + \frac{X}{a_0^2} \right)^{-1/2}
+\end{equation}
+
+The displayed $\mathcal T_{\mu\nu}$ is a proposed response tensor, not the stress-energy obtained by varying a completed action. A saturating factor does not establish absence of singularities or a controlled shock regime.
+
+The Legendre expression $\mathcal H=2X\mathcal L_X-\mathcal L$ can be examined after the field normalization and background are fixed. Its sign alone cannot replace a constrained all-mode Hamiltonian, a no-ghost analysis, or an energy-condition calculation for the complete system.
+
+\subsection{The scale-compensator candidate}
+A separate proposal introduces a dimensionless compensator field $\psi$, a microscopic normalization $f$, and a matter sector. The retained candidate action is
+\begin{equation}
+S = \int d^4x \sqrt{-g} \left[ \frac{M_{Pl}^2}{2} R - \frac{1}{2}f^2(\partial\psi)^2 - \frac{1}{2}V(\psi)\rho^2 \right] + S_m
+\end{equation}
+
+An exponential matter vertex is proposed as
+\begin{equation} \label{eq:scale_compensator_action}
+S_m = - \int d^4x \sqrt{-g} \rho_b \exp(C_m \psi)
+\end{equation}
+
+The expression $V_{\rm eff}=C_m/f$ is a tree-level candidate normalization. The canonical matching problem requires $K_Q$ and the residue-normalized coupling $V=C_m/\sqrt{K_Q}$; these are not supplied by writing the vertex. The candidate action is not adopted here as a completed MAT-001 parent.
+
+The earlier amplitude estimate $\mathcal A(s,t,u)=\bar\rho_bC_m^4/f^4$ and scale $\Lambda_{\rm UV}=f/C_m$ are retained as proposed contact-term bookkeeping. Momentum independence of one term does not guarantee $|a_0|\le1/2$, determine the full scattering amplitude, or establish a ghost-free cutoff. Background normalization, all interactions, and partial-wave bounds must be computed.
+
+\subsubsection{Relationship to other field-theory proposals}
+Scalar-tensor and other effective theories, including TeVeS \cite{teves}, must be assessed using their specified kinetic terms, couplings, and cutoff domains. A continuous condensate is ITSM's proposed alternative to particulate dark matter; it does not by itself solve core/cusp, lensing, or unitarity problems.
+
+\subsection{\label{sec:source_vector}Exchange current and continuity equations}
+The following sector equations impose total stress-energy conservation when all exchanging sectors are included. They define the role of $Q^\nu$ without deriving its magnitude or constitutive law. Related creation-pressure descriptions provide useful background \cite{prigogine_creation,calvao_creation}. A four-current $Q^\nu$ and a rank-two creation-stress tensor are different objects:
+\begin{eqnarray}
+\nabla_\mu T_m^{\mu\nu} &=& Q^\nu \\
+\nabla_\mu T_p^{\mu\nu} &=& -Q^\nu
+\end{eqnarray}
+
+The equal and opposite divergences are a consistency condition. They do not identify a microscopic reservoir, its entropy production, or the interaction giving $Q^\nu$. Condensate-number production, matter--plenum exchange, and reservoir throughput must be kept distinct unless the action relates them.
+
+On a homogeneous flat background with periodic spatial identifications and comoving congruence, $\Theta=\nabla_\mu u^\mu=3H$. In the source convention used here, a candidate sector continuity equation is
+
+\begin{equation}
+\dot{\rho} + 3H(\rho + P) = -Q^0
+\end{equation}
+
+Alpha.13 associated a density or intake with volume expansion and proposed the redshift scaling
+
+\begin{equation} \label{eq:syntropic_decay}
+Q(z) \propto (1+z)^{-3}
+\end{equation}
+
+This is a specified history, not a consequence of $\Theta=3H$. In particular, $a^{-3}=(1+z)^3$, so dilution with volume cannot justify the negative exponent shown above. A source history requires its own equation of state and exchange law before comparison with DESI.
+
+A source proportional to the local expansion was proposed to suppress exchange in suitable bound configurations. Local suppression must be checked for the actual congruence and metric, rather than asserted for all bound systems.
+
+The candidate closure is
+
+\begin{equation}
+Q^\nu = \kappa \Theta u^\nu
+\end{equation}
+
+Under this ansatz, $Q^\nu$ vanishes where $\Theta=0$. That conditional statement neither proves that the physical local state has $\Theta=0$ nor determines $Q(z)$. The units and dynamics of $\kappa$ must follow from a defined interaction. A compact periodic spatial domain has no physical external boundary whose topology automatically supplies the exchange.
+
+\subsection{\label{sec:phantom}Effective creation pressure and the stability question}
+
+An effective background value $w=-1.27$ does not, by itself, diagnose a microscopic ghost or demonstrate a healthy interacting theory. Stability must be assessed from the actual degrees of freedom and their constrained kinetic and gradient terms. Inserting an effective $w$ into CAMB is not equivalent to implementing a matter--plenum interaction.
+
+It is useful to distinguish a background bookkeeping equation from the microscopic field dynamics. The following construction makes that distinction for an assumed source history.
+
+It is a conditional rewriting of continuity equations, not a proof that ITSM avoids all ultraviolet or perturbative instabilities.
+
+\subsubsection{A conditional creation-pressure description}
+
+The proposed reservoir can make the condensate an open subsystem. Spatial $T^3$ itself is compact and has no physical boundary; an open subsystem requires a separately defined exchange sector.
+
+The interpolation Lagrangian retained as a candidate is
+
+\begin{equation}\label{eq:plenum_shear_ansatz}
+\mathcal{L}_P(\phi,X) = M_P^2 \left[ X + \frac{2}{3}a_0^2 \left( \sqrt{1+\frac{X}{a_0^2}} - 1 \right) \right]
+\end{equation}
+
+A Legendre-transform check for this scalar function is narrower than an all-mode positivity result. A state, normalization, interactions, and the full constraint reduction are needed before using it to assess physical vacuum stability.
+
+For a closed sector in the stated convention, the continuity equation is
+
+\begin{equation}
+\dot{\rho} + \Theta(\rho + P) = 0
+\end{equation}
+
+For an assumed creation rate $\Gamma$, a source-dependent sector equation can instead be written as
+
+\begin{equation}
+\dot{\rho} + \Theta(\rho + P) = \Gamma(\rho + P)
+\end{equation}
+
+When $\Theta\ne0$, this equation can be rearranged algebraically as
+
+\begin{equation}
+\dot{\rho} + \Theta \left[ \rho + P - \frac{\Gamma}{\Theta}(\rho + P) \right] = 0
+\end{equation}
+
+This defines an effective creation pressure
+
+\begin{equation}
+P_c = -\frac{\Gamma}{\Theta}(\rho + P)
+\end{equation}
+
+If $\Gamma>0$, $\Theta>0$, and $\rho+P>0$, then this defined $P_c$ is negative. Alpha.13 selected a history $\rho_p\propto(1+z)^{-0.81}$ and quoted $\Gamma=3.81H$ and $w_{\rm eff}=-1.27$. The quoted rate uses additional equation-of-state assumptions; it is a calibrated reconstruction of a chosen history. It is not an independent derivation of DESI behaviour, and it does not prove a positive physical Hamiltonian.
+
+\subsubsection{Candidate scalar perturbation equations}
+
+A physical implementation requires perturbing the specified exchange current, including its momentum transfer and the metric and frame variations. It must not be replaced by a fitted background $w$ alone.
+
+The candidate Newtonian-gauge expression retained for the expansion perturbation is
+
+\begin{equation}
+\delta\Theta = \frac{1}{a} \left( \theta_p - 3\dot{\Phi} \right)
+\end{equation}
+
+Under the proposed $\delta Q^0=\kappa\delta\Theta$ closure, alpha.13 wrote the following perturbation equations:
+
+\begin{equation}
+\dot{\delta}_p + (1+w_{micro}) \left( \theta_p - 3\dot{\Phi} \right) = - \frac{\kappa}{\bar{\rho}_p} (\theta_p - 3\dot{\Phi})
+\end{equation}
+
+\begin{equation}
+\dot{\theta}_p + \mathcal{H}(1 - 3w_{micro})\theta_p = \frac{k^2 \Psi}{a} + \frac{c_s^2}{(1+w_{micro})} k^2 \delta_p
+\end{equation}
+
+These expressions are an incomplete candidate hierarchy. Setting a parameter called $w_{\rm micro}\ge0$ does not establish the signs of constrained kinetic terms. Time conventions, density perturbations of the coupling, frame terms, and the associated metric equations require derivation before a solver result can be described as ITSM evolution.
+
+\subsubsection{\label{sec:shear_damping}A proposed shear-damping control}
+
+A relative-velocity damping term can be examined as a control model. It does not remove an action-level ghost, establish all eigenvalue signs, or distinguish numerical noise from physical growth without an independently derived system.
+
+The proposed baryon equation is
+
+\begin{equation}
+\dot{\theta}_b + \mathcal{H}\theta_b = \frac{k^2\Psi}{a} + f_{ITSM}(a_0, \delta_b)
+\end{equation}
+
+The following relative-velocity term defines the proposed control closure:
+
+\begin{equation}
+f_{ITSM} = -\Gamma_{shear}(a_0) \left( \theta_b - \theta_p \right)
+\end{equation}
+
+Alpha.13 assigned its coefficient using
+
+\begin{equation}
+\Gamma_{shear} = \frac{2}{3} \rho_p \kappa_{cosmo} |\nabla \times v_s| > 0
+\end{equation}
+
+The expression above is not yet a dimensionally matched rate: density times circulation times vorticity has different units from an inverse time under the ordinary physical conventions. A valid $\Gamma_{\rm shear}$ and the full coupled spectrum must be derived before claiming damping of physical modes. No left-half-plane eigenvalue theorem is established by this insertion.
+
+\subsubsection{\label{sec:microcausality}Characteristic speeds and unresolved causal completion}
+
+The speed of the scalar characteristics and the propagation of observable signals must be computed in the same controlled theory.
+
+For the normalized interpolation expression, the retained scalar ratio is
+
+\begin{align}
+c_s^2 &= \frac{\mathcal{L}_X}{\mathcal{L}_X + 2X\mathcal{L}_{XX}} \nonumber \\
+      &= \frac{1 + \frac{1}{3}\left(1+\frac{X}{a_0^2}\right)^{-1/2}}{1 + \frac{1}{3}\left(1+\frac{X}{a_0^2}\right)^{-1/2} - \frac{X}{3a_0^2}\left(1+\frac{X}{a_0^2}\right)^{-3/2}}
+\end{align}
+
+For this expression, the ratio approaches one as $X/a_0^2\to0$ or $\infty$, while the retained transition diagnostic has $c_s^2\approx1.11$ at $X=a_0^2$. This is a squared characteristic speed in the stated effective scalar model; $c_s^2\approx1.11$ is not a speed of $1.11c$.
+
+\begin{quotation}
+\noindent\textbf{Unresolved dispersion ansatz.} Alpha.13 introduced an additional dispersion/cutoff expression, displayed below for inspection. Its quoted $\Lambda_{\rm UV}\approx10a_0$ needs a unit conversion before an acceleration can be used as an energy or wavenumber cutoff. The formula has not been derived from the same completed action:
+\begin{equation}
+v_g(k) = c_{s,\rm low} \frac{1 - 2(k/\Lambda_{\rm UV})^2}{\sqrt{1 - (k/\Lambda_{\rm UV})^2}} \le 1 \quad \forall\; k \le \Lambda_{\rm UV}
+\end{equation}
+The displayed expression is singular at $k=\Lambda_{\rm UV}$, so its endpoint and the asserted bound cannot be taken as established. A physical signal-speed claim also requires the applicable dispersion relation, its domain, and a causal completion; a finite low-energy cutoff supplies no $k\to\infty$ front-velocity calculation. Related effective-theory discussions \cite{babichev_cs2,nicolis_galileon} do not establish vanishing spacelike commutators or exclude causal pathologies for this candidate.
+\end{quotation}
+
+The background creation-pressure rewriting and this dispersion ansatz are separate proposals. Neither provides a completed proof of microcausality.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{itsm_causality_cones.png}
+\caption{\footnotesize \textbf{Illustrative characteristic-cone construction.} The retained artwork depicts the intended relationship between acoustic and metric propagation. The scalar diagnostic has $c_s^2\approx1.11$ at the displayed transition. Hamiltonian positivity alone does not establish cone nesting, exclude closed timelike curves, or supply a causal completion. This is a schematic, not a validated causal diagram.}
+    \label{fig:causality_cones}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{itsm_phonon_dispersion.png}
+\caption{\footnotesize \textbf{Interpolation and dispersion controls.} \emph{Left:} the prescribed kinetic-ratio diagnostic, including $c_s^2\approx1.11$ at $X/a_0^2=1$. \emph{Right:} the separate proposed phase/group-velocity curves. The artwork's cutoff and causality labels are not established physical results. The action-level dispersion, units, admissible modes, and endpoint behaviour remain unresolved.}
+    \label{fig:phonon_dispersion}
+\end{figure}
+
+\subsection{\label{sec:geff_derivation}The Phenomenological Acceleration Ansatz}
+
+The map from a covariant matter-coupled action to a galactic force law remains missing. It requires a weak-field metric solution and the matter equation of motion, not just an interpolation function.
+
+For exploratory comparisons, the manuscript uses the following phenomenological acceleration ansatz:
+
+\begin{equation}\label{eq:galactic_ansatz}
+g_{\text{tot}} = g_{\text{bar}} + \frac{2}{3}\sqrt{g_{\text{bar}}\,a_0}
+\end{equation}
+
+Its two useful algebraic limits are
+\begin{enumerate}
+\item \textbf{Low acceleration:} for $g_{\rm bar}\ll a_0$, the extra term dominates and $g_{\rm tot}\sim(2/3)\sqrt{g_{\rm bar}a_0}$ under the imposed coefficient.
+\item \textbf{Relative Newtonian recovery:} as $g_{\rm bar}/a_0\to\infty$, $g_{\rm tot}/g_{\rm bar}\to1$. This is relative recovery; the absolute extra acceleration need not vanish.
+\end{enumerate}
+
+The square-root law is therefore a comparator conditioned on the scale-matching and coefficient choices. It is not derived from the displayed $\mathcal L_P$ field equation, and neither an accurate transition fit nor Solar-System compliance is assumed.
+
+A specific source geometry also matters. A spherical algebraic relation cannot be assumed to solve the nonlinear field problem of an arbitrary galactic disk. The action, boundary conditions, and matter normalization must determine that extension before morphology-independent predictions are claimed.
+
+\subsubsection{Toward a Matter-Phonon Field-Theoretic Bridge}
+A local matter--phonon EFT could supply the missing bridge. This requires a normalized mode, a source vertex, and a controlled static reduction. Other covariant constructions can provide methodological context \cite{blanchet_skordis_khronon}, but do not complete this candidate.
+
+\subsubsection{\label{sec:eft}The proposed matter--phonon EFT and an unclosed running coupling}
+The source vertex retained as a candidate is
+\begin{equation}
+\mathcal{S}_{\text{int}} = \int d^4x \sqrt{-g} \, g_0 \frac{\rho_b}{M_P} \chi
+\end{equation}
+Here $g_0=g_{\rm tree}=2/3$ is inserted as the chosen baseline. The quantity $g_0^2=4/9$ follows algebraically from that insertion; its interpretation as a force normalization must be derived from the action. The previously quoted $\Lambda_{\rm UV}=f/C_m$ and factor-of-100 scale separation do not fix a physical domain without matching.
+
+Alpha.13 proposed a self-interaction $\mathcal L_{\rm int}\propto(\lambda/a_0^2)(\partial\chi)^4$ and the running law below. No loop integral, counterterm scheme, normalized coupling, or residue matching in this manuscript derives that beta function:
+\begin{equation}
+\beta(g) \equiv \mu \frac{\partial g}{\partial \mu} = \eta g (1 - g^2)
+\end{equation}
+For the stated $\eta>0$ and $\beta=\mu\,\partial g/\partial\mu$, the asserted infrared endpoint does not follow for initial $0<g<1$. The sign of the displayed flow therefore cannot justify the following proposed limit without a different independently derived running law:
+\begin{equation}
+\lim_{\mu \to 0} g(\mu)^2 = 1
+\end{equation}
+The $4/9\to1$ bridge is not adopted as a completed renormalization result. The fixed $4/9$ baseline and the unit-coefficient control must be compared separately; agreement with the latter cannot be credited as a prediction of the former.
+
+\subsection{\label{sec:topology_constraints}Topology tests and incompatible scale choices}
+
+CMB topology constraints depend on the manifold, background distance to recombination, observer, and statistic \cite{compact_promise,compact_part4a}. Alpha.13 quoted a comparator $L\gtrsim1.2\chi_{\rm rec}$. It is retained here as an unreconciled source-dependent bound, not a universal current limit or proof of viability.
+
+The older discussion also proposed twisted flat alternatives and assigned a homology group $\mathbb Z\oplus\mathbb Z_2\oplus\mathbb Z_2$ to a half-turn case. That assignment and the claimed relation to a $13/12$ stress ratio are not established by the calculations retained here. The present baseline remains the declared $T^3$ choice; a new manifold would require a new mode, matter-response, and observational analysis.
+
+The alternative scale $L\approx1.25\chi_{\rm rec}$ proposed in alpha.13 is not interchangeable with $L=c/H_0$. Enlarging the domain changes the candidate being tested and requires reassessing circulation matching and the dimensionful stress. Global vacuum-state calculations depend on boundary conditions and the selected state \cite{birrell_davies_1982,lachieze_luminet_1995}; they are not an instantaneous causal establishment of a physical state or a proof that the same expansion ratio survives.
+
+A viable comparison must choose one geometry, one domain scale, and one physical background, then predict its topology statistic. Future CMB data can test a specified variant. Non-detection does not validate an unspecified super-horizon construction.
+
+\subsection{Related condensate and open-system frameworks}
+
+The useful comparison with related proposals concerns their field content, state, and matter coupling. It should not replace a matched observational test.
+
+\textbf{Ultralight-field models.} The illustrative $m\sim10^{-22}\,\mathrm{eV}$ overlaps a mass range studied in Fuzzy Dark Matter. Whether structure and Lyman-$\alpha$ constraints apply to ITSM depends on its actual perturbations and clustering behaviour; calling the field a vacuum condensate does not establish exemption.
+
+\textbf{Superfluid dark matter.} Berezhiani--Khoury-type models provide a matter--phonon comparison \cite{sf_dm}. ITSM instead proposes a vacuum-wide condensate and conditional geometric scale matching. Those proposed distinctions do not demonstrate that its coefficients are derived, that its cosmology is healthy, or that competing models lack relevant dynamics.
+
+\textbf{Open-system cosmology.} Creation-pressure formulations clarify how an assumed exchange can mimic an effective equation of state. ITSM still needs a microscopic reservoir, a current, entropy accounting, and a physical interaction that supplies the chosen history. Compact spatial topology alone does not supply those ingredients.
+
+
+\section{Current mathematical results and their scope}
+\label{sec:current_results}
+The R4C1 candidate asks whether explicit interacting field equations admit controlled perturbations. Its positive results concern a declared mathematical system, rather than the illustrative wake or a fitted galaxy law. This makes them useful even when the remaining physical interpretation is unresolved.
+
+First, finite-mode diagnostics identify positive nonzero propagation blocks in the registered families, but also a defective zero-speed branch and negative trace-energy probes. In physical terms, checking some propagating modes does not yet establish that every constrained mode is healthy.
+
+Second, the weighted-evolution construction controls how selected linear perturbations change over a short time in a declared norm. That norm is not automatically the physical energy. The construction preserves a successful low-rank inverse while rejecting an earlier cubic shortcut.
+
+Third, the cusp-tail and coupled order-$|e|^3$ calculations test how specified spatial harmonics enter the perturbative response. They provide bounded reconstructions for selected planar backgrounds, amplitudes, and time windows. They do not establish an arbitrary-background nonlinear solution.
+
+These are the reasons for the name \emph{action-derived, fixed-case conditional state}. Their exact positive checks, residuals, negative probes, and exclusions are in Appendix~\ref{sec:r4c1}. The missing matter matching and physical-domain results still separate them from a universal force law or cosmological prediction.
+
+\subsection{Claim status and scope}
+\label{sec:claim_status}
+Table~\ref{tab:claim_status} distinguishes the status of each component. The candidate mechanisms remain active research proposals; their origin in alpha.13 is provenance, rather than a substitute for their current scientific classification.
+
+\begin{table*}[htbp]
+\centering
+\caption{\footnotesize \textbf{Current ITSM claim ledger.} Statuses apply to the evidence available for this working main manuscript.}
+\label{tab:claim_status}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{p{0.22\linewidth} | p{0.31\linewidth} | p{0.38\linewidth}}
+\toprule
+\textbf{Status} & \textbf{Component} & \textbf{Evidence boundary} \\
+\midrule
+Postulate & Compact flat $T^3$ plenum and Dynamic Scale Matching & Model assumptions used to define the candidate geometry and the Hubble-scale circulation. They are not consequences of topology alone. \\
+\midrule
+Conditional & $a_0=cH_0/(2\pi)$ and $C_{\rm proj}=2/3$ & Candidate geometric reductions under the stated scale-matching and projection assumptions. The local matter coupling and renormalized completion remain open. \\
+\midrule
+Conditional & Syntropic source vector $Q^\nu$ and Born--Infeld-type interpolation & Effective closures used to write the exploratory action and continuity equations; no complete microphysical stress tensor is claimed. \\
+\midrule
+Derived (scoped) & R4C1 finite-$k$ family diagnostics & Exact replay for three registered families and declared modes. The records retain a zero-speed Jordan defect, negative instantaneous dust-clock trace energy, and negative frozen full-action probes. \\
+\midrule
+Derived (scoped) & Weighted evolution, cusp odd tail, and CUSP3 order-$|e|^3$ reconstruction & Local algebraic and numerical controls with explicit mode, time, and norm domains. These are not physical interaction windows or nonlinear stability results. \\
+\midrule
+Methods/control & SPARC, DESI, Pantheon+, CLASS/CAMB, Bullet Cluster, JWST, and PTA material & Exploratory controls, previously reported fits, and candidate tests. They do not close MAT-001, UVIR-003, $K_Q$, or $V$. \\
+\midrule
+Rejected as current derivation & Framework-level Hubble resolution, universal BTFR coefficient, healthy GR limit, and full cosmological closure & These claims are not established by the retained calculations. The underlying mechanisms remain hypotheses requiring their own derivations and tests. \\
+\midrule
+Open & Physical viability and publication readiness & $\texttt{physics\_pass=false}$; substantive gates remain open and Rule-9 review is deferred. \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+These distinctions keep a mathematical control separate from the physical mechanism it may eventually help test. Appendix~\ref{sec:r4c1} preserves the exact families, residuals, norms, time windows, and unsuccessful proof routes, including the inherited review dependencies.
+
+\section{Conditional galactic dynamics}
+
+\subsection{The low-acceleration scaling}
+For a spherical source in the deep low-acceleration limit, substituting the imposed ansatz $g_{\rm eff}\approx(2/3)\sqrt{g_{\rm bar}a_0}$ into $g_{\rm eff}=V_f^2/R$ gives
+\begin{equation}
+V_f^4 = \frac{4}{9}\,G\,M_b\,a_0
+\end{equation}
+The factor $4/9=(2/3)^2$ is an algebraic consequence of the chosen spherical ansatz. A unit-coefficient BTFR is a separate comparator \cite{sparc}. Calling $4/9$ a strict physical lower bound would require a theorem about allowed corrections and their signs; that theorem is absent. The proposed running law in Sec.~\ref{sec:eft} does not establish that the coefficient must reach unity.
+
+\begin{figure*}[htbp]
+    \centering
+    \includegraphics[width=\textwidth]{itsm_btfr_publication.png}
+\caption{\footnotesize \textbf{Conditional BTFR comparators and reported residual distribution.} \emph{Left:} retained 175-galaxy SPARC comparison of $V_f^4=(4/9)GM_ba_0$ and $V_f^4=GM_ba_0$, with the chosen anchor $H_0=73.0\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$. Shown bands use the original 5\% and 12.5\% error prescriptions. \emph{Right:} the reported CDF places 35.7\% within 15\%, 58.5\% within 25\%, and 71.9\% within the stated $3\sigma_{\rm eff}$. These are scenario-dependent comparison outputs. The remaining 28.1\% is not attributed to dust or disequilibrium without independent diagnostics, and neither plotted curve establishes a renormalized physical bound.}
+    \label{fig:btfr}
+\end{figure*}
+
+\subsection{\label{sec:tree_level_bound}Fixed coefficient versus a physical bound}
+
+Keeping $C_{\rm proj}=2/3$ fixed makes the $4/9$ normalization a restrictive and falsifiable comparator. If the data prefer another normalization, the discrepancy must remain visible. Higher-order or medium effects are possible research questions; their existence, sign, magnitude, and observational consequences cannot be selected merely to repair that discrepancy.
+
+
+
+
+\subsection{Local-gravity tests and Cassini}
+The retained fractional force estimate is $\Delta=(2/3)\sqrt{a_0/g_N}$. Alpha.13 quoted $2.19\times10^{-6}$ at Earth surface gravity and $6.6\times10^{-7}$ at $1.6$ solar radii, alongside the Cassini result $\gamma-1=(2.1\pm2.3)\times10^{-5}$ \cite{cassini}. These are different observables: an acceleration excess is not the PPN metric parameter $\gamma-1$. A complete metric, photon trajectory, and radio-link prediction are required before any Cassini clearance can be claimed. Relative suppression of the ansatz at high $g_N$ does not complete that calculation.
+
+\subsection{The proposed distinction from MOND and SFDM}
+The chosen square-root law shares low-acceleration phenomenology with MOND \cite{mond}. ITSM's proposed distinction is its condensate action, compact spatial postulate, and reservoir sector, with the ambition to determine the coupling rather than calibrate it. Related superfluid dark-matter theories also supply field-theoretic mechanisms \cite{sf_dm}. The distinction is a research objective until ITSM's own local coupling and predictions are closed.
+
+\section{\label{sec:kinematics}Exploratory SPARC fits and inference controls}
+
+The rotation-curve material below records the earlier SPARC analysis of the phenomenological ansatz. It mixes optimizer outputs, claimed chain diagnostics, and illustrative figures. These records are useful for identifying degeneracies and designing a reproducible comparison. They are not promoted here to verified MCMC inference or to an independent physical measurement of $H_0$.
+
+\subsection{Fit formula and input priors}
+
+The adopted comparison formula is
+
+\begin{equation}
+g_{\text{tot}} = g_{\text{bar}} + \frac{2}{3}\sqrt{g_{\text{bar}} a_0}
+\end{equation}
+
+with the conditional scale-matching choice
+
+\begin{equation}
+a_0 = \frac{c H_0}{2\pi}
+\end{equation}
+
+The Newtonian baryonic acceleration profile is constructed from the constituent visible mass sectors via:
+
+\begin{equation}
+g_{\text{bar}} = \frac{V_{\text{gas}}|V_{\text{gas}}| + \Upsilon_{d} V_{d}|V_{d}| + \Upsilon_{b} V_{b}|V_{b}|}{R}
+\end{equation}
+
+The earlier setup specified uniform, finite priors $\Upsilon_{\rm disk}\in[0.01,8.0]$, $\Upsilon_{\rm bulge}\in[0.0,8.0]$, and $H_0\in[50.0,100.0]\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, and described 32 walkers, 3000 steps, and a 600-step discard. These bounded priors are not unconstrained inputs. The reported 1500-step comparison is not adopted as a convergence certificate; chain identity, effective sample size, autocorrelation, initialization, and the exact raw likelihood must be independently checked.
+
+Allowing $H_0$ to float also allows the acceleration scale to float under $a_0=cH_0/(2\pi)$. That fit cannot simultaneously be described as a fixed, parameter-free prediction of $H_0$. The two-dimensional transverse projector is a construction within three spatial dimensions, not evidence for an additional four-dimensional spatial bulk.
+
+\subsection{Mock recovery and pipeline requirements}
+
+Alpha.13 described injection/recovery controls for mass-to-light ratio, distance, and inclination. A valid mock test requires the injected values, mock-generating likelihood, seeds, intervals, recovered bias, and coverage. Those outputs are not reproduced by this editorial revision. A successful optimizer recovery would test the implementation under its mock assumptions, not validate the physical model or all posterior diagnostics.
+
+\subsection{Reported ensemble behaviour and selection}
+
+The earlier analysis described a 175-system sweep followed by quality cuts. A population statement must identify the exact retained sample, reasons for every exclusion, and whether selection was fixed before examining fit quality. No new high-fidelity subset or improved statistic is introduced here.
+
+The reported $70$--$74\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ clustering is a summary of an earlier fit, not an independently established local expansion measurement. It must be read together with the boundary-truncated and uninformative distributions below and the different medians retained in Table~\ref{tab:sparc_summary}.
+
+\begin{figure}[htbp]
+\includegraphics[width=\columnwidth]{ITSM_Rotation_Curve_Expanded.png}
+\hfill
+\includegraphics[width=\columnwidth]{ITSM_H0_Convergence_Histogram.png}
+\caption{\label{fig:mcmc_synthesis} \footnotesize \textbf{Retained rotation-curve and ensemble fit displays.} \textit{(a)} NGC~5055 data, baryonic baseline, and the original fitted ansatz curve and shaded envelope. \textit{(b)} A histogram labelled as the 175-galaxy distribution of $H_0$ posterior medians. The original run description was a 16-core batch with 3000 steps and 32 walkers, discarding 600 steps. The plotted envelope, chain convergence, and the claimed 1500-step check are unverified here; the graphic does not establish an independent distance-ladder measurement.}
+\end{figure}
+
+\subsection{Hierarchical Population Inference: Methodological Assessment}
+
+A hierarchical population analysis can use per-object posterior samples with the appropriate interim-prior and selection weights \cite{mandel2019}. The earlier source wrote the following unweighted Gaussian sample average:
+\begin{equation}
+\ln \mathcal{L}_i(\mu, \sigma) = \mathrm{logsumexp}\!\left[\ln \mathcal{N}(H_{0,j};\,\mu,\sigma)\right] - \ln N_j
+\end{equation}
+where $\{H_{0,j}\}$ are labelled Stage-1 samples for galaxy $i$. As written, this is not a generally importance-corrected population likelihood: its applicability depends on the interim prior, sample support, normalization, and selection treatment.
+
+The retained diagnostic describes three posterior shapes (Fig.~\ref{fig:h0_shape_diagnostic}): boundary spikes near $H_0\lesssim52\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ with quoted width below $0.5$, skewed distributions with numerically tiny Shapiro--Wilk probabilities, and nearly uniform distributions with widths around $14$--$15$ across the input prior. These shapes warn against treating each median as a comparable measurement. A normality test alone neither proves non-identifiability nor invalidates hierarchical inference in general.
+
+The acceleration scale and stellar-mass normalization can trade off within the assumed force law. Posterior support, parameterization, interim priors, and selection must be retained when building a population model \cite{thrane2019,hogg2010}. A joint analysis can add information, but it need not eliminate the degeneracy and may instead inherit external calibration.
+
+An admissible population analysis would specify and test a joint likelihood or properly reweighted hierarchical likelihood, expose the nuisance priors, and report coverage and convergence. The joint cosmological examples below are retained as candidates for that work, not as proof that the inference problem is solved.
+
+\begin{figure*}[htbp]
+    \centering
+    \includegraphics[width=\textwidth]{itsm_h0_posterior_shape_diagnostic.png}
+\caption{\label{fig:h0_shape_diagnostic} \footnotesize \textbf{Retained per-galaxy fit-shape diagnostic.} Boundary spikes, skewed distributions, and broad prior-spanning distributions illustrate the different information content of the earlier fits. Quoted widths include $\sigma_{H_0}<0.5$ and $\sigma_{H_0}\gtrsim14\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$. A displayed Shapiro--Wilk $p=0$ denotes numerical reporting, not an exact zero probability. Planck ($67.36$) and SH0ES ($73.0$) are reference lines. These diagnostics motivate a likelihood audit; they do not select a unique hierarchical estimator.}
+\end{figure*}
+
+\subsection{Mass-to-light boundary behaviour}
+
+The earlier fits placed some disk ratios near $0.012$--$0.014$ and bulge ratios around $3.8$--$4.1$. Table~\ref{tab:sparc_summary} preserves individual examples and the separately reported ensemble median. Boundary behaviour can expose model, photometric, or inference tension; it is not itself a discovery about stellar populations.
+
+A proposed bottom-light initial mass function would need independent stellar-population evidence and a physical star-formation calculation. The source's comparison with standard disk ratios $\gtrsim0.3$ is motivation for that test, not evidence that the plenum suppresses low-mass stars.
+
+The following was proposed as an empirical photometric rescaling, with attenuation parameter $A_V$:
+\begin{equation}
+\label{eq:photometric_conversion}
+M_{\text{baryon}} = \Upsilon_{\text{ITSM}} \, L_{\text{obs}} \times \exp\left(-\frac{A_V}{5}\right)
+\end{equation}
+The assumed $\Upsilon_{\rm ITSM}\approx0.01$ and exponential attenuation factor are not an action-derived stellar-mass conversion or a calibrated extinction law. The quoted $\chi_\nu^2\approx0.15$--$0.45$ values are fit outputs conditioned on their inputs, rather than proof of the proposed IMF.
+
+\begin{table*}[htbp]
+\caption{\label{tab:sparc_summary}Previously reported SPARC fit values, retained without re-estimation. The ensemble row is a reported median, not a pooled likelihood or a convergence certificate. Source ledger: \cite{itsm_supp}.}
+\begin{ruledtabular}
+\begin{tabular}{lccccc}
+Galaxy & $\Upsilon_{\text{disk}}$ & $\Upsilon_{\text{bulge}}$ & $H_0$ & $\chi^2_\nu$ & DoF \\
+\hline
+NGC 4100 & $0.053$ & $4.028$ & $73.28$ & $0.152$ & $21$ \\
+NGC 7331 & $0.021$ & $4.040$ & $71.43$ & $0.156$ & $33$ \\
+UGC 12506 & $0.013$ & $3.861$ & $67.05$ & $0.476$ & $28$ \\
+NGC 5055 & $0.012$ & $4.030$ & $70.95$ & $0.417$ & $25$ \\
+\hline
+\textbf{Global 175-Galaxy Ensemble Median} & $\mathbf{0.025}$ & $\mathbf{3.975}$ & $\mathbf{70.18}$ & $\mathbf{1.204}$ & --- \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+\begin{figure*}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth, keepaspectratio]{itsm_global_mcmc_corner.png}
+    \caption{\footnotesize \textbf{Retained joint-fit corner plot.} The original artwork reports a scenario near $H_0\approx72.5\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, $\Omega_m\approx0.24$, and $n\approx1.45$. These fitted inputs differ from later scenarios that reuse this artwork (Fig.~\ref{fig:global_joint}); their run identities must be reconciled before a common posterior is inferred. The artwork's zero-free-parameter label does not describe these fitted scenarios. Dashed reference lines are not independently known truth values. Source: \texttt{itsm\_global\_mcmc.py}.}
+    \label{fig:global_mcmc_corner}
+\end{figure*}
+
+\subsection{Outliers, attenuation, and competing explanations}
+
+Boundary fits near the input floor $H_0=50.0\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ and quoted $\chi_\nu^2>5.0$ require investigation. NGC~4217 and UGC~05253 were cited as examples. Any exclusion or alternative photometry must be justified independently of whether it improves the ansatz fit.
+
+The NGC~4217 illustration changes the stellar normalization to $\Upsilon=0.01$ and assigns $A_V=3.5$. Comparing it with another assumed photometric model tests sensitivity to those choices. It cannot establish that the catalogue mass is wrong, that dust fully explains the outlier, or that the underlying force law is correct.
+
+\subsubsection{A proposed stellar-population discriminator}
+Independent spectroscopy and dust modelling could test the low stellar-mass assumptions. Such a test would constrain this particular explanation of the fit, rather than directly validating or falsifying $T^3$ topology.
+
+The earlier proposal named the $2.3\,\mu\mathrm m$ CO bandhead and $0.82\,\mu\mathrm m$ Na\,\textsc{i} feature and suggested JWST NIRSpec/MIRI. A real observing proposal must check wavelength coverage after redshift, stellar-population and abundance sensitivity, attenuation, and competing IMF interpretations. No single feature is assigned here an unambiguous M-dwarf or topology verdict.
+
+\begin{figure*}[htbp]
+    \centering
+    \includegraphics[width=\textwidth]{itsm_ngc4217_control_fit.png}
+\caption{\footnotesize \textbf{NGC~4217 photometric-sensitivity control.}
+\emph{Left:} the retained SPARC comparison changes the assumed stellar/dust inputs from $\Upsilon=0.50$ without the correction to $\Upsilon=0.01$, $A_V=3.5$. Both use the same imposed acceleration ansatz.
+\emph{Centre:} plotted residual differences show sensitivity to those assumptions; the reported 20--50\% control discrepancy does not establish its cause.
+\emph{Right:} the original interpretation panel is an observational hypothesis. An independently calibrated stellar-population and dust analysis is needed before claiming a bottom-light IMF or rejecting alternatives. Source: \texttt{itsm\_ngc4217\_dust\_model.py}.}
+    \label{fig:ngc4217_dust}
+\end{figure*}
+
+The positive added acceleration makes an overestimated baryonic baseline particularly important. This mathematical sensitivity motivates testing catalogue inputs and the force law together. It does not identify dust or gas as the cause in a particular galaxy:
+\begin{equation}
+g_{\text{tot}} = g_{\text{bar}} + \frac{2}{3}\sqrt{g_{\text{bar}} a_0}
+\end{equation}
+A fit can respond by reducing mass normalization or the acceleration-scale input until it reaches a prior boundary. The finite floor $H_0=50.0\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ does not give $a_0=0$. Boundary hits must remain part of the result; they are not automatically attributed to faulty data. The full reported ledger must be checked against the actual source and likelihood.
+
+The common-scale ambition now leads to cosmology. A local phenomenological fit does not determine global volume evolution; the background and perturbation equations must supply that connection.
+
+\section{Exploratory cosmological backgrounds and controls}
+
+\subsection{Proposed solver equations and implementation boundary}
+CLASS and CAMB are useful reference tools \cite{class_code,camb}. An ITSM computation would require the actual matter, plenum, reservoir, and metric equations to be implemented consistently. Alpha.13 described modified-solver runs, but the current canonical classification of the retained spectra is proxy/calibration control. The following equations record the proposed effective fluid scaffold, not a verified completed solver patch:
+\begin{align}
+\dot{\delta} + \frac{\theta}{a} &= -3\dot{\Phi} \\
+\dot{\theta} + \mathcal{H}\theta &= \frac{k^2\Psi}{a} + f_{\text{ITSM}}(a_0, \delta)
+\end{align}
+The extra term $f_{\rm ITSM}$ must be derived with the associated stress, momentum transfer, and metric response. Without that closure, spectra generated from shifted background parameters do not establish a dark-matter replacement.
+
+\subsection{\label{sec:bao}A phenomenological expansion history and DESI comparisons}
+DESI BAO measurements motivate comparisons of specified expansion histories \cite{desi}. The retained example assumes a component with the chosen redshift scaling:
+\begin{equation}
+H_{\text{ITSM}}(z) = H_0 \sqrt{\Omega_m(1+z)^3 + \Omega_{\text{syn}}(1+z)^{-3}}
+\end{equation}
+In this simplified flat background, $\Omega_{\rm syn}=1-\Omega_m$ is a normalization condition after specifying the included components. It does not fix $\Omega_m$, the source history, or the microphysics. The $(1+z)^{-3}$ term is an input to this background example rather than a topology-derived prediction of the DESI likelihood.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{itsm_desi_bao_publication.png}
+\caption{\footnotesize \textbf{Prescribed expansion-history comparison.} The retained curves contrast a reference $\Lambda$CDM history with a background containing the assumed $(1+z)^{-3}$ component. This illustrates sensitivity to a chosen scaling, not a derived time-varying equation of state or a verified DESI model preference.}
+    \label{fig:desi_bao}
+\end{figure}
+
+The earlier DESI-labelled fit quoted $n=0.8090\pm0.03$ and $H_0=78.63\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$. These fitted quantities are not an independent early-universe expansion measurement or a geometric necessity. The original descriptions mix DESI 2024 and DR2 labels; the release, likelihood, sound-horizon calibration, covariance, and priors must be reconciled before scientific reuse.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{itsm_desi_bao_empirical_validation.png}
+\caption{\footnotesize \textbf{Retained DESI-labelled fit display.} The quoted input/output summary is $H_0=78.63\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, $n=0.8090\pm0.03$. The dataset-release labels and likelihood provenance remain unresolved. This is an exploratory fit record, not empirical validation of a toroidal source or a thermodynamic derivation.}
+    \label{fig:desi_validation}
+\end{figure}
+
+
+\subsection{Chronometers and supernova comparisons}
+Cosmic chronometers can constrain $H(z)$ with their own stellar-population and calibration systematics. A useful cross-check would fix the candidate history before applying the chronometer likelihood and compare it with the same reference models. A plotted trajectory alone does not establish cross-validation across SN1a, BAO, and chronometers.
+
+The earlier Pantheon+ analysis described use of a $1701\times1701$ covariance matrix \cite{pantheon_plus}. Its actual likelihood, calibrator treatment, data ordering, covariance operations, and sampler outputs require a reproducible record. This revision does not certify those operations.
+
+One standalone scenario quoted $H_0=74.10\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ and $n=2.857$. These are retained as reported conditional fit values. Their agreement with a calibrator included in the analysis cannot also be counted as an independent prediction of that calibrator.
+
+Another joint description quoted $H_0=72.91\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ and $n=0.007$, whereas Fig.~\ref{fig:joint_mcmc} reports $73.97$ and $0.020$. These are distinct records that need run identification, not a single corroborated posterior. A fitted index near zero can describe a nearly constant background component; it does not establish dynamical stability of the condensate.
+
+\begin{figure*}[htbp]
+    \centering
+    \includegraphics[width=\textwidth]{itsm_joint_cosmology_corner.png}
+\caption{\footnotesize \textbf{Retained Pantheon+/DESI joint-fit display.} The original caption quoted $H_0=73.97\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ and $n=0.020$ for the stated supernova/BAO scenario. These values differ from the nearby $72.91$, $0.007$ record. Dataset release, calibration, covariance, and chain provenance must be reconciled before comparing the results quantitatively.}
+    \label{fig:joint_mcmc}
+\end{figure*}
+
+\subsection{Constraints on the Redshift Evolution of the Decay Index}
+A more flexible scenario used $n(z)=n_0+n_a z/(1+z)$ and reported $H_0=73.97\pm0.15\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, $\Omega_m=0.255\pm0.011$, $n_0=0.021\pm0.028$, and $n_a=-0.045\pm0.340$. These are the reported model-conditioned values, not newly verified confidence intervals. Consistency of fitted indices with zero is not a test of the microscopic Hamiltonian, and a time-varying fit is not a zero-parameter prediction.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{itsm_evolving_n_corner.png}
+\caption{\footnotesize \textbf{Retained evolving-index fit display.} The specified history uses $n(z)=n_0+n_a z/(1+z)$. The reported intervals include zero for both indices. The figure is an exploratory parameter display; it does not establish physical stability or the dataset preference of an action-derived ITSM cosmology.}
+    \label{fig:evolving_n}
+\end{figure}
+
+\subsection{\label{sec:bbn_age}The matter budget, BBN, and cosmic age}
+A replacement cosmology must jointly predict nucleosynthesis, recombination, expansion, and cosmic age. Alpha.13 contrasted illustrative assignments $\Omega_m=\Omega_b\approx0.255$ and $\Omega_b\approx0.043$ and quoted ages of 21--23 Gyr for a no-CDM setup. These numbers depend on the background, calibration, and other species; they are not generic consequences of deleting one component.
+
+The proposed response was to split the plenum density into a ground-state and an excitation contribution:
+\begin{equation}
+\rho_p = \rho_0 + \rho_{\text{ex}}
+\end{equation}
+The split alone does not give the excitations a pressureless equation of state. Their dispersion, state, stress, transfer, and clustering must be computed. The retained target bookkeeping is
+\begin{equation}
+\Omega_m = \Omega_b + \Omega_{\text{ex}} \approx 0.043 + 0.234 = 0.277
+\end{equation}
+Assigning an excitation fraction of $0.234$ fills a chosen density budget arithmetically; it does not derive that density or reproduce BBN abundances and the $13.8$ Gyr age. Whether an excitation component clusters on galactic and cosmological scales is part of the same physical problem. It cannot be assumed pressureless for one test and nonclustering for another without a mechanism.
+
+\subsection{Reported joint-fit scenario: SPARC, Pantheon+, and DESI}
+The earlier combined analysis proposed conditioning on SPARC, Pantheon+, and DESI over their respective redshift domains. An admissible joint result requires one action-derived history and force law, documented data selection, shared calibrations, and a complete nuisance model.
+
+The quoted global record is $H_0=72.91\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, $\Omega_m=0.277$, $n=0.007$. It described a 3000-step run and on-the-fly profiling over roughly 350 galaxy nuisance parameters. Profiling and Bayesian marginalization are different operations; the size of their difference is not established here. No joint posterior or elimination of degeneracy is certified by the retained point estimates.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{itsm_global_mcmc_corner.png}
+\caption{\footnotesize \textbf{Reused joint-fit artwork.} Alpha.13 associated this panel with $H_0=72.91\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, $\Omega_m=0.277$, and $n=0.007$. The same source image is also used in Fig.~\ref{fig:global_mcmc_corner} with another parameter summary. This reuse is an unresolved figure/run provenance problem; the two captions are not independent evidence or a validated common posterior.}
+    \label{fig:global_joint}
+\end{figure}
+
+\subsection{\label{sec:anisotropy}Anisotropic-expansion comparator}
+
+
+
+For a specified biaxial background, the following directional expansion ansatz can be compared with the quoted Planck and local-distance reference values:
+\begin{equation}
+H_0(\theta) = \sqrt{H_p^2\cos^2\theta + H_t^2\sin^2\theta}
+\end{equation}
+The assignment of the CMB to a poloidal direction and local calibrators to a toroidal direction is an additional observational hypothesis. A physical comparison requires an anisotropic spacetime, light propagation, sky selection, and the full CMB and distance likelihoods; the directional formula alone does not infer their ratio.
+
+\textbf{The proposed cycle-counting argument.} Alpha.13 used the one-dimensional regularized identity $\zeta(-1)=-1/12$, assigned one poloidal and two toroidal cycles, and wrote the following fractional stress. This is recorded as a proposed reduction, not a three-dimensional renormalized Casimir tensor:
+\begin{equation}
+\frac{\Delta \rho_{\text{Casimir}}}{\rho_{\text{Casimir}}} = (n_T - n_P) \times 2\left|\zeta(-1)\right| = 1 \times \frac{2}{12} = \frac{1}{6}
+\end{equation}
+The factor of two was attributed to two-sided modes and the cycle excess to $n_T-n_P=1$. A coupled three-dimensional spectrum, its state, dimensional normalization, and moduli dependence are absent from this counting argument.
+The next step proposed a first-order map from that stress to an expansion difference. A physical use of the anisotropic Einstein/Raychaudhuri equations \cite{misner_gravitation,ellis_maccallum} requires their actual background solution, rather than this scalar substitution:
+\begin{equation}\label{eq:casimir_ratio}
+\frac{H_t - H_p}{H_p} = \frac{1}{2} \cdot \frac{\Delta \rho_{\text{Casimir}}}{\rho_{\text{Casimir}}} = \frac{1}{12} \approx 8.33\%
+\end{equation}
+Thus $H_t/H_p=13/12$ is a conditional comparator inherited from the assumed counting and response steps. It is not a topology-only expansion theorem or a persistent anisotropic attractor of free Casimir stress.
+
+\textbf{Conditional arithmetic.} Taking $H_p=67.36\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ and imposing the ratio gives
+\begin{equation}
+H_t^{\text{pred}} = \frac{13}{12} \times 67.36 = 72.97\ \text{km s}^{-1}\ \text{Mpc}^{-1}
+\end{equation}
+The retained comparison with $73.04\pm1.04\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ \cite{riess2022} has a central difference about $0.07$ in those units, quoted as $0.10\%$ or $0.07\sigma$ relative to that single error bar. This numerical proximity is conditional on the imposed ratio and anchor. It is not a joint significance calculation or a demonstrated resolution of the Hubble tension.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\linewidth]{../Assets/Figures/itsm_hubble_tension_schematic.pdf}
+\caption{\footnotesize \textbf{Conditional $13/12$ expansion comparator.} The retained schematic applies an assumed anisotropic ratio to a Planck anchor and compares the resulting value with a local-distance measurement. The ratio has not been derived from a full physical stress/backreaction solution. Agreement of this arithmetic example does not establish the required sky dependence or a joint cosmological fit.}
+\label{fig:hubble_tension}
+\end{figure}
+
+\textbf{Different reported scenarios.} Table~\ref{tab:h0_synthesis} preserves the earlier values by their stated source. They must not be combined into a theoretical error band or treated as independent confirmations.
+
+\begin{table}[htbp]
+\caption{\label{tab:h0_synthesis}Retained $H_0$ scenario summaries. The $72.97$ entry is conditional arithmetic with an imposed ratio; other entries were reported as fitted summaries and remain subject to run/likelihood reconciliation.}
+\begin{ruledtabular}
+\begin{tabular}{lcc}
+\textbf{Sector} & \textbf{$H_0$} & \textbf{Type} \\
+& \textbf{(km/s/Mpc)} & \\
+\hline
+Imposed Casimir ratio & $72.97$ & Conditional \\
+Pantheon+ SN1a record & $72.90$ & Reported fit \\
+SPARC ensemble record & $70.5 - 74.0$ & Reported fit \\
+Joint Pan+$\times$DESI & $73.97$ & Reported fit \\
+Global joint record & $72.91$ & Reported fit \\
+DESI-labelled record & $78.63$ & Reported fit \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+The scenario values reflect different fitted inputs, calibrations, or analysis records. Their spread cannot be assigned entirely to observational bias without a common likelihood test. The $72.90$ supernova entry also differs from the $74.10$ value described earlier; source/run identification is required. No entry is designated a canonical ITSM prediction of local $H_0$.
+
+\begin{figure}[tp]
+    \centering
+    \includegraphics[width=\columnwidth]{itsm_hubble_resolver_publication.png}
+\caption{\footnotesize \textbf{Directional-expansion illustration.} The curve is prescribed by the selected biaxial formula and endpoints. Reference bands are the quoted Planck $67.36\pm0.54$ and local $73.0\pm1.0\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ values. Assigning them to different axes and an approximately $8.3\%$ variance is the hypothesis under test; the plot is not a sky likelihood or a resolution of the tension.}
+    \label{fig:hubble}
+\end{figure}
+
+\subsection{\label{sec:s8}The retained structure-growth control}
+Expansion and growth must be tested together in a common physical model. The earlier record examined a reference configuration with $\Omega_m=0.277$ in connection with Sec.~\ref{sec:bbn_age}.
+
+For $H_0=72.91$ and $w=-1.27$, the record quotes $\sigma_8=0.898$ and $S_8=\sigma_8\sqrt{\Omega_m/0.3}=0.863$, compared with quoted reference values near $0.83$ and $0.77$--$0.80$. It is an unfavourable control comparison. Without an implemented ITSM perturbation hierarchy, it is not a derived ITSM $S_8$ prediction.
+
+The result motivates a joint growth and background test rather than separate claims of success for $H_0$, BBN, and age. The proposed $\Gamma_{\rm shear}$ in Sec.~\ref{sec:shear_damping} is not an established correction. No Hubble, BBN, age, or $S_8$ resolution is claimed by these controls.
+
+\section{Statistical comparisons and external constraints}
+
+\subsection{\label{sec:bic}Bayesian Information Criterion (BIC): ITSM vs.\ NFW vs.\ MOND}
+The Bayesian Information Criterion can compare specified likelihood fits, with the conventional Gaussian shorthand $\mathrm{BIC}=\chi^2+k\ln N$. Here $k$ must count the fitted parameters of the likelihood being scored. A model's broader ambition cannot substitute for a likelihood improvement or be used to waive this penalty.
+
+\paragraph{Parameter counts.} The retained comparison treats stellar mass-to-light ratios, distance, and inclination as shared nuisance inputs. In the fixed-coefficient scenarios, ITSM and fixed-$a_0$ MOND have zero \emph{additional theory-specific} parameters per galaxy; NFW has two halo parameters per galaxy. This is not zero total fitted freedom. If galaxy $H_0$ or the force coefficient is floated, its parameters must also be counted. Earlier descriptions assigning all shared nuisance freedom only to MOND are not used.
+
+\paragraph{Previously reported totals.} The older 164-galaxy record quotes $N=3156$ points and the values in Table~\ref{tab:bic}. The raw totals are retained; the scoring convention requires reconciliation. In particular, a pooled sample with two independent halo parameters for each galaxy cannot use $k=2$ as its total parameter count.
+
+\begin{table}[htbp]
+\centering
+\caption{\footnotesize Retained 164-galaxy comparison values ($N=3156$). The final column reproduces the old score and its $k=2$ convention; it is not adopted as a verified pooled BIC. Two NFW parameters \emph{per galaxy} require appropriate joint counting or a documented sum of individual scores.}
+\label{tab:bic}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Model} & \textbf{$k$ used} & \textbf{Raw $\chi^2$} & \textbf{Old score} \\
+\midrule
+\textbf{ITSM (This Work)} & \textbf{0} & \textbf{27,853.8} & \textbf{27,853.8} \\
+MOND \cite{mond} & 0 & 19,639.0 & 19,639.0 \\
+NFW Halo & 2 & 18,374.7 & 18,390.8 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The reported ITSM and MOND raw totals differ by $8214.8$; the older analysis also reported MOND preference in 86/164 galaxies (52.4\%) and a score difference near $9463$ for NFW. Those preference fractions and the NFW score need the underlying per-galaxy likelihoods and parameter counts. They are not newly validated statistics.
+
+\paragraph{Interpretation.} In the retained raw totals, both MOND and NFW fit better than the fixed $2/3$ ansatz. Fixed-$a_0$ MOND shares its zero-additional-theory-parameter convention, so the MOND comparison cannot be explained away as extra per-galaxy theoretical flexibility. A proper statistical conclusion needs a common sample, error model, and nuisance treatment.
+
+ITSM's proposed advantage is a common physical origin for several observables. That remains a testable ambition rather than an established compensation for poorer local fits. Table~\ref{tab:cross_domain} places the retained galaxy result beside the other research targets and their missing prerequisites. No global-success score is assigned to an unclosed mechanism.\begin{table*}[htbp]
+\centering
+\caption{\footnotesize Cross-domain research map. A broader intended scope is a reason to perform additional tests, not a likelihood credit or a set of established successes.}
+\label{tab:cross_domain}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{p{0.16\textwidth}p{0.34\textwidth}p{0.42\textwidth}}
+\toprule
+\textbf{Target} & \textbf{Retained result or proposal} & \textbf{What a physical comparison still requires} \\
+\midrule
+SPARC dynamics & Fixed-$2/3$ comparator has worse retained raw totals than MOND/NFW. & Matched sample, raw likelihood, nuisance treatment, parameter counting, and an action-derived source response. \\
+Expansion / Hubble & Conditional $13/12$ arithmetic and different fitted histories. & Renormalized stress/backreaction, directional light propagation, and one consistent joint expansion/growth likelihood. \\
+DESI / CMB / growth & Parameterized backgrounds and proxy spectrum displays. & Matched data release, calibration, source and metric perturbations, and verified solver implementation. \\
+Clusters / lensing & Prescribed separation and amplification controls. & A nonequilibrium matter/plenum solution and a computed observable lensing potential. \\
+JWST assembly & Proposed condensate seeds and illustrative assembly curves. & Initial conditions, gas and stellar physics, abundances, selection, and matched reference simulations. \\
+PTA signal & A prescribed resonance/polarization template. & Independent mode frequencies, excitation and metric coupling, timing response, and a noise-marginalized likelihood. \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\paragraph{Unit-coefficient control.} The separate $\alpha=1$ substitution reported raw $\chi^2=21598$ versus $27740$ for $2/3$, with preference in 87/164 galaxies (53.3\%). These totals differ from Table~\ref{tab:bic}; their run identity must be checked before combination. Keeping $2/3$ fixed preserves the original comparator, but it does not establish its geometric necessity. The substitution is a control and is not adopted as a repaired prediction.
+
+\begin{table*}[htbp]
+\centering
+\caption{\footnotesize Retained unit-coefficient control, not adopted. Raw totals and the original comparison summaries are reproduced as reported. Their aggregation and run identity need verification; the last two columns are not a new pooled-BIC calculation.}
+\label{tab:alpha_benchmark}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Model} & \textbf{Formula} & \textbf{Raw $\chi^2$} & \textbf{Reported vs.\ NFW} & \textbf{Reported vs.\ ITSM} \\
+\midrule
+ITSM ($C_{\text{proj}}=2/3$) & $g_b+\frac{2}{3}\sqrt{g_ba_0}$ & 27{,}740 & See Table~\ref{tab:bic} & -- \\
+AQUAL-normalized ($\alpha=1$) & $g_b+\sqrt{g_ba_0}$ & 21{,}598 & $\Delta\text{BIC}=-21.50$, 28\% preferred & $\Delta\text{BIC}=-37.22$, 53.3\% preferred \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+
+\subsection{\label{sec:falsification}RAR scatter and heterogeneous goodness-of-fit summaries}
+The earlier 175-galaxy RAR discussion \cite{sparc} quoted $\chi_\nu^2=7.38$, 3178 degrees of freedom, and a rigid-control value $27.0$. These cannot be reconciled with the 164-galaxy raw total merely by relabelling a column. The sample, raw residual statistic, fitted nuisance count, and aggregation used for each result must be recovered. This revision retains the reported numbers without deriving new reductions.
+
+A fixed coefficient does not remove observational nuisance parameters or excuse poor fit. Distance, inclination, stellar normalization, gas, and within-galaxy covariance must be treated consistently for every model. Distinct reference fits or per-galaxy medians cannot establish a common likelihood ranking.
+
+The $N=5000$ forward-noise illustration in Fig.~\ref{fig:global_rar} conditions on the chosen ITSM baseline and error prescription. It can illustrate scatter under those assumptions; it does not prove that the observed residuals are entirely observational. The reported majority with $\chi_\nu^2<3$ and a small high-residual subset require a reproducible distribution and selection record. The raw totals 18375, 19639, and 27854 are retained separately from the literature medians, and no category-error exemption is made for the candidate law.
+
+\begin{table*}[htbp]
+\centering
+\caption{\footnotesize Heterogeneous fit summaries retained for context. NFW $1.68$ and MOND $2.10$ are literature per-galaxy medians from Da Silva \cite{dasilva2026}; ITSM $7.38$ is a differently reported statistic whose aggregation remains unresolved. The raw totals are separate records, not degrees of freedom. These rows are not a matched reduced-$\chi^2$ ranking.}
+\label{tab:chi_square}
+\begin{tabular}{lclrp{0.36\textwidth}}
+\toprule
+\textbf{Model} & \textbf{$\chi^2_\nu$} & \textbf{Extra/galaxy} & \textbf{Raw $\chi^2$} & \textbf{Statistic/source} \\
+\midrule
+NFW Halo & 1.68$^\dagger$ & 2 & 18375 & Literature median; separate raw-total record \\
+Standard MOND & 2.10$^\dagger$ & 0; fixed $a_0$ & 19639 & Literature median; separate raw-total record \\
+ITSM comparator & 7.38 & 0; fixed coefficients & 27854 & Reported reduction; sample/aggregation unresolved \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\footnotesize $^\dagger$ Da Silva reports full-175-SPARC per-galaxy medians $1.68$ for free NFW and $2.10$ for MOND. They are not pooled reductions of this manuscript's 164-galaxy raw totals. No division of those totals is used to manufacture the literature cells. The parameter column counts extra theory parameters under the stated fixed-coefficient comparison.}
+\end{table*}
+
+\textbf{Error budget and inference.} The earlier discussion invoked 10\% distance priors, inclination bounds $\pm5^\circ$, correlated radial bins, and roughly 140 low-residual and 20 high-residual galaxies. These assumptions and counts remain unverified summaries. Its claim that a 10\% distance error gives a 20\% velocity error via $v\propto D^{1/2}$ is not adopted. A distance response, raw likelihood, covariance, optimization penalty, and marginalization must each be calculated explicitly; a smaller statistic after floating nuisance inputs is not proof that model error is absent.
+
+\begin{tcolorbox}[colback=blue!5,colframe=blue!40!black,title=\textbf{What these numbers establish}]
+The retained raw totals favour the comparison models over the fixed $2/3$ ansatz. The quoted $7.38$, $27.0$, literature medians, and pooled raw totals are distinct records. Their sample and likelihood provenance must be reconciled before a goodness-of-fit or parameter-free-performance claim is made.
+\end{tcolorbox}
+
+\begin{figure}[tp]
+    \centering
+    \includegraphics[width=\columnwidth]{itsm_bootstrapped_rar.png}
+\caption{\footnotesize \textbf{Forward-noise RAR illustration.} The retained construction uses $N=5000$ simulations and the stated distance/inclination/velocity-error prescriptions around an assumed baseline. The bands show that conditional construction. Visual overlap with the data is not a residual-distribution test or proof that all excess scatter is observational. Covariance, selection, and a calibrated discrepancy statistic are required.}
+    \label{fig:global_rar}
+\end{figure}
+
+\subsection{Relativistic Propagation: GW170817}
+GW170817 provides a stringent multimessenger propagation comparator, quoted here at approximately one part in $10^{15}$ \cite{ligo}. Retaining an Einstein--Hilbert term does not alone establish the tensor characteristics of a coupled condensate theory. The quadratic tensor action and any matter/frame mixing must be derived before claiming $c_g=c$ or compliance with the observed delay.
+
+\subsection{Phase-Space Decoupling in Non-Equilibrium Cluster Collisions (The Bullet Cluster)}
+The separation of X-ray gas and lensing mass in the Bullet Cluster is a target for any replacement model \cite{bullet}. The static acceleration ansatz, Eq.~\ref{eq:galactic_ansatz}, cannot supply its time-dependent gas, stellar, and lensing maps. Those observables require a nonequilibrium field and matter solution.
+
+The proposed mechanism distinguishes compact stellar components from collisional gas. Whether the condensate response tracks either component, and whether it generates the observed Weyl potential, has not been derived.
+
+The earlier discussion quoted collision speeds of order $10^3\,\mathrm{km/s}$ and an offset target around $150$--$210\,\mathrm{kpc}$ \cite{bullet,jwst_bullet_2026}. A velocity cannot be compared directly with the acceleration scale $a_0$. The source-specific offset and its uncertainty must be matched to the same reconstruction and epoch; no completed three-dimensional hydrodynamic and lensing prediction is supplied here.
+
+The prescribed-drag particle and scalar-field controls below illustrate separation under assumed dynamics. A gas/particle offset or an acceleration-amplification map is not a computed weak-lensing observable. Those controls therefore do not establish a Bullet-Cluster explanation.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{itsm_bullet_phasespace_publication.png}
+\caption{\footnotesize \textbf{Illustrative cluster phase-space separation.} The retained KDE contours distinguish the prescribed gas and stellar distributions. The picture motivates a nonequilibrium calculation but does not derive gas shocks, an ITSM stress tensor, or a lensing potential. The quoted $150$--$210\,\mathrm{kpc}$ target \cite{bullet,jwst_bullet_2026} is source-specific and requires a matched observational analysis.}
+    \label{fig:bullet}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{itsm_bullet_cluster_nbody.png}
+\caption{\footnotesize \textbf{Prescribed cluster-collision control.} The retained particle construction uses a nominal $4500\,\mathrm{km/s}$ collision and an imposed plenum-response prescription. The panel labelled effective lensing is an amplification/control map, not a null-geodesic or Weyl-potential calculation. No physical ITSM Bullet-Cluster validation follows from the plotted offset.}
+    \label{fig:bullet_nbody}
+\end{figure}
+
+\section{Proposed discriminators and observational programme}
+A useful prediction must identify the variant, physical inputs, observable, null model, nuisance treatment, and rejection criterion before interpreting the data. The proposals below state that intended programme without claiming that its prerequisites are complete.
+
+\subsection{Early assembly as a test of the proposed medium}
+The early-assembly proposal is that pre-existing condensate structure could affect the formation of massive systems. The earlier illustration used JADES-GS-z14-0 ($z\approx14.32$) and a high-redshift candidate population as motivation \cite{jwst_labbe}. A physical comparison requires initial conditions, gravitational collapse, gas cooling, star formation, selection, and a matched reference simulation. The spherical $4/9$ BTFR factor supplies none of those calculations by itself.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{itsm_z14_assembly_publication.png}
+\caption{\footnotesize \textbf{Illustrative early-assembly histories.} The retained curves are anchored to the proposed JADES-GS-z14-0 target ($z=14.32$, age label $\approx290\,\mathrm{Myr}$) and mass label $M_\star\gtrsim10^{8.5}M_\odot$. The shaded forbidden-zone label is not established by a selection-matched $\Lambda$CDM calculation, and the cyan curve is not an action-derived ITSM formation history. The plot is a scenario sketch, not evidence of a unique high-redshift success.}
+    \label{fig:jades_timeline}
+\end{figure}
+
+\subsection{Proposed vortex-core seeds for black holes}
+Early massive black holes motivate tests of seed formation and growth \cite{early_smbh}. ITSM proposes investigating condensate vortex cores as possible seeds. A vortex is not automatically a black hole: a metric, stress-energy, collapse solution, accretion history, and abundance prediction would be needed. The earlier claim of billion-solar-mass objects at $z>13$ is not used here as a verified observational premise.
+
+\paragraph{Global circulation and defects.} The earlier vortex--antivortex and cosmic-void interpretation requires an explicit phase bundle, defects, boundary conditions, and flux accounting. Global winding around a noncontractible cycle is not identical to local vorticity. A generic zero-net-vorticity claim does not follow from invoking Gauss--Bonnet on a three-dimensional torus. The assignment of distant antivortices, including the quoted $L\gtrsim1.25\chi_{\rm rec}$ domain, remains a hypothesis rather than a derived population of seeds and voids.
+
+\subsection{\label{sec:pta}A candidate PTA spectral and polarization test}
+The NANOGrav background analysis \cite{nanograv} motivates comparing specified astrophysical and alternative signal models. A simple binary power law is a useful reference, not a claim that all astrophysical spectra must be featureless.
+
+An acoustic signal from condensate structures would require a mode spectrum, excitation mechanism, metric coupling, damping, and a pulsar-timing response. Those ingredients have not been supplied by the compactness postulate.
+
+Alpha.13 assigned a reference $f_{\rm ref}\sim1\,\mathrm{nHz}$, invoked a mass range $M\sim10^8$--$10^{10}M_\odot$ with a dimensional scale $c^3/(GM)$, and normalized $a_0$ by $10^{-10}\,\mathrm{m/s^2}$ to define $\bar a_0\approx1.08$. These choices do not derive the absolute frequency or mode bounds. The retained interval is a prescribed candidate window:
+\begin{equation}
+f_{res} \in [\bar{a}_0 f_{\text{ref}}, \frac{\chi}{2} f_{\text{ref}}] \approx [1.08\,\text{nHz}, 3.14\,\text{nHz}]
+\end{equation}
+
+The proposed observational test combines a spectral feature with polarization-sensitive timing correlations. Scalar condensate excitations do not automatically produce observable scalar metric polarizations. Their coupling to photon propagation and pulsar clocks must be derived, including the tensor, breathing, and longitudinal responses and their physical domains.
+
+A schematic model-mixture correlation was written as
+
+\begin{equation}
+\Gamma_{ab}(\theta) = \alpha \Gamma_{ab}^{\text{Tensor}}(\theta) + \beta \Gamma_{ab}^{\text{Scalar}}(\theta)
+\end{equation}
+
+Here the correlation templates and coefficients require separate definitions and normalization. A real PTA comparison must marginalize pulsar and common noise and account for finite-distance responses and alternative astrophysical features. A feature in the chosen $[1.08,\pi]\,\mathrm{nHz}$ interval is neither an unambiguous polarization detection nor unique evidence for torus topology.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{itsm_nanograv_resonance_publication.png}
+\caption{\footnotesize \textbf{Prescribed PTA resonance template.} The Lorentzian is assigned the candidate $[1.08,\pi]\,\mathrm{nHz}$ window and anchored to the quoted NANOGrav amplitude $A_{\rm GWB}=2.4\times10^{-15}$ at $1\,\mathrm{yr}^{-1}$ \cite{nanograv}. The reference curve uses $h_c\propto f^{-2/3}$, and the envelope is described as a 2000-sample width variation. Neither the window, amplitude, scalar polarization, nor that envelope is an independent ITSM prediction or a data-derived confidence interval.}
+    \label{fig:nanograv}
+\end{figure}
+
+\textbf{Conditional rejection criterion.} Once a variant independently predicts an absolute frequency, width, amplitude, and timing response, PTA data can test it. The current $1.08$--$3.14\,\mathrm{nHz}$ template is not a universal confidence interval, and a feature outside it would not by itself falsify every compact-condensate model.
+
+\subsection{CMB large-angle structure and anisotropy}
+Reported large-angle alignments \cite{axis_of_evil} can motivate a preregistered topology or anisotropy statistic. The reference $\Lambda$CDM model is not a requirement that spatial sections form a perfectly isotropic sphere, and a compact $T^3$ postulate alone does not explain an observed alignment.
+
+The proposed directional mechanism requires a selected state and axis, a background solution, and CMB transfer functions. The conditional $8.3\%$ expansion comparator in Sec.~\ref{sec:anisotropy} is not automatically a CMB temperature or multipole-amplitude prediction.
+
+\textbf{Proposed discriminator.} A completed variant could predict a joint angular pattern of redshift, expansion, and CMB covariance. Its statistic, sky treatment, look-elsewhere correction, and null simulations must be specified before interpreting an alignment as evidence.
+
+The earlier description of modifying CLASS C sources \cite{class_code} is not certified here as an implemented ITSM perturbation hierarchy. Mapping a selected $(1+z)^{-0.81}$ history to an effective $w(a)$ describes background calibration; it does not supply the matter/reservoir and metric perturbations.
+
+The quoted $w=-1.27$ is therefore a parameterization of a chosen history. The current manuscript supplies neither a microscopic proof that the null energy condition is satisfied nor a positive all-mode Hamiltonian for that cosmology. The creation-pressure algebra in Sec.~\ref{sec:phantom} has a narrower scope.
+
+\subsection{\label{sec:camb_spectra}Matter spectra and large-scale structure}
+CMB and matter spectra require a fully specified background, interacting perturbation hierarchy, initial conditions, and likelihood. The retained display is a proxy/configuration comparison from the earlier work, rather than a verified Boltzmann prediction of the same action used for the galaxy ansatz.
+
+Alpha.13 quoted a first peak near $\ell=222$ compared with a baseline $220$ (less than $0.9\%$), and qualitative BAO/turnover agreement. These reported features do not establish the full TT/TE/EE, lensing, and growth likelihood or a dark-matter-free perturbation solution. The unfavourable control value of $S_8$ in Sec.~\ref{sec:s8} remains visible.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{itsm_class_spectra.png}
+\caption{\footnotesize \textbf{Retained cosmological-spectrum control.} \emph{Top:} the plotted temperature-spectrum configurations are labelled $H_0=73.97,w=-1.27$ and a reference $H_0=67.36$. \emph{Bottom:} the corresponding plotted matter-spectrum comparison. This artwork does not establish an implemented ITSM hierarchy, a successful CMB likelihood, or preservation of structure without collisionless matter. Full source/configuration and perturbation provenance remain required.}
+    \label{fig:class_spectra}
+\end{figure}
+
+
+\section{Discussion: physical closure and the next tests}
+The open questions are physical: action matching, a conserved complete system, admissible modes, causal evolution, and observable response. The current research record remains $\texttt{physics\_pass=false}$; MAT-001 is blocked; UVIR-003 is in progress; $K_Q$ is not derived; $V$ is not computed; and Stage 4A is closed. Rule-9 review is deferred. These statuses do not bar scoped research, but they prevent presenting the wider claims as established predictions.
+
+The interpolation's $c_s^2\approx1.11$ excursion, the proposed $4/9\to1$ bridge, the dimensional rate/cutoff assignments, and the phenomenological source history require explicit derivations on one declared route. The source-scaling and normalization mismatches identified alongside the equations must be resolved before dependent uses. Fit selection, repeated figure/run labels, and pooled parameter counting require separate reproducibility work.
+
+The next permitted scientific steps remain those of the owning programme: bounded physical-domain/constraint/GR diagnostics for the R4C1 candidate, or an independently justified matching mechanism before choosing a new parent. For observational work, freeze the actual prediction and nuisance model, audit the source data and code, and compare shared reference models using the same likelihood and held-out tests. An editorial revision supplies none of those missing physics results.
+
+
+\section{Conclusion}
+ITSM proposes a common condensate-based physical account of gravitational response, global circulation, and subsystem exchange on compact spatial sections. Its current derived state remains an \emph{action-derived, fixed-case conditional state}. The transverse trace identity and spherical low-acceleration scaling are useful mathematical statements under explicit assumptions; the physical matter coupling and cosmological completion are still missing.
+
+The positive R4C1 contribution is a set of scoped algebraic identities, finite-time evolution estimates, and perturbative reconstructions, described in Sec.~\ref{sec:current_results} and Appendix~\ref{sec:r4c1}. These results give a reproducible starting point for further work, together with concrete obstructions and rejected shortcuts. Check totals are retained in the appendix rather than used as a measure of physical success.
+
+The key next step is to determine whether an admissible, consistently normalized action and matter coupling can turn those controls into observable predictions. The negative trace-energy probes, Jordan defect, restricted perturbative domains, and unresolved GR limit are part of that task.
+
+The galaxy, expansion, growth, cluster, high-redshift, and PTA comparisons remain explicit candidate tests. Their appeal is the possibility of a common physical explanation, but the retained fitted and illustrative records do not establish that explanation. The proposed framework gains scientific content by resolving these dependencies and surviving matched tests, with unfavourable results kept visible.
+
+
+\section*{Acknowledgments and AI Use Declaration}
+Generative AI assisted editorial organization, language, and consistency checking in this working draft. The author remains responsible for the equations, code, data, citations, and interpretation; final author verification and applicable independent scientific review remain pending. The author also thanks A.G. for pair-programming assistance.
+
+\section*{Code and Data Availability}
+The working source, figures, reference implementations, and scoped R4C1 receipts are held in the project repository. The appendix records the cases, tolerances, and domains incorporated in this draft. The older observational displays are retained with source and scope qualifications; their original labels do not certify the computations. Reproduction of a receipt verifies its stated calculation, rather than the framework's physical viability.
+
+The working source and supporting files are maintained at:
+\begin{center}
+\url{https://github.com/brendohxd/ITSM-Integrated-Toroidal-Syntropic-Model}
+\end{center}
+The original alpha.13 artifacts and the preceding alpha.15 working source/PDF are preserved separately. This alpha.16 revision changes presentation, claim language, and statistical labels. It reports no new fit, sampler run, cosmological evolution, or physical gate closure.
+
+\section*{Scope of the proposed predictions}
+The status labels remain local to each calculation and observational proposal.
+
+\begin{itemize}
+\item The compact $T^3$ geometry, Dynamic Scale Matching, $a_0=cH_0/(2\pi)$, and $C_{\rm proj}=2/3$ are postulates or conditional reductions. They are not topology-only theorems.
+\item The R4C1 finite-mode, weighted-evolution, cusp-tail, and coupled order-$|e|^3$ statements are derived only for the declared cases and time/norm domains. Their receipts preserve negative-energy probes, the Jordan defect, and failed proof routes.
+\item SPARC and cosmological fits, Hubble ratios, CLASS/CAMB spectra, Bullet-Cluster dynamics, IMF suppression, and NANOGrav resonance are candidate tests or methods packages. They are not current framework-level predictions.
+\item The manuscript does not claim a universal acceleration law, a complete Bianchi-source derivation, a healthy GR limit, a positive all-mode Hamiltonian, nonlinear stability, or a completed cosmological closure.
+\end{itemize}
+
+\section*{Reader questions}
+Several questions naturally follow from the proposed mechanism:
+
+\begin{itemize}
+\item \textbf{Is this simply MOND?} The adopted low-acceleration comparator overlaps MOND phenomenology. ITSM's proposed distinction is the condensate action and scale-matching route; the physical derivation of its coupling remains open.
+\item \textbf{Why $T^3$?} It is the compact flat baseline postulated here. Near-flatness does not uniquely select it, and the scale choice must pass topology tests on the same background.
+\item \textbf{Is the speed excursion safe?} The effective scalar ratio and separate dispersion ansatz do not provide a causal completion. Their physical domain, units, and full propagation problem must be resolved.
+\item \textbf{What does fixed coefficient mean?} It means that selected comparator coefficients are held fixed. Galaxy nuisance inputs, floated $H_0$, cosmological parameters, and unidentified microscopic couplings remain parameters.
+\item \textbf{What has been derived?} The finite-case R4C1 identities and controls in Appendix~\ref{sec:r4c1}, together with their obstructions and restrictions. They are not a completed universal force law or cosmological fit.
+\end{itemize}
+
+\appendix
+
+\section{Detailed R4C1 derivations and numerical controls}
+\label{sec:r4c1}
+This appendix preserves the scoped R4C1 record incorporated into the preceding working manuscript. R4C1 is a separately declared 22-field action candidate; the condensate, compensator, and interpolation formulas in the main text have not all been derived as matched reductions of it. The following checks therefore support only the equations and cases stated here.
+
+\subsection{Finite-mode three-family diagnostic}
+The registered finite-$k$ study was replayed exactly for three families, labelled \texttt{archived\_G3}, \texttt{new\_B1\_frame}, and \texttt{new\_hierarchical}, with $\eta\in\{1/4,1/64,1/1024\}$ and nonzero modes $k=(0,0,\ell)$. The receipt records $602/602$ local derivation checks. In the declared cases, the time/kinetic blocks and the nonzero principal squared speeds are positive. The same calculation also retains a generic zero-speed Jordan defect, a negative instantaneous dust-clock trace energy, and 216 negative frozen full-action probes. These are simultaneous outputs of the same fixed-case diagnostic.
+
+The proper conclusion is narrow: the calculation establishes a replayable finite-mode diagnostic with identified obstructions. It is not a local-ghost theorem, an all-formulations ill-posedness theorem, or a physical-family go decision. Stage 2 remains incomplete and Stage 3 is not entered.
+
+\subsection{Weighted evolution: rejected shortcut and retained low-rank construction}
+A proposed shortcut based on $U^3=gU$ is rejected by direct residuals. The inverse-product errors are $7.220295302550586\times10^{-6}$ at $\ell=4$ and $9.025498071698508\times10^{-10}$ at $\ell=80$. This rejects the proof construction only; it does not reject the underlying action or the retained weighted-evolution problem.
+
+The low-rank weighted-evolution v2 construction validates the full $18+2$ Schur inverse and a coefficientwise generator for all nine registered fixed cases, with $671/671$ local checks passing. It supplies explicit continuous-time linear norm bounds for $Q\succeq I/10$, $\ell\ge4$, and $0\le s\le t\le1/20$. The bounds are existence and control statements for the declared linear problem. They do not establish a physical interaction window, positive canonical energy, nonlinear stability, or a healthy GR limit; large-$\mu$ bounds are not observed growth rates.
+
+\subsection{Cusp response and odd-tail control}
+The cusp odd-response tail v1 receipt records $199/199$ local controls and the bound
+\begin{equation}
+\sqrt{E_n(t)}\le \eta^{7/2}\frac{45}{10108}|c_n|,
+\qquad 0\le t\le\frac1{20},
+\end{equation}
+for the unchanged $\cos(40z)$ background and odd harmonics. The tail statements are restricted to $s<5/2$, $s<7/2$, and $N\ge4$. The fifth mode is nonzero. No finite invariant truncation, sharp regularity theorem, full all-order remainder, or physical-energy result follows from this receipt.
+
+The CUSP3 evolution v1 calculation provides $421/421$ primary checks and $430/430$ controls using DOP853 and Radau on $t\in[0,0.05]$. The scaled mismatch is at most $3.102854253031432\times10^{-9}$. This is a numerical agreement for the specified perturbative mode selection and does not provide physical clearance.
+
+\subsection{Third-order coupled reconstruction}
+The coupled-tail v3 result contains $354/354$ main checks and $45/45$ companion checks for the generic 22-field action, three families, and the regular background with leading $w(t)\cos(40z)$ on a coordinate-$2\pi$ torus. The declared time window is $t\le1/20$; retained outputs have $k=(0,0,40m)$ for even $m$, with the zero mode handled separately. The scope excludes arbitrary backgrounds or directions, continuous $\eta$, $\eta=0$, and arbitrary amplitudes.
+
+The normalization is $s_\eta=\eta^{7/2}$, while directional lower-odd terms scale as $e|e|$. The construction does not revive the rejected ordinary cubic Taylor vertex and does not divide by $w$ at wave zero. Across 2646 full-action comparisons, 63 wave-zero probes, and 756 retained-source comparisons, the largest residual is $7.660883145668331\times10^{-13}\le10^{-9}$. The V1 and V2 failures remain part of the record. Provisional reuse is limited to the fixed-case prepared planar order-three mixed/weak norm.
+
+\subsection{What the derived state establishes}
+The current R4C1 layer establishes a set of bounded, auditable local statements: exact replay of registered algebraic identities, a retained low-rank inverse construction, finite-time norm controls, perturbative cusp-tail estimates, and a coupled order-$|e|^3$ reconstruction on declared backgrounds. It also establishes the need to carry the Jordan defect, negative trace-energy probes, failed cubic shortcut, and domain restrictions forward into every reuse.
+
+It does not establish a positive-definite physical Hamiltonian for all modes, a globally well-posed PDE, a nonlinear stability theorem, a universal cosmological solution, a completed matter coupling, or a physics-pass promotion. Those questions remain upstream of any use of the historical observational claims as predictions.
+
+
+\clearpage
+\bibliographystyle{apsrev4-2}
+\bibliography{references}
+
+\end{document}

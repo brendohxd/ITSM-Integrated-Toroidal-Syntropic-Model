@@ -1,16 +1,20 @@
 # ITSM handoff on holography and independently checked derivations
 
-[The joint static trace and shape calculation](Theory/Gates/RES-001/RES001_RTAU_JOINT_SHAPE_RADIUS_V1_REPORT_2026-12-01.md) gives a radius of 1e-310 in the combined norm. Next transfer the actual coupled rate and charge drift to that graph. Useful residence and coupling error remain open.
+## Latest continuation — 1 December 2026
 
-### Latest A09.2 continuation
+- **Bounded estimates:** The A09.2 R-tau comparator now has a first recentered chart, weak predictor residual, mixed forcing and several term-wise potential-work bounds.
+- **Residence-time limit:** The integrated predictor bound is below \(10^{-434}\) on its registered segment, but remaining ordinary/finite source work still prevents a useful residence-time certificate.
+- **Fixed-domain certificates:** The static joint trace/shape radius is \(10^{-310}\); separate charge-drift certificates exhaust their fixed domains before \(10^{-246}\) and by \(t=2.4\times10^{-440}\), respectively.
+- **Interpretation:** These are scoped coordinate/norm bounds, not physical lifetimes or an all-action no-go.
+- **Evidence:** See the dated [research-route checkpoint](RESEARCH_ROUTES.md#latest-checkpoint-1-december-2026), [dashboard](active_research.md#a092-moving-domain-checkpoint-1-december-2026), and the linked owner reports there.
 
-[Fixed-charge reconstruction](Theory/Gates/RES-001/RES001_RTAU_CLOCK_MEAN_ELIMINATION_V1_REPORT_2026-12-01.md) removes the clock mean as an independent coordinate. Next bound the three remaining shape constraints and the positive normalized charge on a wider domain, including shape, lapse and tangent drift. Physical admission and MAT-001 remain open.
+**Current disposition:** R-tau remains unadopted, `physics_pass=false`; physical admission, complete source control, useful evolving-domain residence and dynamical coupling error remain open. The native research goal is paused. Resume only when the operator chooses to resume it; this handoff does not imply execution is active.
 
-### 1 December 2026 checkpoint
+**Next scientific route when resumed:** Test an evolving center or a wider supported charge domain under the original equations, while closing the remaining source/energy/transition estimates. Keep HYP-T3-CEL-01 separate from the R-tau calculation.
 
-A09.2 now has a [conditional coupled energy estimate](Theory/Gates/RES-001/RES001_RTAU_MIXED_FINITE_PARTNER_ENERGY_V1_REPORT_2026-12-01.md) including the original weighted means and metric moduli. The bound is too coarse to certify evolution to `t=0.05`. The next step is [higher recovery and consistency at cutoff](Theory/Gates/RES-001/RES001_RTAU_DISCRETE_FAST_RECOVERY_V1_REPORT_2026-11-30.md). The [B1 free-geometry test](Theory/Gates/RES-001/RES001_R4C1_PORTAL_FREE_GEOMETRY_MATCH_V1_REPORT_2026-11-30.md) finds a conformal degeneracy that leaves the normalized response and matched portal strength unchanged. Physical admission and MAT-001 remain open.
+**Originally prepared 24 November 2026 · Updated 1 December 2026 · Private working handoff · Proposed research scope**
 
-**24 November 2026 · Private working handoff · Proposed research scope**
+### Historical goal-plan snapshot — 26 November 2026
 
 **Approved goal continuation — 26 November:** Use the
 [seven-milestone execution plan](Theory/Core/ITSM_A09_EXECUTION_GOAL_V1_2026-11-26.md).
@@ -20,10 +24,89 @@ controls, followed by supported admission/cross-pairing/domain calculations.
 The plan permits supported automatic continuation and retains genuine physical
 decision and required reasoning-setting stops. High was last confirmed.
 On 26 November the prior native goal was usage-limited.
-The 27 November plan below governs the active replacement goal.
+The 27 November plan below is a historical saved plan; the native goal is now paused.
 No scientific result, gate change, vault mutation or delivery is claimed here.
 
+### Historical execution plan — 27 November 2026
+
 **27 November execution plan.** Complete the A09.2 moving-lift coupling comparison and the separate A16.3/A14 B1 portal response, then start the best eligible standing route or a newly supported route. [27 November execution plan](Theory/Core/ITSM_LATEST_ROUTES_EXECUTION_GOAL_V1_2026-11-27.md).
+
+**A09.2 reciprocal mixed core — 29 November.**
+
+- The force potentials carry the full reciprocal divergence through both periodic maps.
+- The local density-to-clock source and both advections fit the supplied-background mixed energy.
+- The weighted Green lift handles the advection and lapse contributions and retains their weighted mean. [Auxiliary clock-lift owner](Theory/Gates/RES-001/RES001_RTAU_AUXILIARY_CLOCK_LIFT_V1_REPORT_2026-11-29.md)
+- The nonconformal shift pair cancels the apparent high-mode loss.
+- The complete first-row geometry and ordinary source now has an exact flux/local decomposition. [Differentiated geometry owner](Theory/Gates/RES-001/RES001_RTAU_DIFFERENTIATED_GEOMETRY_REMAINDER_V1_REPORT_2026-11-30.md)
+- The background geometry potential has a conditional material H1 rate with shift acceleration and the moving normalization accounted for. [Material geometry-rate owner](Theory/Gates/RES-001/RES001_RTAU_MATERIAL_GEOMETRY_RATE_V1_REPORT_2026-11-30.md)
+- The eliminated momentum remainder has an L2 rate from the normalized original constraint with explicit prepared contraction. [Weak momentum remainder-rate owner](Theory/Gates/RES-001/RES001_RTAU_WEAK_MOMENTUM_REMAINDER_RATE_V1_REPORT_2026-11-30.md)
+- The compensated gradient-trace rate is now bounded in L2 under the stated weak-rate hypotheses, using the moving curvature projection. [Weak trace-gradient rate owner](Theory/Gates/RES-001/RES001_RTAU_WEAK_TRACE_GRADIENT_RATE_V1_REPORT_2026-11-30.md)
+- The material Legendre geometry remainder now has a conditional H1 potential rate. [Ordinary geometry potential-rate owner](Theory/Gates/RES-001/RES001_RTAU_ORDINARY_GEOMETRY_LIFT_RATE_V1_REPORT_2026-11-30.md)
+- The combined inverse has a prepared fixed-coordinate norm below 1.114. [Combined prepared inverse owner](Theory/Gates/RES-001/RES001_RTAU_COMBINED_POTENTIAL_INVERSE_V1_REPORT_2026-11-30.md)
+- The exact second force row isolates a nonzero D Z_t rate coefficient in the ordinary multiplier. [Second canonical force-row owner](Theory/Gates/RES-001/RES001_RTAU_SECOND_FORCE_ROW_V1_REPORT_2026-11-30.md)
+- The frequency-split second change controls that term from Z_t in L2 on the supplied background. [Frequency-split second-change owner](Theory/Gates/RES-001/RES001_RTAU_FREQUENCY_SPLIT_SECOND_CHANGE_V1_REPORT_2026-11-30.md)
+- Untransformed equations supply the required weak rates with original mean rates, and the weighted auxiliary range transports. [Actual weak-rate and auxiliary transport owner](Theory/Gates/RES-001/RES001_RTAU_ACTUAL_WEAK_RATE_COMPOSITION_V1_REPORT_2026-11-30.md)
+- Momentum range and both fixed charges now have conditional weak transport through their original currents. [Weak momentum and charge transport owner](Theory/Gates/RES-001/RES001_RTAU_WEAK_WARD_CHARGE_TRANSPORT_V1_REPORT_2026-11-30.md)
+- The moving inverse has a conditional fixed-space neighborhood with original range defects retained. [Moving projected inverse owner](Theory/Gates/RES-001/RES001_RTAU_MOVING_POTENTIAL_INVERSE_V1_REPORT_2026-11-30.md)
+- The frozen principal test rejects asymmetric H3/H2 propagation and supplies a balanced reciprocal H3 estimate on supplied coefficients. [Balanced higher fast graph owner](Theory/Gates/RES-001/RES001_RTAU_BALANCED_HIGHER_FAST_GRAPH_V1_REPORT_2026-11-30.md)
+- The second-change tail fails directly at the higher order.
+- The common reciprocal half-weight handles the paired stiffness derivative, and the actual Legendre remainder is retained. [Higher reciprocal geometry owner](Theory/Gates/RES-001/RES001_RTAU_HIGHER_GEOMETRY_HALF_WEIGHT_V1_REPORT_2026-11-30.md)
+- The full reciprocal matrix now has a constant spatial principal form and exact moving advection with retained physical clock-mass drift. [Flattened reciprocal rate owner](Theory/Gates/RES-001/RES001_RTAU_FLATTENED_RECIPROCAL_RATE_V1_REPORT_2026-11-30.md)
+- The two original spatial recoveries now give balanced fast H3 from H1 time rates on the supplied lower baseline. [Actual time tangent and fast recovery owner](Theory/Gates/RES-001/RES001_RTAU_TIME_TANGENT_FAST_RECOVERY_V1_REPORT_2026-11-30.md)
+- The general planar curvature-Ward principal form and actual H2 fast forcing are now identified. [General planar higher ordinary Ward owner](Theory/Gates/RES-001/RES001_RTAU_GENERAL_ORDINARY_HIGHER_WARD_V1_REPORT_2026-11-30.md)
+- The nonlinear ordinary flux and moving trace/gauge terms satisfy the conditional H2 estimate. [Nonlinear ordinary flux owner](Theory/Gates/RES-001/RES001_RTAU_NONLINEAR_ORDINARY_FLUX_V1_REPORT_2026-11-30.md)
+- The differentiated ordinary Schur flux retains H1, and the complete ordinary forcing fits L2. [Ordinary mixed-tangent owner](Theory/Gates/RES-001/RES001_RTAU_ORDINARY_MIXED_TANGENT_V1_REPORT_2026-11-30.md)
+- The actual fast constraint-induced remainder fits H1 after the combined weighted lift and reciprocal changes. [Full mixed tangent owner](Theory/Gates/RES-001/RES001_RTAU_FULL_MIXED_TANGENT_V1_REPORT_2026-11-30.md)
+- The existing exact root is smooth and supplies a compatible time tangent. [Smooth prepared-data owner](Theory/Gates/RES-001/RES001_RTAU_SMOOTH_PREPARED_INITIAL_DATA_V1_REPORT_2026-11-30.md)
+- The Fourier scheme has a conditional weak residual and limit estimate. [Fourier and Ward-defect owner](Theory/Gates/RES-001/RES001_RTAU_GALERKIN_WARD_DEFECT_V1_REPORT_2026-11-30.md)
+- The full prepared residual map has rank four and the constrained mixed Galerkin tangent estimate is uniform. [Compatible Galerkin energy owner](Theory/Gates/RES-001/RES001_RTAU_COMPATIBLE_GALERKIN_ENERGY_V1_REPORT_2026-11-30.md)
+- The two-tier nonlinear spatial chart preserves the original residuals and has explicit finite graph derivatives. [Nonlinear constraint chart owner](Theory/Gates/RES-001/RES001_RTAU_NONLINEAR_CONSTRAINT_CHART_V1_REPORT_2026-11-30.md)
+- The nonlinear metric projection is differentiated with its exact defect term and weak metric derivative. [Nonlinear Galerkin rate owner](Theory/Gates/RES-001/RES001_RTAU_NONLINEAR_GALERKIN_RATE_V1_REPORT_2026-11-30.md)
+- Both fast H3 norms follow from the actual projected rate on the lower branch, with higher ordinary input. [Discrete fast recovery owner](Theory/Gates/RES-001/RES001_RTAU_DISCRETE_FAST_RECOVERY_V1_REPORT_2026-11-30.md)
+- The finite Schur transfer and actual mixed metric coefficient are explicit. [Ordinary Fourier-edge transfer owner](Theory/Gates/RES-001/RES001_RTAU_ORDINARY_EDGE_SCHUR_V1_REPORT_2026-11-30.md)
+- The actual cutoff correction has its compatible inverse and uniform frozen mapping orders. [Actual cutoff correction owner](Theory/Gates/RES-001/RES001_RTAU_ACTUAL_CUTOFF_CORRECTION_V1_REPORT_2026-11-30.md)
+- The compatible separated-band family bounds the fast leakage directly in ordinary H2. [Separated fast projection owner](Theory/Gates/RES-001/RES001_RTAU_BUFFERED_FAST_PROJECTION_V1_REPORT_2026-11-30.md)
+- The actual ordinary source and Schur metric agree at principal order, giving the cutoff-independent H2 estimate. [Full-Schur ordinary energy owner](Theory/Gates/RES-001/RES001_RTAU_FULL_SCHUR_ORDINARY_ENERGY_V1_REPORT_2026-11-30.md)
+- The prepared planar local solution is established via the uniform exit estimate and metric-projection limit. [Prepared planar local existence owner](Theory/Gates/RES-001/RES001_RTAU_PLANAR_LOCAL_EXISTENCE_V1_REPORT_2026-11-30.md)
+- The jet-matched comparison now retains both canonical Gram blocks, the positive B-to-F entry and the weighted reverse on an unquantified interval.
+- The actual generator defect includes the full off-plane rate and changing constraints. [Moving comparison-frame owner](Theory/Gates/RES-001/RES001_RTAU_EVOLVING_COMPARISON_FRAME_V1_REPORT_2026-11-30.md)
+- Common nonlinear residence and compatible difference quotients now give actual constrained weak tangent solutions for all four tests on this background, with an anchored comparison error bound and positive dynamical B-to-F short-time readout. [Planar variational-limit owner](Theory/Gates/RES-001/RES001_RTAU_PLANAR_VARIATIONAL_LIMIT_V1_REPORT_2026-11-30.md)
+- Outward interval recovery now caps the exact root through the fifth shift derivative and at the adapted Sobolev orders.
+- A positive force-domain margin holds for a pointwise physical input drift at most 1e-6. [Prepared Sobolev caps owner](Theory/Gates/RES-001/RES001_RTAU_PREPARED_SOBOLEV_CAPS_V1_REPORT_2026-11-30.md)
+- The exact initial strong reference rate is now bounded by 16.482631, including the finite partners and original density and gauge terms. [Prepared strong-rate owner](Theory/Gates/RES-001/RES001_RTAU_PREPARED_STRONG_RATE_V1_REPORT_2026-11-30.md)
+- The weak projected inverse and original finite residual right inverse now have explicit spatial criteria and numerical caps. [Compatible inverse-neighborhood owner](Theory/Gates/RES-001/RES001_RTAU_COMPATIBLE_INVERSE_NEIGHBORHOOD_V1_REPORT_2026-11-30.md)
+- The exact prepared coefficients satisfy the strong projected inverse criterion.
+- Two trace recoveries and a weighted periodic flux give cap 433087528/3 on the declared spatial set. [Strong projected inverse owner](Theory/Gates/RES-001/RES001_RTAU_STRONG_PROJECTED_INVERSE_V1_REPORT_2026-11-30.md)
+- The four original residuals have a fixed-complement inverse below 600000 in the declared coefficient neighborhood and a strong source correction cap of 3.78e9. [Fixed-complement owner](Theory/Gates/RES-001/RES001_RTAU_FIXED_COMPLEMENT_V1_REPORT_2026-11-30.md)
+- The ordinary Legendre inverse is bounded by 7 on the actual widened prepared box.
+- A reconstructed strong field displacement up to 1e-17 supplies all seven fixed-complement distance bounds. [Reconstructed coefficient owner](Theory/Gates/RES-001/RES001_RTAU_FIXED_COEFFICIENT_LIFT_V1_REPORT_2026-11-30.md)
+- The exact nonlinear projected auxiliary solve and original weighted momentum reconstruction have explicit full-field displacement bounds with trial trace supplied.
+- Their elimination leaves one scalar implicit trace equation with strong inverse below 15142920 at the anchor. [Exact clock and momentum reconstruction](Theory/Gates/RES-001/RES001_RTAU_STRONG_CLOCK_MOMENTUM_LIFT_V1_REPORT_2026-11-30.md)
+- The actual reduced nonlinear trace equation now has a verified local solve on an explicit projected source ball, with derivative inverse cap 30285840. [Quantitative scalar trace solve](Theory/Gates/RES-001/RES001_RTAU_SCALAR_TRACE_RADIUS_V1_REPORT_2026-11-30.md)
+- The projected radius is a conservative existence bound.
+- The original weighted means and both charges now have a quantitative nonlinear solve on a positive compatible source radius, retaining the clock Legendre branch and positive reconstructed density. [Quantitative full spatial compatibility](Theory/Gates/RES-001/RES001_RTAU_FINITE_COMPATIBLE_RADIUS_V1_REPORT_2026-11-30.md)
+- The sufficient radius is highly conservative.
+- The certified compatible spatial ball now has explicit uniform rates for the actual clock configuration, momentum and auxiliary fields, retaining the weighted shift and both regulator channels. [Actual uniform clock and auxiliary rate owner](Theory/Gates/RES-001/RES001_RTAU_UNIFORM_FAST_BACKGROUND_RATE_V1_REPORT_2026-12-01.md)
+- The original ordinary and corrected-density rates and fixed compatible weak extraction are now bounded, giving a conservative uniform actual reference velocity on the certified spatial ball. [Uniform actual reference-rate owner](Theory/Gates/RES-001/RES001_RTAU_UNIFORM_REFERENCE_BACKGROUND_RATE_V1_REPORT_2026-12-01.md)
+- The actual reciprocal graph now has uniform numerical norm equivalence and coefficient derivatives on the compatible ball, with the original force and both constant potentials retained. [Quantified reciprocal graph owner](Theory/Gates/RES-001/RES001_RTAU_RECIPROCAL_GRAPH_NUMERICAL_RATE_V1_REPORT_2026-12-01.md)
+- The ordinary Ward principal metric now continues to the actual compatible ball with quantitative coercivity and coefficient derivatives, retaining the mixed metric trace and both stationary directions. [Ordinary Ward neighborhood owner](Theory/Gates/RES-001/RES001_RTAU_ORDINARY_WARD_NEIGHBORHOOD_V1_REPORT_2026-12-01.md)
+- The actual first periodic change now has quantitative two-way cross bounds, an inverse on the mixed potential norm and controlled time work. [First mixed change owner](Theory/Gates/RES-001/RES001_RTAU_FIRST_MIXED_CHANGE_NEIGHBORHOOD_V1_REPORT_2026-12-01.md)
+- The fixed-adapted projected constraint inverse is now bounded by 202 on the actual spatial ball, with uniform spatial and moving-weight Green bounds. [Projected inverse and Green owner](Theory/Gates/RES-001/RES001_RTAU_PROJECTED_GREEN_ON_ACTUAL_BALL_V1_REPORT_2026-12-01.md)
+- The combined spatial potential inverse now has norm below 1.05 in the original periodic chart on the compatible ball.
+- The result holds with the stated ordinary and finite partners and retains the transported means. [Combined potential owner](Theory/Gates/RES-001/RES001_RTAU_FULL_POTENTIAL_ON_ACTUAL_BALL_V1_REPORT_2026-12-01.md)
+- The second periodic change now has explicit spatial, inverse and time bounds, with the original high-frequency product tail and mean retained. [Second mixed change owner](Theory/Gates/RES-001/RES001_RTAU_SECOND_CHANGE_ON_ACTUAL_BALL_V1_REPORT_2026-12-01.md)
+- The principal commutators of both changes, including the isolated reverse multiplier and its time terms, now have a combined numerical bound on the same mixed norm. [Principal remainders owner](Theory/Gates/RES-001/RES001_RTAU_FIRST_CHANGE_REMAINDER_ON_ACTUAL_BALL_V1_REPORT_2026-12-01.md)
+- The weighted force potential now has numerical spatial and weak rate transfer bounds, including the actual material and Green coefficient drift. [Potential rate transfer owner](Theory/Gates/RES-001/RES001_RTAU_WEIGHTED_POTENTIAL_RATE_TRANSFER_V1_REPORT_2026-12-01.md)
+- The exact weighted momentum and curvature current rates now yield a full added potential bound in the physical incoming norm. [Physical tangent and potential owner](Theory/Gates/RES-001/RES001_RTAU_PHYSICAL_TANGENT_RATE_LIFT_V1_REPORT_2026-12-01.md)
+- The full coupled mixed energy now has a quantitative conditional bound, including all original source rows and incoming finite partners. [Full mixed energy owner](Theory/Gates/RES-001/RES001_RTAU_FULL_MIXED_ENERGY_ACTUAL_BALL_V1_REPORT_2026-12-01.md)
+- The autonomous original finite-partner rates are now included in a homogeneous conditional energy inequality. [Finite partners owner](Theory/Gates/RES-001/RES001_RTAU_MIXED_FINITE_PARTNER_ENERGY_V1_REPORT_2026-12-01.md)
+- The full Schur and planar owners already give qualitative cutoff-independent recovery and local existence.
+- The actual weighted clock mean forces exit from the current fixed quantitative ball by t = 2.4e-440. [Fixed-chart residence owner](Theory/Gates/RES-001/RES001_RTAU_FIXED_BALL_CLOCK_EXIT_V1_REPORT_2026-12-01.md)
+- The original fixed charge now reconstructs the scalar clock mean exactly from the shape, leaving three compatibility rows. [Clock mean and shape owner](Theory/Gates/RES-001/RES001_RTAU_CLOCK_MEAN_ELIMINATION_V1_REPORT_2026-12-01.md)
+- The [joint graph drift calculation](Theory/Gates/RES-001/RES001_RTAU_JOINT_CLOCK_DRIFT_V1_REPORT_2026-12-01.md) bounds static residence below 1e-246.
+- Next test a moving center driven by the original equations with verified transition and energy bounds. [Reciprocal mixed-core owner](Theory/Gates/RES-001/RES001_RTAU_RECIPROCAL_MIXED_CORE_V1_REPORT_2026-11-29.md)
+
+**A09.2 mixed second normal form — 29 November.** A second mean-preserving change bounds the registered principal remainder in ordinary L2 and fast H1. Both transformation-rate terms and the shift are retained, including its Jacobian in the raw fast graph energy. Next add the full reciprocal and constraint-induced lower terms and prove stronger background persistence. [Mixed second normal-form owner](Theory/Gates/RES-001/RES001_RTAU_MIXED_SECOND_NORMAL_FORM_V1_REPORT_2026-11-29.md)
 
 **A09.2 local energy and stronger background — 29 November.** The local gradient weight relocates the loss to the varied divergence. A supplied H3/H2/H3 background provides an H1 bound for the reciprocal block. Next establish strong background persistence and the mixed source bounds. [Local energy and stronger background](Theory/Gates/RES-001/RES001_RTAU_LOCAL_ENERGY_AND_BACKGROUND_V1_REPORT_2026-11-29.md)
 
@@ -62,6 +145,8 @@ No scientific result, gate change, vault mutation or delivery is claimed here.
 **A09.2 auxiliary lift drift — 27 November.** The actual ordinary test has a nonzero coefficient-only auxiliary drift even though its auxiliary coordinate vanishes initially. The raw quartic coefficient part is also bounded. The positive odd density pivot supplies a conditional longitudinal correction. Next assemble the corrected trace/current rates and the original longitudinal mean derivative before the full two-by-two comparison. [Auxiliary drift owner](Theory/Gates/RES-001/RES001_RTAU_AUXILIARY_LIFT_DRIFT_V1_REPORT_2026-11-27.md).
 
 **Constrained quartic test pair — 27 November.** The fixed prepared root admits a nonzero quartic configuration lift and a separate momentum partner. All six original rows vanish for both, and the pairing after subtracting the ordinary plane lies in (0.0614, 0.1123). Compare both methods on the fixed two-by-two projected test, starting with the actual prepared-jet rates and differentiated lift. A time series requires an admitted continuation and domain checks. [Projected comparison contract](Theory/Gates/RES-001/RES001_RTAU_ORDINARY_QUARTIC_PROJECTED_COMPARISON_V2_CONTRACT_2026-11-27.md). The full cross block and evolved domain remain open. [Owner](Theory/Gates/RES-001/RES001_RTAU_CONSTRAINED_FAST_TEST_LIFT_V2_REPORT_2026-11-27.md).
+
+**A16.3/A14 B1 matching with free geometry.** The original normalized ledger, including the injection-time number slope, fixes the portal strength globally in the declared homogeneous preparation class. The reservoir diagonal jet fixes the initial scale. The conformal initial value drops out of the normalized experiment, with the original clock source and dust reconstruction retained. The same-action changed-strength comparison is excluded in scope. Physical admission and MAT-001 remain open. [Free-geometry portal owner](Theory/Gates/RES-001/RES001_R4C1_PORTAL_FREE_GEOMETRY_MATCH_V1_REPORT_2026-11-30.md)
 
 **A16.3/A14 B1 preparation matching — 29 November.** At fixed initial scale and conformal factor, the original source and flux derivatives and reservoir diagonal response force the original material amplitudes, clock rate and dust density. The cross entries remain held out. This closes the registered comparison in scope. Continue the distinct A09.2 evolution task using the current energy obstructions; no automatic material matching or thermal promotion follows. [Original dust-ledger preparation owner](Theory/Gates/RES-001/RES001_R4C1_PORTAL_LEDGER_MATCH_V1_REPORT_2026-11-29.md)
 

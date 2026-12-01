@@ -60,17 +60,21 @@ sectors. Connecting them into one predictive theory remains the research task.
 
 ## Research and papers
 
-See the [research routes](RESEARCH_ROUTES.md) for active priorities and the [changelog](CHANGELOG.md#fixed-charge-clock-reconstruction--1-december-2026) for the latest results.
-
 Use [research routes](RESEARCH_ROUTES.md) for current priorities and unfinished
 pathways, and the [active research dashboard](active_research.md) for gate status.
 The physical-domain and identifying matter-matching work remain open; bounded
 calculation results do not by themselves close those requirements.
 
-The [28–29 November checkpoint](CHANGELOG.md#prepared-coupling-evolution-bounds-and-b1-matching--2829-november-2026)
-records a prepared ordinary/quartic coupling matrix, limits on its evolution
-estimates and a conditional two-way B1 reservoir response. The full coupled
-evolution and physical response window remain open.
+### Research checkpoint — 1 December 2026
+
+The [1 December checkpoint](CHANGELOG.md#a092-moving-domain-estimates-and-residence-limits-1-december-2026)
+records conditional A09.2 evolution bounds and the narrow residence limits of
+the current fixed-domain certificates. These bounds do not establish a
+physical lifetime or clearance; full source control, useful evolving-domain
+residence and coupling error remain open. The earlier [28–29 November
+checkpoint](CHANGELOG.md#prepared-coupling-evolution-bounds-and-b1-matching-2829-november-2026)
+records the prepared ordinary/quartic comparison and conditional B1 portal
+response.
 
 Detailed dated updates, calculation counts, corrections and delivery records
 belong in the [changelog](CHANGELOG.md). Earlier checkpoint summaries are retained
