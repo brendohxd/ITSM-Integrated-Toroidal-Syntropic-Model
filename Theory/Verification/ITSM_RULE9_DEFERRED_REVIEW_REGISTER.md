@@ -6422,3 +6422,7 @@ physics_pass=false; gate_effect=NONE. HYP-T3-CEL-01 stays separately Open.
 ## A09.2 fixed-charge scalar clock reconstruction (1 December 2026)
 
 [Owner](../Gates/RES-001/RES001_RTAU_CLOCK_MEAN_ELIMINATION_V1_REPORT_2026-12-01.md) derives the exact clock mean, preserved charge and tangent from three remaining shape residuals. Inherits original projected constraints and force clock dependencies. Both receipts replay exactly. Wider validated domain and dynamical coupling remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A09.2 simultaneous trace and shape constraints (1 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_JOINT_SHAPE_RADIUS_V1_REPORT_2026-12-01.md) bounds the static joint graph with inherited preparation, clock-branch and constraint dependencies. Both receipts replayed exactly. Actual time, coupling error and physical validity remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.

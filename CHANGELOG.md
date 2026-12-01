@@ -4,6 +4,7 @@
 
 - **Fixed-chart residence.** The weighted clock mean grows faster than 1/12 and exceeds the certified fixed width by t = 2.4e-440. This bounds the certificate in benchmark time. [Residence calculation](Theory/Gates/RES-001/RES001_RTAU_FIXED_BALL_CLOCK_EXIT_V1_REPORT_2026-12-01.md).
 - **Exact charge reconstruction.** The conserved charge determines the clock mean from the shape, with the off-auxiliary term and original lapse retained. Both packages and their audits replay byte for byte. Useful evolution time, coupling error and physical admission remain open. [Clock reconstruction](Theory/Gates/RES-001/RES001_RTAU_CLOCK_MEAN_ELIMINATION_V1_REPORT_2026-12-01.md).
+- **Simultaneous trace and shape solve.** The joint static radius is 1e-310 in the combined trace and source norm, with the normalized charge margin stated explicitly. Main and separate controls passed 6/6 and 5/5 and replayed exactly. The actual rate, physical residence and coupling error remain open. [Derivation and receipts](Theory/Gates/RES-001/RES001_RTAU_JOINT_SHAPE_RADIUS_V1_REPORT_2026-12-01.md).
 
 ## Coupled energy and B1 matching — 30 November–1 December 2026
 

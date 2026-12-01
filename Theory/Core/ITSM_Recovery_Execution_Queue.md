@@ -1,5 +1,7 @@
 # ITSM recovery execution queue
 
+[The joint static trace and shape calculation](../../Theory/Gates/RES-001/RES001_RTAU_JOINT_SHAPE_RADIUS_V1_REPORT_2026-12-01.md) gives a radius of 1e-310 in the combined norm. Next transfer the actual coupled rate and charge drift to that graph. Useful residence and coupling error remain open.
+
 ### Latest A09.2 continuation
 
 [Fixed-charge reconstruction](../../Theory/Gates/RES-001/RES001_RTAU_CLOCK_MEAN_ELIMINATION_V1_REPORT_2026-12-01.md) removes the clock mean as an independent coordinate. Next bound the three remaining shape constraints and the positive normalized charge on a wider domain, including shape, lapse and tangent drift. Physical admission and MAT-001 remain open.
