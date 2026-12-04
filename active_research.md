@@ -1,5 +1,10 @@
 # Active Research & Gate Dashboard
 
+## Research checkpoint — 4 December 2026
+
+- **A09.2:** The revised conditional growth bound is still too large to certify a chart transition or evolution through \(t=0.05\). Ordinary Schur work and strong error transfer remain the deciding estimates. The checkpoint goal completed its fallback work. R-tau remains unadopted and physical admission stays open. [Transition budget](Theory/Gates/RES-001/RES001_RTAU_TRANSITION_BUDGET_V2_REPORT_2026-12-04.md) · [Handoff](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md).
+- **A10:** The fixed-budget SPARC sampler comparison completed for UGC00128 and UGC02953. Neither sentinel met the registered sampling criteria. The full-sample total remains 157 of 175. This is a methods result. [Sentinel comparison](Theory/Gates/STAT-001/SPARC_RIDGE_SENTINEL_V1_REPORT_2026-12-04.md).
+
 
 <a id="a092-moving-domain-checkpoint-1-december-2026"></a>
 
@@ -16,9 +21,9 @@
   - The charge-drift result exhausts the fixed joint graph before \(10^{-246}\); a separate fixed-chart certificate exits by \(t=2.4\times10^{-440}\).
   - These bounds are certificate-specific and do not establish a physical lifetime or a no-go for other domains.
   - **Evidence:** [Joint radius](Theory/Gates/RES-001/RES001_RTAU_JOINT_SHAPE_RADIUS_V1_REPORT_2026-12-01.md) · [Joint charge drift](Theory/Gates/RES-001/RES001_RTAU_JOINT_CLOCK_DRIFT_V1_REPORT_2026-12-01.md) · [Fixed-chart exit](Theory/Gates/RES-001/RES001_RTAU_FIXED_BALL_CLOCK_EXIT_V1_REPORT_2026-12-01.md).
-- **Still open:** Full ordinary and finite source work, coupled energy recovery, a useful evolving-domain residence bound, dynamical coupling error and physical admission. R-tau remains unadopted; `physics_pass=false`; gate effect `NONE`. The native research goal is paused.
+- **Still open at this checkpoint:** Full ordinary and finite source work, coupled energy recovery, a useful evolving-domain residence bound, dynamical coupling error and physical admission. R-tau remains unadopted, with `physics_pass=false` and gate effect `NONE`. The native research goal was paused at this checkpoint.
 
-### Latest A09.2 static constraint result — 1 December 2026
+### A09.2 static constraint result — 1 December 2026
 
 [The joint static trace and shape calculation](Theory/Gates/RES-001/RES001_RTAU_JOINT_SHAPE_RADIUS_V1_REPORT_2026-12-01.md) gives a radius of \(10^{-310}\) in the combined norm. The subsequent charge-drift certificate shows that this fixed graph is too narrow for useful residence; an evolving center or wider supported charge domain remains to be tested.
 

@@ -1,0 +1,128 @@
+"""Outward bounds for the extra-order trace and auxiliary coefficients."""
+
+from math import factorial
+from pathlib import Path
+import json
+
+import mpmath as mp
+
+from r4c1_canonical_density_factory_v1 import prepare
+from rtau_component_record_v1 import ROOT, run
+from rtau_other_action_factory_v1 import build
+from rtau_prepared_sobolev_caps_v2 import CENTRE, ROOT_DATA, cap, derivative, hi, lo, norm_square, upper_abs
+from rtau_prepared_strong_rate_v1 import CAPS, force_gradient
+from rtau_strong_projected_inverse_v1 import differentiate, trace_coefficients
+
+
+SELF = Path(__file__).relative_to(ROOT).as_posix()
+GATE = "Theory/Gates/RES-001/"
+OUT = "Analysis/MasterTests/outputs/"
+SPEC = GATE + "RES001_RTAU_HIGHER_INVERSE_COEFFICIENTS_V1_SPEC_2026-12-04.md"
+PARENT = OUT + "rtau_higher_joint_inverse_v1_20261204/receipt.json"
+
+
+def calculate():
+    env = prepare()
+    # This is the freshly loaded, isolated Taylor module returned by prepare.
+    # The original order-one state constructor is not used below.
+    env["j"].ORDER = 4
+    jet, algebra = env["J"], env["j"]
+    other, _ = build(env)
+    iv = mp.iv
+    source = json.loads((ROOT / ROOT_DATA).read_bytes())
+    anchor = json.loads((ROOT / CENTRE).read_bytes())["results"][-1]
+    spatial = json.loads((ROOT / CAPS).read_bytes())["details"]
+    shift_caps = [iv.mpf(v) / spatial["cap_denominator"]
+                  for v in spatial["shift_component_sup_derivative_caps_dyadic"]]
+    error = iv.mpf(1139) / 10**8
+    root_error = iv.mpf(mp.mpf(tuple(source["eta_binary"][1]))) / (
+        1 - iv.mpf(mp.mpf(tuple(source["q_binary"][1])))
+    )
+    assert hi(root_error) < lo(error) and len(shift_caps) == 6
+    rad = iv.mpf([-1, 1]) * error
+    h, omega = (jet(iv.mpf(anchor[k]) + rad) for k in ("H", "omega"))
+    step = 2 * iv.pi / 32
+    cells = [jet.variable(iv.mpf([lo(i*step), hi((i+1)*step)])) for i in range(32)]
+    profiles = [env["env"]["env"]["sc"]["profiles"](z) for z in cells]
+    a_bar = jet(sum(p["scale"].c[0] for p in profiles) / 32)
+    trace = {k: [mp.mpf(0)] * 3 for k in ("a0", "a1", "b_m", "alpha")}
+    auxiliary = {k: iv.mpf(0) for k in ("H_a_H3", "G_a_H4", "V_inverse_H4")}
+    negative_trace = positive_force = True
+
+    for z, p in zip(cells, profiles):
+        a = p["scale"]
+        q = list(map(jet.cast, p["q"][:14]))
+        dq = list(map(jet.cast, p["dz"][:14]))
+        lam_t = h + p["lamdot"]
+        velocity = [jet(0) for _ in range(14)]
+        for i in (0, 3, 5):
+            velocity[i] = 2 * lam_t*q[i]
+        for i in range(3):
+            velocity[6+i] = (p["vt"][i] - lam_t*p["vv"][i])/a
+        velocity[9:13] = [p["ud"], omega+p["vd"], p["rd"], p["psd"]]
+        shift, shift_z = [], []
+        for row in source["parity_center_coefficients"]:
+            center = sum((jet(row[2*n-2])*algebra.trig(n*z, True)
+                          + jet(row[2*n-1])*algebra.trig(n*z)
+                          for n in range(1, 17)), jet(0))
+            d = [factorial(k)*center.c[k] + rad for k in range(3)]
+            d += [iv.mpf([-hi(shift_caps[k]), hi(shift_caps[k])]) for k in (3, 4, 5)]
+            shift.append(jet(coefficients=[d[k]/factorial(k) for k in range(5)]))
+            shift_z.append(jet(coefficients=[d[k+1]/factorial(k) for k in range(5)]))
+        row = q + velocity + dq + shift + shift_z
+        (a2, a1, a0), normal, lapse, volume = trace_coefficients(env, other, row)
+        jac = a/a_bar
+        adapted_a2 = a2*jac**2
+        expected = (-1/a_bar**2).c[0]
+        leading = adapted_a2.c[0]
+        negative_trace &= (
+            lo(leading) <= hi(expected) and lo(expected) <= hi(leading) and hi(leading) < -0.5
+        )
+        material = [normal[i]*weight/(lapse*volume)
+                    for i, weight in ((2, 1), (4, 1), (5, 1/jac))]
+        proper = (velocity[12] - shift[2]*dq[12])/lapse
+        _, force, fps, y_norm = force_gradient(env["env"]["env"], a, q[6:9], proper, dq[12])
+        positive_force &= lo(y_norm) > 0
+        for name, fields in (
+            ("a0", [a0]), ("a1", [a1*jac+a2*differentiate(jac, jet)]),
+            ("b_m", material), ("alpha", [-(proper*fps+force[1])*jac]),
+        ):
+            for k in range(3):
+                trace[name][k] = max(trace[name][k], sum(upper_abs(f.c[0]) for f in fields))
+                if k < 2:
+                    fields = [derivative(f, jet)/jac for f in fields]
+        v, V = a*a*a_bar, a*a/a_bar
+        for name, field, order in (
+            ("H_a_H3", v*q[13], 3),
+            ("G_a_H4", V*dq[12]/jac, 4),
+            ("V_inverse_H4", 1/V, 4),
+        ):
+            auxiliary[name] += norm_square([field], order, jac, jet)/32
+
+    local = {k: [cap(iv.mpf(v)) for v in values] for k, values in trace.items()}
+    aux = {k: cap(iv.sqrt(v)) for k, v in auxiliary.items()}
+    return {
+        "negative_adapted_principal_term_and_positive_force_branch": negative_trace and positive_force,
+        "trace_value_and_two_derivative_caps": all(
+            0 <= value < 10*2**24 for values in local.values() for value in values
+        ),
+        "auxiliary_high_order_caps": (
+            0 < aux["H_a_H3"] < 2**24 and 0 < aux["G_a_H4"] < 2**24
+            and 0 < aux["V_inverse_H4"] < 2*2**24
+        ),
+    }, {
+        "scope": "ACTUAL_PREPARED_TRACE_AND_AUXILIARY_COEFFICIENTS_ONLY",
+        "local_sup_dyadic": local,
+        "aux_sobolev_dyadic": aux,
+        "denominator": 2**24,
+        "higher_momentum_columns_and_displaced_inverse": "OPEN",
+    }
+
+
+if __name__ == "__main__":
+    run(calculate, SELF, SPEC, PARENT, (
+        CAPS, ROOT_DATA, CENTRE,
+        "Analysis/MasterTests/rtau_strong_projected_inverse_v1.py",
+        "Analysis/MasterTests/r4c1_canonical_density_factory_v1.py",
+        "Analysis/MasterTests/rtau_other_action_factory_v1.py",
+    ))

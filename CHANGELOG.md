@@ -1,5 +1,14 @@
 # ITSM Changelog & Archive History
 
+<a id="a092-residence-and-sparc-sampler-checkpoint-4-december-2026"></a>
+
+## A09.2 residence and SPARC sampler checkpoint — 4 December 2026
+
+- **R-tau residence.** Reassembled the coupled energy estimate and reduced the conditional growth cap from \(10^{19557}\) to \(10^{18566}\). Ordinary Schur work still dominates. Two ordinary flux tails can now be bounded from static canonical data. The remaining coordinate and basis-rate terms and strong error transfer keep the chart transition and the \(t=0.05\) benchmark open. [Transition budget](Theory/Gates/RES-001/RES001_RTAU_TRANSITION_BUDGET_V2_REPORT_2026-12-04.md) · [Static flux work](Theory/Gates/RES-001/RES001_RTAU_STATIC_SCHUR_FLUX_WORK_V1_REPORT_2026-12-04.md).
+- **Predictor and constraint reconstruction.** Extended the prepared rate and static graph by one spatial order on the registered first predictor segment. Preserved the original lapse, weighted shift and finite means in the two-state estimates. Direct fixed-source extraction bounds the integrated weak defect derivative below \(10^{-34}\) over \([0,10^{-401}]\). The higher ordinary defect integral is quadratic in time, with its operator coefficient still open. [Higher static graph](Theory/Gates/RES-001/RES001_RTAU_HIGHER_STATIC_PREDICTOR_V1_REPORT_2026-12-04.md) · [Reconstructed sources](Theory/Gates/RES-001/RES001_RTAU_RECONSTRUCTED_SOURCE_DIFFERENCE_V1_REPORT_2026-12-04.md) · [Defect derivative](Theory/Gates/RES-001/RES001_RTAU_DIRECT_REFERENCE_DEFECT_V1_REPORT_2026-12-04.md) · [Ordinary defect](Theory/Gates/RES-001/RES001_RTAU_ORDINARY_DEFECT_ORDER_V1_REPORT_2026-12-04.md).
+- **SPARC sampling methods.** Completed 16 paired ensembles at equal proposal budgets on the unchanged empirical likelihood. The ridge mixture improved UGC00128's worst \(\hat R\) from 1.6773 to 1.0759. UGC02953 gained effective samples but had worse between-ensemble agreement. Neither passed the registered criteria. The full-sample result remains 157 of 175 with 18 unresolved. [SPARC sentinel report](Theory/Gates/STAT-001/SPARC_RIDGE_SENTINEL_V1_REPORT_2026-12-04.md).
+- **Research status.** R-tau remains an unadopted comparator. Physical admission and MAT-001 matching remain open. Rule-9 review stays deferred. [Dated handoff](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md) · [Research routes](RESEARCH_ROUTES.md).
+
 <a id="a092-moving-domain-estimates-and-residence-limits-1-december-2026"></a>
 
 ## A09.2 moving-domain estimates and residence limits — 1 December 2026

@@ -65,16 +65,13 @@ pathways, and the [active research dashboard](active_research.md) for gate statu
 The physical-domain and identifying matter-matching work remain open; bounded
 calculation results do not by themselves close those requirements.
 
-### Research checkpoint — 1 December 2026
+### Research checkpoint — 4 December 2026
 
-The [1 December checkpoint](CHANGELOG.md#a092-moving-domain-estimates-and-residence-limits-1-december-2026)
-records conditional A09.2 evolution bounds and the narrow residence limits of
-the current fixed-domain certificates. These bounds do not establish a
-physical lifetime or clearance; full source control, useful evolving-domain
-residence and coupling error remain open. The earlier [28–29 November
-checkpoint](CHANGELOG.md#prepared-coupling-evolution-bounds-and-b1-matching-2829-november-2026)
-records the prepared ordinary/quartic comparison and conditional B1 portal
-response.
+The [latest checkpoint](CHANGELOG.md#a092-residence-and-sparc-sampler-checkpoint-4-december-2026)
+records tighter A09.2 predictor bounds and an equal-budget SPARC sampler comparison.
+The R-tau chart transition and evolution through \(t=0.05\) remain uncertified.
+Neither SPARC sentinel cleared the sampling criteria, leaving 157 of 175 galaxies
+in the empirical comparison meeting those diagnostics.
 
 Detailed dated updates, calculation counts, corrections and delivery records
 belong in the [changelog](CHANGELOG.md). Earlier checkpoint summaries are retained
