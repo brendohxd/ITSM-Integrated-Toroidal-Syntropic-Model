@@ -67,10 +67,10 @@ calculation results do not by themselves close those requirements.
 
 ### Research checkpoint — 6 December 2026
 
-The [latest checkpoint](CHANGELOG.md#h4-h6-infrared-transfer-and-force-pair-sources-6-december-2026)
-tracks how the full state carries a large infrared response beyond the
-flagged mixing interval and identifies mixed cubic source terms on the sampled
-action branch. The physical infrared domain and MAT-001 matching remain open.
+The [latest checkpoint](CHANGELOG.md#h6-mixed-kernel-and-periodic-harmonic-check-6-december-2026)
+finds a nonzero interaction kernel for one local mixed elastic configuration
+and verifies the zero harmonic force gradient of the periodic scalar benchmark.
+The physical infrared domain and MAT-001 matching remain open.
 The first R-tau chart transition and evolution through \(t=0.05\) remain
 uncertified. The empirical SPARC comparison still has 157 of 175 galaxies
 meeting its sampling diagnostics.

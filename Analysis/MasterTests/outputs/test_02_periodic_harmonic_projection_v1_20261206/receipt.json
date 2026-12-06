@@ -1,0 +1,76 @@
+{
+  "coupled_velocity_evolution": "UNDETERMINED",
+  "gate_effect": "NONE",
+  "grids": [
+    {
+      "grid": 17,
+      "harmonic_gradient_one_form": [
+        0.0,
+        0.0,
+        7.457227724939989e-19
+      ],
+      "harmonic_nonlinear_flux_one_form": [
+        0.0,
+        2.8247074715681776e-21,
+        6.073121063871582e-20
+      ],
+      "harmonic_spatial_gradient_of_each_static_term": {
+        "contrast_source": [
+          3.6156255636072674e-19,
+          2.7117191727054505e-19,
+          4.011084609626812e-19
+        ],
+        "nonlinear_divergence": [
+          0.0,
+          -8.474122414704533e-21,
+          1.74778774803281e-20
+        ],
+        "regulator": [
+          -3.6156255636072674e-19,
+          4.519531954509084e-20,
+          -8.191651667547715e-20
+        ]
+      },
+      "radians_turns_gradient_max_error": 4.163336342344337e-17,
+      "radians_turns_mean_gradient_squared_error": 2.168404344971009e-19,
+      "relative_static_residual": 3.2571379706425305e-08
+    },
+    {
+      "grid": 33,
+      "harmonic_gradient_one_form": [
+        0.0,
+        4.942974759719093e-20,
+        5.159229905456803e-19
+      ],
+      "harmonic_nonlinear_flux_one_form": [
+        -2.4714873798595465e-20,
+        7.723398062061083e-21,
+        2.799731797497142e-20
+      ],
+      "harmonic_spatial_gradient_of_each_static_term": {
+        "contrast_source": [
+          -3.9543798077752743e-19,
+          -1.2357436899297732e-19,
+          3.645443885292831e-19
+        ],
+        "nonlinear_divergence": [
+          0.0,
+          4.63403883723665e-21,
+          2.3411550375622658e-20
+        ],
+        "regulator": [
+          3.9543798077752743e-19,
+          -4.942974759719093e-20,
+          -2.5409979624180964e-19
+        ]
+      },
+      "radians_turns_gradient_max_error": 5.551115123125783e-17,
+      "radians_turns_mean_gradient_squared_error": 2.168404344971009e-19,
+      "relative_static_residual": 3.257191526752516e-08
+    }
+  ],
+  "physics_pass": false,
+  "review_status": "DEFERRED",
+  "scope": "ORIGINAL_STATIC_CONTRAST_AND_COORDINATE_NORMALIZATION",
+  "source_solver_sha256": "8e1b398c70cd1308252d743acbb4d2a7fcef02c28d3b79b0f124f5c3f85a6727"
+}

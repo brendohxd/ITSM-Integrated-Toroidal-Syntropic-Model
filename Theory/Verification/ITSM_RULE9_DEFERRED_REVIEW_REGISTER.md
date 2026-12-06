@@ -6548,3 +6548,7 @@ physics_pass=false; gate_effect=NONE. HYP-T3-CEL-01 stays separately Open.
 [Owner](../Gates/UVIR-003/UVIR003_H4_POST_QUARTET_RESPONSE_V1_REPORT_2026-12-06.md) reuses the original gauge-projected source and observable trace. Distinguish inherited-state response from fresh post-quartet impulses. Continuous-domain, physical infrared control and matching remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
 
 [H4 exit transfer](../Gates/UVIR-003/UVIR003_H4_EXIT_STATE_TRANSFER_V1_REPORT_2026-12-06.md) reconstructs the original normalized response from the full exit state. [H6 mixed cubic pair sources](../Gates/UVIR-003/UVIR003_H6_FORCE_PAIR_SOURCE_V1_REPORT_2026-12-06.md) use the original analytic kernel and original constraint resolvers. Physical incoming amplitudes, complete exchange and matching remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## H6 mixed elastic calculation and Test 2 harmonic benchmark (6 December 2026)
+
+The [H6 owner](../Gates/UVIR-003/UVIR003_H6_MIXED_ELASTIC_V1_REPORT_2026-12-06.md) records a nonzero local analytic kernel from the three exchange channels and full reduced contact. Physical matching and cosmological amplitude remain open. The [periodic harmonic note](../Gates/RES-001/RES001_T2_PERIODIC_HARMONIC_PROJECTION_V1_NOTE_2026-12-06.md) proves that the force gradient cannot acquire a harmonic component in the scalar benchmark. Physical velocity, exchange current and A09.2 continuation are separate. Review DEFERRED, physics_pass=false, gate_effect=NONE.

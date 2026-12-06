@@ -1,5 +1,12 @@
 # ITSM Changelog & Archive History
 
+<a id="h6-mixed-kernel-and-periodic-harmonic-check-6-december-2026"></a>
+
+## H6 mixed kernel and periodic harmonic check — 6 December 2026
+
+- **H6.** The registered mixed elastic configuration passes the domain and all three pole checks. The signed exchange plus reduced contact is \(+3538.71674\) in the local diagnostic normalization. The coupled-only control, leg relabeling and force normalization checks pass. [Mixed kernel](Theory/Gates/UVIR-003/UVIR003_H6_MIXED_ELASTIC_V1_REPORT_2026-12-06.md).
+- **Test 2.** The periodic force gradient has identically zero harmonic component. The separate nonlinear flux can carry a harmonic component on asymmetric profiles, while the registered cosine case has zero mean by parity. The physical velocity and exchange-current harmonics remain open. [Projection note](Theory/Gates/RES-001/RES001_T2_PERIODIC_HARMONIC_PROJECTION_V1_NOTE_2026-12-06.md).
+
 <a id="h4-h6-infrared-transfer-and-force-pair-sources-6-december-2026"></a>
 
 ## H4/H6 infrared transfer and force pair sources — 6 December 2026
