@@ -67,12 +67,13 @@ calculation results do not by themselves close those requirements.
 
 ### Research checkpoint — 6 December 2026
 
-The [latest checkpoint](CHANGELOG.md#a092-first-overlap-decision-6-december-2026)
-tightens the A09.2 reconstruction bounds and identifies the remaining error
-estimates needed for the first R-tau chart transition. The transition and
-evolution through \(t=0.05\) remain uncertified. The SPARC residual diagnostic
-locates discrepancies in the two sentinels. The empirical comparison still has
-157 of 175 galaxies meeting its sampling diagnostics.
+The [latest checkpoint](CHANGELOG.md#h4-h6-infrared-transfer-and-force-pair-sources-6-december-2026)
+tracks how the full state carries a large infrared response beyond the
+flagged mixing interval and identifies mixed cubic source terms on the sampled
+action branch. The physical infrared domain and MAT-001 matching remain open.
+The first R-tau chart transition and evolution through \(t=0.05\) remain
+uncertified. The empirical SPARC comparison still has 157 of 175 galaxies
+meeting its sampling diagnostics.
 
 Detailed dated updates, calculation counts, corrections and delivery records
 belong in the [changelog](CHANGELOG.md). Earlier checkpoint summaries are retained

@@ -1,5 +1,12 @@
 # ITSM Changelog & Archive History
 
+<a id="h4-h6-infrared-transfer-and-force-pair-sources-6-december-2026"></a>
+
+## H4/H6 infrared transfer and force pair sources — 6 December 2026
+
+- **H4 infrared response.** Across five registered cases, earlier impulses peak after the flagged interval, while all sampled fresh post-quartet impulses have gain below 0.076. Full-state propagation recovers the original peaks. The sampled post-exit observation map has norm below 3.30, while retaining only the instantaneous matter readout leaves less than 0.4% of the actual response norm at the peak. Continuous-domain and physical incoming-state control remain open. [Saved-grid diagnostic](Theory/Gates/UVIR-003/UVIR003_H4_POST_QUARTET_RESPONSE_V1_REPORT_2026-12-06.md) · [Exit-state transfer](Theory/Gates/UVIR-003/UVIR003_H4_EXIT_STATE_TRANSFER_V1_REPORT_2026-12-06.md).
+- **H6 same-action joins.** Two external force legs source the coupled block. One force leg and one coupled leg source the force block. The nonzero cubic projections survive the external permutation and the common force-field rescaling checks on all four sampled snapshots. The full exchange and MAT-001 matching remain open. [Force pair source report](Theory/Gates/UVIR-003/UVIR003_H6_FORCE_PAIR_SOURCE_V1_REPORT_2026-12-06.md).
+
 <a id="a092-first-overlap-decision-6-december-2026"></a>
 
 ## A09.2 first-overlap decision — 4–6 December 2026

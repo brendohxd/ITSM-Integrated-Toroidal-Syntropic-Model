@@ -6542,3 +6542,9 @@ physics_pass=false; gate_effect=NONE. HYP-T3-CEL-01 stays separately Open.
 ## A09.2 first-overlap decision (6 December 2026)
 
 [Owner](../Gates/RES-001/RES001_RTAU_DIRECTIONAL_WORK_SPLIT_V1_REPORT_2026-12-06.md) separates the true anchor action Hessian, the directional drift and the differentiated forcing. The mixed work lift, joint strong recovery and first chart transition stay open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A01 H4 post-quartet response (6 December 2026)
+
+[Owner](../Gates/UVIR-003/UVIR003_H4_POST_QUARTET_RESPONSE_V1_REPORT_2026-12-06.md) reuses the original gauge-projected source and observable trace. Distinguish inherited-state response from fresh post-quartet impulses. Continuous-domain, physical infrared control and matching remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+[H4 exit transfer](../Gates/UVIR-003/UVIR003_H4_EXIT_STATE_TRANSFER_V1_REPORT_2026-12-06.md) reconstructs the original normalized response from the full exit state. [H6 mixed cubic pair sources](../Gates/UVIR-003/UVIR003_H6_FORCE_PAIR_SOURCE_V1_REPORT_2026-12-06.md) use the original analytic kernel and original constraint resolvers. Physical incoming amplitudes, complete exchange and matching remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
