@@ -59,6 +59,19 @@ publication, model-provider dispatch and changes outside the approved scope
 still require their usual authority. No autonomous runtime reconfiguration
 or new paid model session is authorized by this file.
 
+## SHA-256 provenance for changed and new files
+
+Record SHA-256 for every new or changed file in the scoped work, including
+rolling documentation such as the README, changelog, research routes, handoff
+and review register. Hash new scientific artifacts on creation and pin their
+inputs before using them. Verify all digests against the final file bytes and
+include the changed files in a versioned checkpoint manifest before delivery.
+Refresh a live digest only for an intentionally updated mutable file. Preserve
+older versions in their signed trees and manifests. For sealed evidence,
+including failed attempts, verify original bytes and sidecars and append a
+versioned correction if needed. A verified Git signature is a separate check
+and does not replace SHA-256 coverage.
+
 ## Verified signing for future Git deliveries — 1 November 2026
 
 Operator preference: all future delivered commits must have a verified
