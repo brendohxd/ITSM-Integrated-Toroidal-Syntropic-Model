@@ -65,13 +65,14 @@ pathways, and the [active research dashboard](active_research.md) for gate statu
 The physical-domain and identifying matter-matching work remain open; bounded
 calculation results do not by themselves close those requirements.
 
-### Research checkpoint — 4 December 2026
+### Research checkpoint — 6 December 2026
 
-The [latest checkpoint](CHANGELOG.md#a092-residence-and-sparc-sampler-checkpoint-4-december-2026)
-records tighter A09.2 predictor bounds and an equal-budget SPARC sampler comparison.
-The R-tau chart transition and evolution through \(t=0.05\) remain uncertified.
-Neither SPARC sentinel cleared the sampling criteria, leaving 157 of 175 galaxies
-in the empirical comparison meeting those diagnostics.
+The [latest checkpoint](CHANGELOG.md#a092-first-overlap-decision-6-december-2026)
+tightens the A09.2 reconstruction bounds and identifies the remaining error
+estimates needed for the first R-tau chart transition. The transition and
+evolution through \(t=0.05\) remain uncertified. The SPARC residual diagnostic
+locates discrepancies in the two sentinels. The empirical comparison still has
+157 of 175 galaxies meeting its sampling diagnostics.
 
 Detailed dated updates, calculation counts, corrections and delivery records
 belong in the [changelog](CHANGELOG.md). Earlier checkpoint summaries are retained

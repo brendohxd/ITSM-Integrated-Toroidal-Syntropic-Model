@@ -1,5 +1,15 @@
 # ITSM Changelog & Archive History
 
+<a id="a092-first-overlap-decision-6-december-2026"></a>
+
+## A09.2 first-overlap decision — 4–6 December 2026
+
+- **Prepared work and constraints.** Bounded the original local Euler, weighted shift, Green, periodic and finite terms, including the corrected fast source remainder. The assembled homogeneous rate at the prepared event fits \(2\cdot10^{400}\). The prepared forward and inverse gains improve to \(10^{144}\) and \(10^{147}\). These bounds apply at the prepared event. [Energy work](Theory/Gates/RES-001/RES001_RTAU_PREPARED_COMPLETE_ENERGY_WORK_V1_REPORT_2026-12-05.md) · [Corrected fast remainder](Theory/Gates/RES-001/RES001_RTAU_PREPARED_FAST_REMAINDER_WORK_V2_REPORT_2026-12-05.md) · [Forcing overlap](Theory/Gates/RES-001/RES001_RTAU_PREPARED_FORCING_OVERLAP_V1_REPORT_2026-12-05.md).
+- **Predictor and directional comparison.** Bounded the higher ordinary forcing integral below \(10^{-320}\) in its work norm. The exact prepared trace cancellation reduces the full weak secant cap from \(10^{659}\) to \(10^{598}\). The directional split isolates the ambient Hessian at the anchor with a weak remainder cap \(10^{520}\), and keeps the constant and varying parts of the differentiated forcing separate. The bounds do not certify the first overlap or residence through \(t=0.05\). [Ordinary forcing](Theory/Gates/RES-001/RES001_RTAU_HIGHER_ORDINARY_FORCING_BUDGET_V1_REPORT_2026-12-05.md) · [Trace and shape inverse](Theory/Gates/RES-001/RES001_RTAU_PREPARED_DIRECTIONAL_RECONSTRUCTION_V1_REPORT_2026-12-05.md) · [Overlap decision](Theory/Gates/RES-001/RES001_RTAU_DIRECTIONAL_WORK_SPLIT_V1_REPORT_2026-12-06.md).
+- **SPARC methods.** Replayed the original likelihood for 16 saved high-score draws across both sampler arms. The residual discrepancy concentrates in the inner group for UGC00128 and the middle group for UGC02953. This locates the discrepancies without identifying their causes. The sampling count remains 157 of 175. [Radial residual report](Theory/Gates/STAT-001/SPARC_SENTINEL_RESIDUAL_V1_REPORT_2026-12-04.md).
+- **Research direction.** Take the unresolved H4 infrared response next. R-tau remains an unadopted comparator, MAT-001 stays blocked, and Rule-9 review remains deferred. The route log records the individual prepared estimates and preserved corrections. [Research routes](RESEARCH_ROUTES.md) · [Handoff](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md).
+- **Preserved failed checks.** The first residence budget, source-advection budget and fast remainder receipts retain their failed assertions. Their later versions own the corrected estimates.
+
 <a id="a092-residence-and-sparc-sampler-checkpoint-4-december-2026"></a>
 
 ## A09.2 residence and SPARC sampler checkpoint — 4 December 2026

@@ -6474,3 +6474,71 @@ physics_pass=false; gate_effect=NONE. HYP-T3-CEL-01 stays separately Open.
 ## A09.2 weak auxiliary potential (1 December 2026)
 
 [Owner](../Gates/RES-001/RES001_RTAU_WEAK_AUXILIARY_POTENTIAL_V2_REPORT_2026-12-01.md) checks the projected weak auxiliary extension and reciprocal work on the original domain. Corrected receipts replay exactly. Full work and physical admission remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A10 saved SPARC sentinel residuals (4 December 2026)
+
+[Owner](../Gates/STAT-001/SPARC_SENTINEL_RESIDUAL_V1_REPORT_2026-12-04.md) records in-sample radial discrepancies in 16 saved representatives and inherits the ridge comparison and unchanged empirical target. The receipt replayed exactly. Sampling failures and model adequacy remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A09.2 low-order prepared momentum work (4 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_PREPARED_LOW_ORDER_WORK_V1_REPORT_2026-12-04.md) inherits the actual second change and prepared static work pairing. The improved bound applies to the isolated prepared insertion. Complete work, strong recovery and physical admission remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A09.2 prepared finite output work (4 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_PREPARED_FINITE_WORK_V1_REPORT_2026-12-04.md) inherits the actual weighted finite equations, prepared interval Hessian, static lift and low-order second-change bound. The bound applies to the prepared finite output energy derivative. The transported material potential, moving-domain control and strong forced error remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A09.2 prepared Green geometry work (4 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_PREPARED_GREEN_GEOMETRY_WORK_V1_REPORT_2026-12-04.md) inherits the weighted Green commutator, original prepared coefficient bounds and low-order mixed inverse. The result covers the geometric, fixed mean and mass pairing at the anchor. The differentiated source, moving-domain estimate and strong forced error remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A09.2 prepared material source advection (4 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_PREPARED_SOURCE_ADVECTION_WORK_V2_REPORT_2026-12-04.md) inherits the original geometry split, prepared constraint tails, and weighted Green transfer. The failed first intermediate cap is preserved. The corrected bound covers the advection leg only. The partial time rate, full common-domain work and strong forced error remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A09.2 prepared clock source rate (4 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_PREPARED_CLOCK_SOURCE_RATE_V1_REPORT_2026-12-04.md) inherits the original clock and weighted gauge rates, material acceleration and Green work. It covers the clock operator and reconstructed clock input derivative at the prepared event. The complementary local and flux time rates, full moving-domain work and strong forced error remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A09.2 prepared weighted momentum tail rate (4 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_PREPARED_MOMENTUM_TAIL_RATE_V1_REPORT_2026-12-04.md) inherits the full canonical equations, adapted weighted momentum constraint, original finite Euler means and Green transfer. It covers the prepared \(r_{p,t}\) insertion only. The curvature and remaining time rates, moving-domain work and propagated strong error remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A09.2 prepared curvature tail rate (4 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_PREPARED_CURVATURE_TAIL_RATE_V1_REPORT_2026-12-04.md) inherits the original dust, auxiliary and canonical lapse equations and uses the dynamic native flux mean and trace ratio. It covers the prepared \(r_{q,t}\) insertion. Complementary source rates, the moving-domain estimate and propagated strong error remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A09.2 complete prepared material-potential work (5 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_PREPARED_MATERIAL_SOURCE_TIME_WORK_V1_REPORT_2026-12-05.md) inherits the original Green, constrained-rate, clock, geometry and advection calculations. It covers the transported potential at the prepared slice. Complete common-domain work, strong forced error and physical admission remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A09.2 prepared fast source remainder (5 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_PREPARED_FAST_REMAINDER_WORK_V2_REPORT_2026-12-05.md) includes the original first-force shift and weighted mean and the explicit second-force remainder in the prepared source budget. It inherits the prepared material potential and preserves the failed first intermediate bound. The full common-domain system and strong propagated error remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A09.2 prepared periodic work (5 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_PREPARED_PERIODIC_WORK_V1_REPORT_2026-12-05.md) uses the original periodic identities, low-order second-change inverse and prepared physical coefficient bounds. It covers the prepared principal and reverse periodic work. Original reconstructed source assembly, common-domain work and strong forced error remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A09.2 complete prepared mixed energy (5 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_PREPARED_COMPLETE_ENERGY_WORK_V1_REPORT_2026-12-05.md) assembles the prepared ordinary, fast, periodic and finite contributions in the original homogeneous energy, with the stationary basis encoded in the physical Ward metric. It inherits the original canonical, weighted-shift and corrected-density equations. Common moving-domain work and strong forced error remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A09.2 prepared forcing overlap budget (5 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_PREPARED_FORCING_OVERLAP_V1_REPORT_2026-12-05.md) uses the original weak defect and overlap and the improved prepared affine and periodic maps. The unit-growth comparison with hypothetical norm alignment remains insufficient. Common-domain estimates, strong recovery and the distinct higher forcing and secant remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A09.2 higher ordinary forcing budget (5 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_HIGHER_ORDINARY_FORCING_BUDGET_V1_REPORT_2026-12-05.md) inherits the original predictor, higher static complement and weak finite correction. It evaluates the ordinary defect in the required work order before propagation. The mixed secant and differentiated forcing, common-domain work and strong error remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A09.2 mixed secant and differentiated forcing budget (5 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_MIXED_SECANT_BUDGET_V1_REPORT_2026-12-05.md) uses the original joint chart and fixed reference defect and includes the constraint-graph curvature. The weak-source secant is bounded; the prepared work-map comparison is conditional and does not close the overlap. Common moving-domain work and strong propagated error remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A09.2 directional reconstruction (5 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_PREPARED_DIRECTIONAL_RECONSTRUCTION_V1_REPORT_2026-12-05.md) uses the prepared higher-joint trace identity in the original lower graph and controls the displaced derivative separately. The ambient rate Hessian and differentiated source lift still prevent acceptance of a common-domain error bound and chart transition. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A09.2 first-overlap decision (6 December 2026)
+
+[Owner](../Gates/RES-001/RES001_RTAU_DIRECTIONAL_WORK_SPLIT_V1_REPORT_2026-12-06.md) separates the true anchor action Hessian, the directional drift and the differentiated forcing. The mixed work lift, joint strong recovery and first chart transition stay open. Review DEFERRED, physics_pass=false, gate_effect=NONE.

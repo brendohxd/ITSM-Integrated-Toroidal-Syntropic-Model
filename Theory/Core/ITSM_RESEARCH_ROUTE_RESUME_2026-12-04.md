@@ -77,11 +77,116 @@ independently validated trajectory could change that decision. Keep
 physical admission open. The independent A10 sentinel comparison below
 is now complete in its registered scope.
 
+**Restart from the signed checkpoint.** The [budget screen](../Gates/RES-001/RES001_RTAU_RESIDENCE_BOTTLENECK_V2_REPORT_2026-12-04.md)
+shows that ordinary Schur work alone cannot fix the published residence
+budget. Retain the potential, geometry and finite-partner terms when
+evaluating the prepared-anchor symmetric work. Anchor controls must still
+be extended over a common domain and combined with forced strong recovery.
+The [prepared local gains](../Gates/RES-001/RES001_RTAU_PREPARED_LOCAL_EULER_GAIN_V1_REPORT_2026-12-04.md)
+now bound the raw local Euler and flux maps on the whole circle. Compose
+them with the adapted slot factors, weighted reconstruction, and moving
+energy pairing to obtain a bound on actual constrained work.
+The [prepared weighted shift](../Gates/RES-001/RES001_RTAU_PREPARED_WEIGHTED_SHIFT_GAIN_V1_REPORT_2026-12-04.md)
+supplies the original shift and finite modulus gains, with the derivative
+order of the lower shift-gradient tail isolated. The
+[prepared primitive gains](../Gates/RES-001/RES001_RTAU_PREPARED_PRIMITIVE_GAINS_V1_REPORT_2026-12-04.md)
+now supply the quantitative curvature and weighted momentum inputs. The
+[static ordinary assembly](../Gates/RES-001/RES001_RTAU_PREPARED_STATIC_ORDINARY_WORK_V1_REPORT_2026-12-04.md)
+uses them to bound the prepared raw ordinary source in one physical input
+norm. Evaluate the corresponding transformed work directly, retaining
+separate coordinate and basis-rate contributions and the full potential
+and finite partners. The assembled static cap is not a residence estimate.
+The [prepared weak spatial lift](../Gates/RES-001/RES001_RTAU_PREPARED_WEAK_LIFT_GAIN_V1_REPORT_2026-12-04.md)
+now bounds the source-to-field step from the measured lapse-flux row.
+The [prepared affine potential](../Gates/RES-001/RES001_RTAU_PREPARED_AFFINE_POTENTIAL_GAIN_V1_REPORT_2026-12-04.md)
+uses it to bound the held-source part with the original weighted Green
+inverse. The [prepared mixed inverse](../Gates/RES-001/RES001_RTAU_PREPARED_MIXED_INVERSE_GAIN_V1_REPORT_2026-12-04.md)
+now includes the separated ordinary reverse derivative and gives an
+incoming prepared gain below \(10^{214}\). The
+[prepared ordinary energy budget](../Gates/RES-001/RES001_RTAU_PREPARED_ORDINARY_ENERGY_BUDGET_V1_REPORT_2026-12-04.md)
+puts the isolated static momentum contribution below \(10^{430}\mathcal E\),
+above the first-slab sufficient rate. The second periodic change still
+enters both norm transfers. Leave residence open pending a direct
+paired work estimate or validated compatible trajectory. The separate
+A10 residual diagnostic from existing draws is complete.
+
+The [low-order work estimate](../Gates/RES-001/RES001_RTAU_PREPARED_LOW_ORDER_WORK_V1_REPORT_2026-12-04.md)
+uses the two periodic primitives to bound the second change and inverse
+by \(10^{102}\) in the mixed state norm. The isolated prepared momentum
+term is now below \(10^{286}\mathcal E\), inside the first-slab rate
+budget. The [prepared finite work](../Gates/RES-001/RES001_RTAU_PREPARED_FINITE_WORK_V1_REPORT_2026-12-04.md)
+now bounds the original weighted finite output contribution below
+\(10^{180}\mathcal E\). This uses the two extra native shift columns
+in the coordinate rate and the differentiated weight in the momentum mean.
+The [prepared Green geometry estimate](../Gates/RES-001/RES001_RTAU_PREPARED_GREEN_GEOMETRY_WORK_V1_REPORT_2026-12-04.md)
+fits the paired geometry, fixed output mean and mass terms below
+\(10^{398}\mathcal E\). Next estimate the remaining differentiated input
+of \(G(TF_*)\). A sufficient prepared target is \(10^{285} Z_T\)
+in \(H^{-1}\); the static weak source bound alone does not put its
+advection derivative in that space. The
+[prepared source-advection estimate](../Gates/RES-001/RES001_RTAU_PREPARED_SOURCE_ADVECTION_WORK_V2_REPORT_2026-12-04.md)
+now supplies that stronger spatial order via the original reverse
+subtraction and bounds the isolated advection work below
+\(10^{378}\mathcal E\). The
+[prepared clock source rate](../Gates/RES-001/RES001_RTAU_PREPARED_CLOCK_SOURCE_RATE_V1_REPORT_2026-12-04.md)
+uses the original clock kinematics and weighted shift to control both
+legs of its partial time derivative below \(10^{392}\mathcal E\).
+In the remaining \((R_1)_t-(v^{-1})_tDJ_1-v^{-1}D(J_1)_t\),
+the [prepared weighted momentum tail](../Gates/RES-001/RES001_RTAU_PREPARED_MOMENTUM_TAIL_RATE_V1_REPORT_2026-12-04.md)
+now bounds the \(r_{p,t}\) work below \(10^{344}\mathcal E\),
+using the original weak canonical rates and finite weighted mean rate.
+The [prepared curvature tail](../Gates/RES-001/RES001_RTAU_PREPARED_CURVATURE_TAIL_RATE_V1_REPORT_2026-12-04.md)
+uses the conserved density rate, normalized canonical flux and original
+flux mean. Its \(r_{q,t}\) work fits \(10^{371}\mathcal E\).
+The [5 December prepared material work](../Gates/RES-001/RES001_RTAU_PREPARED_MATERIAL_SOURCE_TIME_WORK_V1_REPORT_2026-12-05.md)
+now includes the moving material and reverse coefficients and the
+remaining local and flux rates. The complete transported potential work
+fits \(10^{399}\mathcal E\) at the prepared slice. The
+[prepared fast remainder](../Gates/RES-001/RES001_RTAU_PREPARED_FAST_REMAINDER_WORK_V2_REPORT_2026-12-05.md)
+adds the first-force shift and mean and the explicit canonical
+second-row terms. The combined prepared fast source contributes below
+\(10^{400}\mathcal E\). The [prepared periodic work](../Gates/RES-001/RES001_RTAU_PREPARED_PERIODIC_WORK_V1_REPORT_2026-12-05.md)
+uses the exact forward cancellation to bound the known principal and
+reverse commutators of both changes below \(10^{394}\mathcal E\).
+The [complete prepared energy estimate](../Gates/RES-001/RES001_RTAU_PREPARED_COMPLETE_ENERGY_WORK_V1_REPORT_2026-12-05.md)
+now includes the original ordinary source rows, corrected density
+and stationary basis contribution in the pulled-back Ward energy.
+The full homogeneous rate at the prepared event is below
+\(2\cdot10^{400}\). The [prepared overlap budget](../Gates/RES-001/RES001_RTAU_PREPARED_FORCING_OVERLAP_V1_REPORT_2026-12-05.md)
+improves the forward and inverse caps to \(10^{144},10^{147}\).
+Even with hypothetical uniform gains, unit growth and norm alignment,
+the weak-defect envelope is \(2\cdot10^{167}\) times the overlap radius.
+The [higher ordinary forcing budget](../Gates/RES-001/RES001_RTAU_HIGHER_ORDINARY_FORCING_BUDGET_V1_REPORT_2026-12-05.md)
+now encloses that integrated forcing below \(10^{-320}\) in
+its work norm on the registered predictor. The
+[mixed secant budget](../Gates/RES-001/RES001_RTAU_MIXED_SECANT_BUDGET_V1_REPORT_2026-12-05.md)
+bounds the original operator secant into the weak source norm,
+including the finite and trace graph curvature. With favorable
+source embedding and uniform prepared forward gain, its rate-time
+product is bounded by \(10^{402}\) and the separate differentiated
+defect integral by \(10^{110}\). The
+[directional reconstruction owner](../Gates/RES-001/RES001_RTAU_PREPARED_DIRECTIONAL_RECONSTRUCTION_V1_REPORT_2026-12-05.md)
+uses the exact prepared trace cancellation on the three original
+finite columns. It reduces the weak secant bound to \(10^{598}\) and
+the conditional rate-time envelope to \(10^{341}\). The ambient action
+rate Hessian now drives the secant bound. Next target that directional
+derivative and a compatible lift for the separate differentiated
+defect. The common moving domain and propagated strong error remain open.
+The [6 December calculation contract](../Gates/RES-001/RES001_RTAU_DIRECTIONAL_WORK_V1_CONTRACT_2026-12-06.md)
+defines what the next bounded calculation must establish for the first overlap.
+The [6 December decision](../Gates/RES-001/RES001_RTAU_DIRECTIONAL_WORK_SPLIT_V1_REPORT_2026-12-06.md)
+isolates the anchor Hessian and the constant part of the differentiated
+forcing. The available bounds leave the first overlap uncertified. A09.2
+reopens when a sharper anchor contraction, compatible source lift and
+common-domain recovery can be supplied. Proceed to H4.
+
 ## 2. Advance independent work when its inputs exist
 
+- **6 December decision order:** Give A09.2 one bounded calculation on the original prepared predictor. Estimate the directional rate change and test it with the separately differentiated forcing in the same coupled work and reconstruction norms. If the propagated strong error fits the first overlap on a common domain, certify that transition before assessing the benchmark. If no supported estimate closes the overlap, record the quantitative obstruction and advance H4's infrared response, then H6's same-action joins, wherever the owning equations and inputs support a calculation. Use the A10 sentinel prior-versus-likelihood control as the next independent fallback. [H0–H7 reconciliation](../Verification/ITSM_CHRONOLOGY_A01_H0_H7_RECONCILIATION_V1_2026-11-05.md).
 - **A04 / MAT-001:** Examine genuinely new candidates for an independently fixed matter overlap and nonlinear force normalization. Reuse the prior screens. Advance to a matching calculation only when a source or relation supplies new identifying information. Record the exact missing input otherwise.
 - **A16.3 / A14:** Reuse the conditional portal result. Reopen the calculation for an explicitly specified driven state and discriminating control, or a genuinely new admissible preparation that tests the scaling independently. Keep the portal coefficient separate from cosmological matching.
 - **A10 / STAT-001:** The [SPARC sentinel report](../Gates/STAT-001/SPARC_RIDGE_SENTINEL_V1_REPORT_2026-12-04.md) records the completed equal-budget comparison on UGC00128 and UGC02953. One shows improvement and the other mixed diagnostics. Both fail the registered sampling criteria. Keep this result methods only and retain the 18-object hold.
+  The [saved radial residual diagnostic](../Gates/STAT-001/SPARC_SENTINEL_RESIDUAL_V1_REPORT_2026-12-04.md) localizes the discrepancies across both arms. Prior and likelihood sensitivity remain open. Any reweighting of these unconverged archives is exploratory.
 - Re-rank the remaining eligible standing routes from their owners and begin the first substantive task supported by available inputs. Reopen a paper only for a concrete implication or a documented unresolved release task.
 
 ## 3. Deliver a reproducible checkpoint
@@ -91,6 +196,9 @@ unadopted. Preserve sources, failed attempts and hashes. Freeze the deciding
 calculation, retain original constraints, and record separate checks and
 replays in the owner report. Update the route entry, chronology and handoff
 after verified results. Continue eligible tasks automatically. Confirm High
-before a hard derivation under the standing workflow. Action selection,
-external dispatch, vault mutation, publication, commits and deployment are
-outside this research objective.
+before a hard derivation under the standing workflow. At suitable verified
+checkpoints, update the changelog, README where the project overview is
+affected, and the relevant route and owner documentation. Commit and push
+the scoped checkpoint with a verified signature, and confirm delivery.
+Action selection, external dispatch, vault mutation, publication and
+deployment remain outside this research objective.
