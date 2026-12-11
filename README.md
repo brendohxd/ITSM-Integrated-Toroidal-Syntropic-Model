@@ -65,11 +65,11 @@ pathways, and the [active research dashboard](active_research.md) for gate statu
 The physical-domain and identifying matter-matching work remain open; bounded
 calculation results do not by themselves close those requirements.
 
-### Research checkpoint — 6 December 2026
+### Research checkpoint — 12 December 2026
 
-The [latest checkpoint](CHANGELOG.md#h6-mixed-kernel-and-periodic-harmonic-check-6-december-2026)
-finds a nonzero interaction kernel for one local mixed elastic configuration
-and verifies the zero harmonic force gradient of the periodic scalar benchmark.
+The [latest checkpoint](CHANGELOG.md#h4-transfer-and-h6-second-momentum-12-december-2026)
+encloses the infrared response between recorded samples for the declared
+interpolant and finds a nonzero local mixed interaction at a second momentum.
 The physical infrared domain and MAT-001 matching remain open.
 The first R-tau chart transition and evolution through \(t=0.05\) remain
 uncertified. The empirical SPARC comparison still has 157 of 175 galaxies

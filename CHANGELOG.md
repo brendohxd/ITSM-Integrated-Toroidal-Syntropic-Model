@@ -1,5 +1,13 @@
 # ITSM Changelog & Archive History
 
+<a id="h4-transfer-and-h6-second-momentum-12-december-2026"></a>
+
+## Infrared transfer and mixed interaction follow-up — 12 December 2026
+
+- **H4 continuous transfer.** Enclosed the post-exit response gain below 3.039 from \(t=6.19\) to 8 for the recorded generator and readout interpolants. The physical coefficient and incoming-state bounds remain open. [Report](Theory/Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12.md).
+
+- **H6 second momentum.** Reused the mixed elastic calculation at \(q/H=75\). All internal channels pass the domain and pole checks, and the total remains nonzero at \(+5492.20399\) in the local diagnostic normalization. The two samples leave the continuous momentum domain and matter matching open. [Report](Theory/Gates/UVIR-003/UVIR003_H6_MIXED_ELASTIC_Q75_V1_REPORT_2026-12-12.md).
+
 <a id="h6-mixed-kernel-and-periodic-harmonic-check-6-december-2026"></a>
 
 ## H6 mixed kernel and periodic harmonic check — 6 December 2026

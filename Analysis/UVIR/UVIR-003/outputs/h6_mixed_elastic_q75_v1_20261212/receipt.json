@@ -1,0 +1,328 @@
+{
+  "assembly": {
+    "cancellation_ratio": 0.2835149953047554,
+    "channels": [
+      {
+        "channel": "s",
+        "exchange": {
+          "abs": 2888.2587210079223,
+          "imag": 2.2737367544323206e-13,
+          "real": 2888.2587210079223
+        },
+        "internal_frequency_over_H": -3571.831483453369,
+        "inverse_closure": 2.0886734887429572e-16,
+        "normalized_pole_separation": 0.30152031082934677,
+        "opposite_frequency_closure_over_H": 0.0,
+        "q_over_H": 86.60254037844388,
+        "schur": {
+          "abs": 0.0,
+          "imag": -0.0,
+          "real": -0.0
+        }
+      },
+      {
+        "channel": "t",
+        "exchange": {
+          "abs": 6939.812472446036,
+          "imag": -4.914026362851538e-13,
+          "real": -6939.812472446036
+        },
+        "internal_frequency_over_H": -0.0,
+        "inverse_closure": 6.060230291274828e-17,
+        "normalized_pole_separation": 86.53243720295373,
+        "opposite_frequency_closure_over_H": 0.0,
+        "q_over_H": 86.60254037844388,
+        "schur": {
+          "abs": 6362.074790699006,
+          "imag": 1.1647238256829734e-12,
+          "real": 6362.074790699006
+        }
+      },
+      {
+        "channel": "u",
+        "exchange": {
+          "abs": 2466.534575855253,
+          "imag": -0.0,
+          "real": 2466.534575855253
+        },
+        "internal_frequency_over_H": -3401.385350408045,
+        "inverse_closure": 1.6686183342673388e-16,
+        "normalized_pole_separation": 0.3667405317708515,
+        "opposite_frequency_closure_over_H": 0.0,
+        "q_over_H": 86.60254037844388,
+        "schur": {
+          "abs": 0.0,
+          "imag": -0.0,
+          "real": -0.0
+        }
+      }
+    ],
+    "constraint_schur_sum": {
+      "abs": 6362.074790699006,
+      "imag": 1.1647238256829734e-12,
+      "real": 6362.074790699006
+    },
+    "direct_contact": {
+      "abs": 715.1483742145464,
+      "imag": 5.329070518200751e-15,
+      "real": 715.1483742145464
+    },
+    "exchange_sum": {
+      "abs": 1585.0191755828605,
+      "imag": -2.6402896084192176e-13,
+      "real": -1585.0191755828605
+    },
+    "reduced_contact": {
+      "abs": 7077.223164913553,
+      "imag": 1.1700528962011742e-12,
+      "real": 7077.223164913553
+    },
+    "total": {
+      "abs": 5492.203989330692,
+      "imag": 9.060239353592524e-13,
+      "real": 5492.203989330692
+    }
+  },
+  "coupled_external_normalized_residue": 1.0,
+  "coupled_external_pole_residual": 1.5745422591730572e-17,
+  "coupled_only_original_control_error": {
+    "constraint_schur_sum": 0.0,
+    "direct_contact": 0.0,
+    "exchange_sum": 0.0,
+    "reduced_contact": 0.0,
+    "total": 0.0
+  },
+  "extension_pins": {
+    "Analysis/UVIR/UVIR-003/uvir003_h6_mixed_elastic_v1.py": "6ad677ffe781063550a58b4ae5b100ccee65bfcdf2f461e269b6636da91eed9b",
+    "Theory/Gates/UVIR-003/UVIR003_H6_MIXED_ELASTIC_Q75_V1_CONTRACT_2026-12-12.md": "6f295d6bc580c06051ac38cfa3a815609fb8cd0f1126d2d3943536a43cbaf49b"
+  },
+  "external_frequencies_over_H": [
+    3486.608416930707,
+    85.22306652266195,
+    -3486.608416930707,
+    -85.22306652266195
+  ],
+  "external_q_over_H": 75.0,
+  "gate_effect": "NONE",
+  "internal_domain": {
+    "admitted_controlled_exchange_trajectory": true,
+    "all_frozen_physical_poles_real": true,
+    "final_q_over_H": 153.68161911427396,
+    "initial_phase_space_mode_projectors": {
+      "physical_pair_1": [
+        [
+          2.291190394290473e-05,
+          0.0012567077474627693,
+          -1.5138128787185236e-06,
+          -0.0006730876879152674,
+          8.931277089640678e-05,
+          0.004568483175708513
+        ],
+        [
+          0.0012567077474627693,
+          0.06894532658103389,
+          -8.114142559573391e-05,
+          -0.03699851728396045,
+          0.0009674969304597274,
+          0.2506400931492266
+        ],
+        [
+          -1.5138128787185236e-06,
+          -8.114142559573391e-05,
+          3.3112716194430383e-07,
+          3.4697309068639696e-05,
+          -0.00048647725986910933,
+          -0.0002944092425444639
+        ],
+        [
+          -0.0006730876879152674,
+          -0.03699851728396045,
+          3.4697309068639696e-05,
+          0.02018681965263977,
+          0.017701316909270317,
+          -0.1345237184011754
+        ],
+        [
+          8.931277089640678e-05,
+          0.0009674969304597274,
+          -0.00048647725986910933,
+          0.017701316909270317,
+          0.9996798694811283,
+          0.0023474939391054765
+        ],
+        [
+          0.004568483175708513,
+          0.2506400931492266,
+          -0.0002944092425444639,
+          -0.1345237184011754,
+          0.0023474939391054765,
+          0.9111647412540927
+        ]
+      ],
+      "physical_pair_2": [
+        [
+          0.055031467001723976,
+          -0.0011719468984357135,
+          -0.0046192639373177705,
+          0.0170907207423631,
+          -0.060146200227317544,
+          0.21925016635165592
+        ],
+        [
+          -0.0011719468984357135,
+          2.497011474624675e-05,
+          9.832579174409134e-05,
+          -0.0002530118357555685,
+          0.0012785032967600606,
+          -0.004678437567894048
+        ],
+        [
+          -0.0046192639373177705,
+          9.832579174409134e-05,
+          0.000387903523014892,
+          -0.001844144657090248,
+          0.005057323923977836,
+          -0.018369224039122747
+        ],
+        [
+          0.0170907207423631,
+          -0.0002530118357555685,
+          -0.001844144657090248,
+          0.9978838958218973,
+          -0.039851467048999,
+          -0.015097325433804085
+        ],
+        [
+          -0.060146200227317544,
+          0.0012785032967600606,
+          0.005057323923977836,
+          -0.039851467048999,
+          0.06618792593814618,
+          -0.23785324987155165
+        ],
+        [
+          0.21925016635165592,
+          -0.004678437567894048,
+          -0.018369224039122747,
+          -0.015097325433804085,
+          -0.23785324987155165,
+          0.880483837600472
+        ]
+      ],
+      "physical_pair_3": [
+        [
+          7.72125612078996e-05,
+          2.776184999008487e-07,
+          0.0009133416609187727,
+          0.005758215563053778,
+          0.006511262452747847,
+          -0.0009048873755836775
+        ],
+        [
+          2.776184999008487e-07,
+          2.1989386919320798e-07,
+          9.562663986934118e-07,
+          -3.323455776373087e-05,
+          6.892972832231225e-06,
+          -0.0004676973170953846
+        ],
+        [
+          0.0009133416609187727,
+          9.562663986934118e-07,
+          0.010828602347261735,
+          0.06868706617617565,
+          0.07719689105295441,
+          -0.00576510853588599
+        ],
+        [
+          0.005758215563053778,
+          -3.323455776373087e-05,
+          0.06868706617617565,
+          0.4427165263616945,
+          0.48965518362248595,
+          0.0469609794261377
+        ],
+        [
+          0.006511262452747847,
+          6.892972832231225e-06,
+          0.07719689105295441,
+          0.48965518362248595,
+          0.5503351291282406,
+          -0.041260384787217726
+        ],
+        [
+          -0.0009048873755836775,
+          -0.0004676973170953846,
+          -0.00576510853588599,
+          0.0469609794261377,
+          -0.041260384787217726,
+          0.9960423097077251
+        ]
+      ]
+    },
+    "initial_q_over_H": 86.60254037844388,
+    "maximum_force_mode_adiabaticity": 0.0011083140500364264,
+    "maximum_initial_mode_projector_idempotence_residual": 6.311949087890374e-16,
+    "maximum_pairing_residual": 6.321739485340367e-16,
+    "maximum_physical_mode_adiabaticity": 0.028916866768745823,
+    "maximum_realification_leakage": 1.8694589513356684e-14,
+    "minimum_assigned_subspace_overlap": 0.9975042061095122,
+    "minimum_force_abs_omega_over_H": 1804.5426744651184,
+    "minimum_kinetic_eigenvalue": 0.0029563774391688775,
+    "minimum_physical_abs_omega_over_H": 84.78943096602326
+  },
+  "kinematics": [
+    {
+      "channel": "s",
+      "internal_frequency_over_H": -3571.831483453369,
+      "normalized_pole_separation": 0.30152031082934677,
+      "opposite_frequency_closure_over_H": 0.0,
+      "q_over_H": 86.60254037844388
+    },
+    {
+      "channel": "t",
+      "internal_frequency_over_H": -0.0,
+      "normalized_pole_separation": 86.53243720295373,
+      "opposite_frequency_closure_over_H": 0.0,
+      "q_over_H": 86.60254037844388
+    },
+    {
+      "channel": "u",
+      "internal_frequency_over_H": -3401.385350408045,
+      "normalized_pole_separation": 0.3667405317708515,
+      "opposite_frequency_closure_over_H": 0.0,
+      "q_over_H": 86.60254037844388
+    }
+  ],
+  "manifest_sha256": "51cd4253b25acbf114718aa01652dc56151c8843378ecd30506dc334975777f4",
+  "normalization_change_error": {
+    "constraint_schur_sum": 0.0,
+    "direct_contact": 0.0,
+    "exchange_sum": 0.0,
+    "reduced_contact": 0.0,
+    "total": 0.0
+  },
+  "physics_pass": false,
+  "review_status": "DEFERRED",
+  "scope": "REGISTERED_LOCAL_FROZEN_TIME_ANALYTIC_MIXED_ELASTIC_KERNEL",
+  "source_sha256": {
+    "Analysis/UVIR/UVIR-003/outputs/h6_force_pair_source_v1_20261206/receipt.json": "78eee26e717360b632dfe3c7b1c45899c2455cb7ce5057c111fd85c78f7d8a3a",
+    "Analysis/UVIR/UVIR-003/outputs/uvir003_controlled_exchange_domain_summary.json": "675d05941f87446c9d374b58ef922bc97412c80445ce12db9564fe9c22d91994",
+    "Analysis/UVIR/UVIR-003/outputs/uvir003_cubic_momentum_kernel_summary.json": "5ab0ca3aeb390c8b51bb0be8c5126c49a9c8bb53db5b7edcb6aa8e47e92d2386",
+    "Analysis/UVIR/UVIR-003/outputs/uvir003_frw_background_summary.json": "155a6362db73e98e3a96add65bdf8175eee2f92c366f6d79add317c46a57c1b0",
+    "Analysis/UVIR/UVIR-003/outputs/uvir003_frw_background_trajectory.csv": "c2751cd32ca4be4924e74a5fbadffa8bf6d476856be660fa78dbd5af9f516232",
+    "Analysis/UVIR/UVIR-003/outputs/uvir003_local_four_leg_kernel_summary.json": "51ae92b1a3f0621fceab6c72e2879b961c4c11c472072a2e1dc070f9c564720b",
+    "Analysis/UVIR/UVIR-003/outputs/uvir003_reduced_quartic_momentum_kernel_summary.json": "0b3c9bcb728ba135a764c2600c3c323ff115f6ef527c97bc2d8da0d40ceddbb4",
+    "Analysis/UVIR/UVIR-003/uvir003_h6_force_pair_source_v1.py": "40c614c9deea1706857a77677ece7342f62e5f3104c0515b3711ea270a59680e",
+    "Analysis/UVIR/UVIR-003/uvir003_local_four_leg_kernel.py": "d1f5f2ba3a3cb3a3d7caa276ad02ccf91d2762421e022f04b9cdaf378126ea1d",
+    "Theory/Gates/UVIR-003/UVIR003_H6_MIXED_ELASTIC_V1_CONTRACT_2026-12-06.md": "56e61d0f4805a6ea1b82a7f5cad6a63188826514ded075f920bbbd77bdf13126"
+  },
+  "species_relabeling_error": {
+    "constraint_schur_sum": 0.0,
+    "direct_contact": 1.0246086304221635e-17,
+    "exchange_sum": 5.73806749964699e-16,
+    "reduced_contact": 1.0353597437555915e-18,
+    "total": 1.3341587415108372e-18
+  },
+  "status": "LOCAL_NONZERO"
+}

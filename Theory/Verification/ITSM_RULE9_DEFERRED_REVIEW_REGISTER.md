@@ -6552,3 +6552,7 @@ physics_pass=false; gate_effect=NONE. HYP-T3-CEL-01 stays separately Open.
 ## H6 mixed elastic calculation and Test 2 harmonic benchmark (6 December 2026)
 
 The [H6 owner](../Gates/UVIR-003/UVIR003_H6_MIXED_ELASTIC_V1_REPORT_2026-12-06.md) records a nonzero local analytic kernel from the three exchange channels and full reduced contact. Physical matching and cosmological amplitude remain open. The [periodic harmonic note](../Gates/RES-001/RES001_T2_PERIODIC_HARMONIC_PROJECTION_V1_NOTE_2026-12-06.md) proves that the force gradient cannot acquire a harmonic component in the scalar benchmark. Physical velocity, exchange current and A09.2 continuation are separate. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## H4 continuous transfer and H6 second momentum (12 December 2026)
+
+The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12.md) encloses the registered interpolated equations with a full entering state. The physical background error and physical entering norm remain open. The [H6 owner](../Gates/UVIR-003/UVIR003_H6_MIXED_ELASTIC_Q75_V1_REPORT_2026-12-12.md) establishes a second local nonzero mixed kernel. Continuous domain and MAT-001 matching remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
