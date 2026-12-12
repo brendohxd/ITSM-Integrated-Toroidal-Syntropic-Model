@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Little-red-dot width and compaction controls — 12 December 2026
+
+- Reproduced the 29-object width–luminosity slope and scatter with the catalogue covariances. Replayed the low-spin size bound and projected compaction radius, and compared conditional virial and envelope masses. Full spectral and population inference remain open. [Report](Theory/Gates/COS-001/LRD_WIDTH_AND_COMPACTION_V1_2026-12-12/REPORT.md).
+
 ## ZENITH-z13 source and selection control — 12 December 2026
 
 - Added the NIRSpec-confirmed source record and reproduced its continuum-break and size diagnostics. Evaluated conditional counts using two published luminosity functions and the pointwise photometric recovery cases. The survey targeting and confirmation likelihood and ITSM joint luminosity–size prediction remain open. [Report](Theory/Gates/COS-001/ZENITH_Z13_SELECTION_V1_2026-12-12/REPORT.md).

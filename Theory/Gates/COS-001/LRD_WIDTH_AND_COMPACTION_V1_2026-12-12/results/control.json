@@ -1,0 +1,731 @@
+{
+  "validation": "PASS_LRD_CONTROLS",
+  "checks": {
+    "cohort": true,
+    "formal-slope": true,
+    "formal-scatter": true,
+    "virial-exponent": true,
+    "plummer-roots": true,
+    "spin-tail-integral": true,
+    "formal_lrd/slope_quantiles_16_50_84_95": true,
+    "formal_lrd/scatter_quantiles_16_50_84_95": true,
+    "formal_other/slope_quantiles_16_50_84_95": true,
+    "formal_other/scatter_quantiles_16_50_84_95": true,
+    "lrd_repeat_floor/slope_quantiles_16_50_84_95": true,
+    "lrd_repeat_floor/scatter_quantiles_16_50_84_95": true,
+    "lrd_trim_brightest_three/slope_quantiles_16_50_84_95": true,
+    "lrd_trim_brightest_three/scatter_quantiles_16_50_84_95": true
+  },
+  "fits": {
+    "formal_lrd": {
+      "401": {
+        "slope_quantiles_16_50_84_95": [
+          0.14430258224648626,
+          0.1700407914976102,
+          0.19630307268667824,
+          0.21454533363243394
+        ],
+        "scatter_quantiles_16_50_84_95": [
+          0.044850151814362825,
+          0.054031304557708854,
+          0.06558398048100048,
+          0.07476046172666795
+        ],
+        "profile_best_intercept": 3.3460991436878733,
+        "profile_best_slope": 0.16999999999999993,
+        "profile_best_scatter": 0.0495,
+        "fixed_slope_controls": {
+          "constant_width": {
+            "slope": 0.0,
+            "profile_delta_minus2logL": 28.764815490675225
+          },
+          "constant_virial_mass": {
+            "slope": -0.22815533980582522,
+            "profile_delta_minus2logL": 66.3309575098806
+          }
+        }
+      },
+      "801": {
+        "slope_quantiles_16_50_84_95": [
+          0.1444024011218546,
+          0.17003935204345447,
+          0.1961763160208955,
+          0.21441842893762691
+        ],
+        "scatter_quantiles_16_50_84_95": [
+          0.04486941142880722,
+          0.054027769936970796,
+          0.06555540960035175,
+          0.07473170875386542
+        ],
+        "profile_best_intercept": 3.346162384567357,
+        "profile_best_slope": 0.16999999999999993,
+        "profile_best_scatter": 0.04875,
+        "fixed_slope_controls": {
+          "constant_width": {
+            "slope": 0.0,
+            "profile_delta_minus2logL": 28.76528162796385
+          },
+          "constant_virial_mass": {
+            "slope": -0.22815533980582522,
+            "profile_delta_minus2logL": 66.33350804073275
+          }
+        }
+      }
+    },
+    "formal_other": {
+      "401": {
+        "slope_quantiles_16_50_84_95": [
+          -0.07668747870412308,
+          0.03908781374038339,
+          0.15459057333683004,
+          0.23685053731833472
+        ],
+        "scatter_quantiles_16_50_84_95": [
+          0.12477575364396648,
+          0.15400819447339162,
+          0.19490200891482662,
+          0.23117340886864854
+        ],
+        "profile_best_intercept": 3.2497844453554947,
+        "profile_best_slope": 0.040000000000000036,
+        "profile_best_scatter": 0.1335,
+        "fixed_slope_controls": {
+          "constant_width": {
+            "slope": 0.0,
+            "profile_delta_minus2logL": 0.15137959716807003
+          },
+          "constant_virial_mass": {
+            "slope": -0.22815533980582522,
+            "profile_delta_minus2logL": 5.853777044417681
+          }
+        }
+      },
+      "801": {
+        "slope_quantiles_16_50_84_95": [
+          -0.07665386808791945,
+          0.039088025971169324,
+          0.15457159249010052,
+          0.23679772182709533
+        ],
+        "scatter_quantiles_16_50_84_95": [
+          0.12478243789013957,
+          0.15400504361102554,
+          0.19489706618739233,
+          0.23116673119448322
+        ],
+        "profile_best_intercept": 3.2497844453554947,
+        "profile_best_slope": 0.040000000000000036,
+        "profile_best_scatter": 0.1335,
+        "fixed_slope_controls": {
+          "constant_width": {
+            "slope": 0.0,
+            "profile_delta_minus2logL": 0.15126350199183847
+          },
+          "constant_virial_mass": {
+            "slope": -0.22815533980582522,
+            "profile_delta_minus2logL": 5.853585388445014
+          }
+        }
+      }
+    },
+    "lrd_repeat_floor": {
+      "401": {
+        "slope_quantiles_16_50_84_95": [
+          0.14190987883577208,
+          0.17184771410966762,
+          0.20183612024534875,
+          0.22171848503760908
+        ],
+        "scatter_quantiles_16_50_84_95": [
+          0.0053489378705533705,
+          0.017642836286499698,
+          0.035741701447627075,
+          0.04916510043826574
+        ],
+        "profile_best_intercept": 3.3452811957036874,
+        "profile_best_slope": 0.16999999999999993,
+        "profile_best_scatter": 0.0,
+        "fixed_slope_controls": {
+          "constant_width": {
+            "slope": 0.0,
+            "profile_delta_minus2logL": 27.590948031161616
+          },
+          "constant_virial_mass": {
+            "slope": -0.22815533980582522,
+            "profile_delta_minus2logL": 65.15906612911671
+          }
+        }
+      },
+      "801": {
+        "slope_quantiles_16_50_84_95": [
+          0.14204562343402616,
+          0.17184578957222477,
+          0.20170891404352198,
+          0.22152299437924078
+        ],
+        "scatter_quantiles_16_50_84_95": [
+          0.005346625860351669,
+          0.01763661732995067,
+          0.03572826709823606,
+          0.04914295594926867
+        ],
+        "profile_best_intercept": 3.3463950737638206,
+        "profile_best_slope": 0.1725000000000001,
+        "profile_best_scatter": 0.0,
+        "fixed_slope_controls": {
+          "constant_width": {
+            "slope": 0.0,
+            "profile_delta_minus2logL": 27.59024132779929
+          },
+          "constant_virial_mass": {
+            "slope": -0.22815533980582522,
+            "profile_delta_minus2logL": 65.15839833383207
+          }
+        }
+      }
+    },
+    "lrd_trim_brightest_three": {
+      "401": {
+        "slope_quantiles_16_50_84_95": [
+          0.04493869710032688,
+          0.08786512651295189,
+          0.13557305909027043,
+          0.1699978505753994
+        ],
+        "scatter_quantiles_16_50_84_95": [
+          0.028707296017284938,
+          0.03964565259804406,
+          0.05300328726454821,
+          0.06339995751014817
+        ],
+        "profile_best_intercept": 3.292934437920537,
+        "profile_best_slope": 0.08000000000000007,
+        "profile_best_scatter": 0.033,
+        "fixed_slope_controls": {
+          "constant_width": {
+            "slope": 0.0,
+            "profile_delta_minus2logL": 4.458074753412205
+          },
+          "constant_virial_mass": {
+            "slope": -0.22815533980582522,
+            "profile_delta_minus2logL": 37.2761337286738
+          }
+        }
+      },
+      "801": {
+        "slope_quantiles_16_50_84_95": [
+          0.044976524030023515,
+          0.08785550190719324,
+          0.13552236301568996,
+          0.16994943767474396
+        ],
+        "scatter_quantiles_16_50_84_95": [
+          0.028724616210619287,
+          0.039639141857240684,
+          0.05297687283614269,
+          0.06336879570352351
+        ],
+        "profile_best_intercept": 3.292934437920537,
+        "profile_best_slope": 0.08000000000000007,
+        "profile_best_scatter": 0.033,
+        "fixed_slope_controls": {
+          "constant_width": {
+            "slope": 0.0,
+            "profile_delta_minus2logL": 4.455403422984276
+          },
+          "constant_virial_mass": {
+            "slope": -0.22815533980582522,
+            "profile_delta_minus2logL": 37.27576089596651
+          }
+        }
+      }
+    }
+  },
+  "trimmed_ids": [
+    "RUBIES-EGS-55604",
+    "RUBIES-EGS-49140",
+    "RUBIES-EGS-42046"
+  ],
+  "mechanism_controls": {
+    "published_scattering_fwhm_coeff_km_s": [
+      615.3529350447077,
+      763.2513797696074
+    ],
+    "illustrative_scattering_band_km_s": [
+      1476.8470441072984,
+      2289.7541393088222
+    ],
+    "Eddington_erg_s_per_Msun_H": 1.2570651798467908e+38,
+    "per_lrd": [
+      {
+        "source": "Skyfire-299",
+        "width_km_s": 1988.8846895914376,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.6058055606683554,
+          3.2321040110858292
+        ],
+        "log10_virial_mass": 7.317972243155929,
+        "log10_Eddington_line_mass_range": [
+          5.772125735356359,
+          5.886069087663196
+        ]
+      },
+      {
+        "source": "Skyfire-1090",
+        "width_km_s": 1218.4563835633223,
+        "illustrative_band_membership": false,
+        "conditional_tau_range": [
+          1.5964024643245607,
+          1.9800935596005518
+        ],
+        "log10_virial_mass": 6.847613480715523,
+        "log10_Eddington_line_mass_range": [
+          5.704058604629402,
+          5.818001956936239
+        ]
+      },
+      {
+        "source": "Skyfire-1867",
+        "width_km_s": 1236.1438823320134,
+        "illustrative_band_membership": false,
+        "conditional_tau_range": [
+          1.6195763481032315,
+          2.008837224839438
+        ],
+        "log10_virial_mass": 6.746716232819431,
+        "log10_Eddington_line_mass_range": [
+          5.461950386214077,
+          5.5758937385209135
+        ]
+      },
+      {
+        "source": "Skyfire-2086",
+        "width_km_s": 1890.3775510753287,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.476743051084889,
+          3.0720216698698053
+        ],
+        "log10_virial_mass": 7.338005073146742,
+        "log10_Eddington_line_mass_range": [
+          5.9114419052528895,
+          6.0253852575597255
+        ]
+      },
+      {
+        "source": "Skyfire-3519",
+        "width_km_s": 1965.77048715567,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.575521694764641,
+          3.194541498388806
+        ],
+        "log10_virial_mass": 7.271819829426183,
+        "log10_Eddington_line_mass_range": [
+          5.696180590587989,
+          5.810123942894825
+        ]
+      },
+      {
+        "source": "Skyfire-7761",
+        "width_km_s": 1829.0056732809621,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.396334578305066,
+          2.9722872340701163
+        ],
+        "log10_virial_mass": 7.2619291201201825,
+        "log10_Eddington_line_mass_range": [
+          5.812401595064043,
+          5.926344947370879
+        ]
+      },
+      {
+        "source": "Skyfire-20952",
+        "width_km_s": 1602.8253717967293,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.0999966908419516,
+          2.604725321867975
+        ],
+        "log10_virial_mass": 7.11650062136848,
+        "log10_Eddington_line_mass_range": [
+          5.7542503614193485,
+          5.8681937137261855
+        ]
+      },
+      {
+        "source": "Skyfire-25941",
+        "width_km_s": 1462.386246318495,
+        "illustrative_band_membership": false,
+        "conditional_tau_range": [
+          1.9159955488844662,
+          2.376499993799895
+        ],
+        "log10_virial_mass": 6.916198466874396,
+        "log10_Eddington_line_mass_range": [
+          5.502623811407408,
+          5.616567163714245
+        ]
+      },
+      {
+        "source": "Skyfire-44039",
+        "width_km_s": 1747.1020974163741,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.2890257963814604,
+          2.8391870712202594
+        ],
+        "log10_virial_mass": 7.018970763259829,
+        "log10_Eddington_line_mass_range": [
+          5.3826760295054825,
+          5.4966193818123195
+        ]
+      },
+      {
+        "source": "Skyfire-83652",
+        "width_km_s": 1351.431364614139,
+        "illustrative_band_membership": false,
+        "conditional_tau_range": [
+          1.770624201193161,
+          2.1961890285222294
+        ],
+        "log10_virial_mass": 6.755245021048084,
+        "log10_Eddington_line_mass_range": [
+          5.310366024034685,
+          5.424309376341521
+        ]
+      },
+      {
+        "source": "RUBIES-UDS-119957",
+        "width_km_s": 1811.2287769056768,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.373043567182818,
+          2.9433982902414924
+        ],
+        "log10_virial_mass": 7.19275238674899,
+        "log10_Eddington_line_mass_range": [
+          5.683808524995932,
+          5.797751877302768
+        ]
+      },
+      {
+        "source": "RUBIES-EGS-29489",
+        "width_km_s": 1771.7854392911008,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.3213655241945665,
+          2.879299566780118
+        ],
+        "log10_virial_mass": 7.363550269391619,
+        "log10_Eddington_line_mass_range": [
+          6.089119112794456,
+          6.203062465101292
+        ]
+      },
+      {
+        "source": "RUBIES-EGS-42232",
+        "width_km_s": 1690.9584320321142,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.2154672455915394,
+          2.7479489179803127
+        ],
+        "log10_virial_mass": 7.38660642341644,
+        "log10_Eddington_line_mass_range": [
+          6.227053663897026,
+          6.340997016203863
+        ]
+      },
+      {
+        "source": "RUBIES-EGS-42046",
+        "width_km_s": 3185.203607182421,
+        "illustrative_band_membership": false,
+        "conditional_tau_range": [
+          4.173203863901165,
+          5.1762223364564015
+        ],
+        "log10_virial_mass": 8.333406465683169,
+        "log10_Eddington_line_mass_range": [
+          7.036183986970233,
+          7.15012733927707
+        ]
+      },
+      {
+        "source": "RUBIES-UDS-970351",
+        "width_km_s": 2127.5756316961097,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.787516260158393,
+          3.4574883949184922
+        ],
+        "log10_virial_mass": 7.390870464394369,
+        "log10_Eddington_line_mass_range": [
+          5.798914865785566,
+          5.912858218092402
+        ]
+      },
+      {
+        "source": "RUBIES-EGS-926125",
+        "width_km_s": 1707.3062340130925,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.2368858796278293,
+          2.7745154638598586
+        ],
+        "log10_virial_mass": 7.29014453726771,
+        "log10_Eddington_line_mass_range": [
+          6.003501356153777,
+          6.117444708460614
+        ]
+      },
+      {
+        "source": "RUBIES-EGS-60935",
+        "width_km_s": 2067.2377232600156,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.708462477832697,
+          3.359434245828084
+        ],
+        "log10_virial_mass": 7.557927136664386,
+        "log10_Eddington_line_mass_range": [
+          6.209118098633451,
+          6.323061450940288
+        ]
+      },
+      {
+        "source": "RUBIES-UDS-29813",
+        "width_km_s": 2023.876464114873,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.651651235436736,
+          3.2889685721054223
+        ],
+        "log10_virial_mass": 7.457292127297535,
+        "log10_Eddington_line_mass_range": [
+          6.035352606921302,
+          6.149295959228139
+        ]
+      },
+      {
+        "source": "RUBIES-UDS-172350",
+        "width_km_s": 1824.475191701179,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.3903988123177835,
+          2.9649248224819535
+        ],
+        "log10_virial_mass": 7.511762780425374,
+        "log10_Eddington_line_mass_range": [
+          6.348683437725497,
+          6.462626790032334
+        ]
+      },
+      {
+        "source": "CEERS-746",
+        "width_km_s": 1777.3918714968318,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.3287109838351676,
+          2.8884104881496953
+        ],
+        "log10_virial_mass": 7.208448290659646,
+        "log10_Eddington_line_mass_range": [
+          5.753101186802109,
+          5.867044539108946
+        ]
+      },
+      {
+        "source": "CEERS-672",
+        "width_km_s": 944.5524168353645,
+        "illustrative_band_membership": false,
+        "conditional_tau_range": [
+          1.237537778340452,
+          1.5349766988057663
+        ],
+        "log10_virial_mass": 6.447438281961429,
+        "log10_Eddington_line_mass_range": [
+          5.337308997565891,
+          5.451252349872728
+        ]
+      },
+      {
+        "source": "RUBIES-EGS-37124",
+        "width_km_s": 1723.496771835394,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.25809846862726,
+          2.8008264423248024
+        ],
+        "log10_virial_mass": 7.318336137981999,
+        "log10_Eddington_line_mass_range": [
+          6.045517444308523,
+          6.15946079661536
+        ]
+      },
+      {
+        "source": "RUBIES-EGS-49140",
+        "width_km_s": 2377.9381846269785,
+        "illustrative_band_membership": false,
+        "conditional_tau_range": [
+          3.115537354606257,
+          3.864348488813517
+        ],
+        "log10_virial_mass": 8.062503516933788,
+        "log10_Eddington_line_mass_range": [
+          7.016155318321451,
+          7.130098670628288
+        ]
+      },
+      {
+        "source": "RUBIES-UDS-144195",
+        "width_km_s": 1700.4110887925206,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.227851968385306,
+          2.76331027602717
+        ],
+        "log10_virial_mass": 7.201929968574522,
+        "log10_Eddington_line_mass_range": [
+          5.823513859309868,
+          5.937457211616705
+        ]
+      },
+      {
+        "source": "RUBIES-UDS-23438",
+        "width_km_s": 1815.9210877206108,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.379191359298635,
+          2.951023687875442
+        ],
+        "log10_virial_mass": 7.19696644927308,
+        "log10_Eddington_line_mass_range": [
+          5.687849627395164,
+          5.801792979702001
+        ]
+      },
+      {
+        "source": "RUBIES-UDS-149298",
+        "width_km_s": 1706.6325413450822,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.23600321804887,
+          2.7734206569130753
+        ],
+        "log10_virial_mass": 7.212390138758689,
+        "log10_Eddington_line_mass_range": [
+          5.838817724846904,
+          5.95276107715374
+        ]
+      },
+      {
+        "source": "RUBIES-EGS-948917",
+        "width_km_s": 1624.8881155742579,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.1289029520847262,
+          2.6405791262801137
+        ],
+        "log10_virial_mass": 7.374261319350365,
+        "log10_Eddington_line_mass_range": [
+          6.2766545212485285,
+          6.3905978735553655
+        ]
+      },
+      {
+        "source": "RUBIES-EGS-55604",
+        "width_km_s": 3146.169704835825,
+        "illustrative_band_membership": false,
+        "conditional_tau_range": [
+          4.122062256586444,
+          5.112788979558933
+        ],
+        "log10_virial_mass": 8.3075197577038,
+        "log10_Eddington_line_mass_range": [
+          7.004576972895339,
+          7.118520325202175
+        ]
+      },
+      {
+        "source": "RUBIES-EGS-42803",
+        "width_km_s": 1935.1551453222517,
+        "illustrative_band_membership": true,
+        "conditional_tau_range": [
+          2.535409953541638,
+          3.144789006623744
+        ],
+        "log10_virial_mass": 7.50612279522514,
+        "log10_Eddington_line_mass_range": [
+          6.2245763994353425,
+          6.338519751742179
+        ]
+      }
+    ],
+    "size_controls": [
+      {
+        "core_light_fraction": 0,
+        "radius_over_disc_radius": 1.0,
+        "numeric_absolute_error": 0.0
+      },
+      {
+        "core_light_fraction": 0.25,
+        "radius_over_disc_radius": 0.7097275127067383,
+        "numeric_absolute_error": 1.9584334154387761e-13
+      },
+      {
+        "core_light_fraction": 0.5,
+        "radius_over_disc_radius": 0.223606797749979,
+        "numeric_absolute_error": 5.551115123125783e-17
+      },
+      {
+        "core_light_fraction": 0.75,
+        "radius_over_disc_radius": 0.07044957269489448,
+        "numeric_absolute_error": 2.704919621621116e-13
+      },
+      {
+        "core_light_fraction": 1.0,
+        "radius_over_disc_radius": 0.05,
+        "numeric_absolute_error": 5.981326545168031e-15
+      }
+    ],
+    "spin_tail": [
+      {
+        "fraction": 0.01,
+        "min_mean_log_radius_offset_at_0p20dex": -0.5330428440691616,
+        "scatter_needed_for_minus_0p86dex": 0.3226757509527381,
+        "numeric_absolute_error": 8.881784197001252e-16
+      },
+      {
+        "fraction": 0.02,
+        "min_mean_log_radius_offset_at_0p20dex": -0.4841813588074203,
+        "scatter_needed_for_minus_0p86dex": 0.3552387899105628,
+        "numeric_absolute_error": 8.881784197001252e-16
+      },
+      {
+        "fraction": 0.03,
+        "min_mean_log_radius_offset_at_0p20dex": -0.4536130094429474,
+        "scatter_needed_for_minus_0p86dex": 0.3791778375387029,
+        "numeric_absolute_error": 4.440892098500626e-16
+      }
+    ],
+    "rosetta_BIC_relative_to_shared_scattering": {
+      "free": 19,
+      "shared_intrinsic_width": 124,
+      "shared_scattering": 0,
+      "all_tied": 321,
+      "double_gaussian": 169
+    }
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "astropy": "7.1.1"
+  },
+  "physics_pass": false,
+  "gate_effect": "NONE",
+  "Rule9_cleared": false
+}

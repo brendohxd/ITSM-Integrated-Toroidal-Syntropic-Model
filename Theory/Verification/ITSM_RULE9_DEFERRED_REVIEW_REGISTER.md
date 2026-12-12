@@ -6668,3 +6668,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch ZENITH-z13 control (12 December 2026)
 
 [Owner](../Gates/COS-001/ZENITH_Z13_SELECTION_V1_2026-12-12/REPORT.md). Source summaries and conditional luminosity-function counts replay. Targeting and confirmation completeness, joint selection and a physical ITSM abundance and sizes remain open. Inherit Evidence Watch programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch little-red-dot control (12 December 2026)
+
+[Owner](../Gates/COS-001/LRD_WIDTH_AND_COMPACTION_V1_2026-12-12/REPORT.md). Exact replay of the catalogue summary regression and conditional compaction and mass controls. The joint spectral pixels, selection-matched merger/SIDM population and action-derived ITSM prediction remain open. Inherit Evidence Watch programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
