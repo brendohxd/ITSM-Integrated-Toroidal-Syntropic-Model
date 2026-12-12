@@ -6584,3 +6584,11 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## A04.4 isolated quadrupole benchmark (12 December 2026)
 
 [Owner](../Gates/MAT-001/MAT001_A04_ISOLATED_QUADRUPOLE_V1_2026-12-12/REPORT.md). Extends A04.3 using common isolated central and exterior asymptotes and the static test-particle acceleration map. Refined cutoffs and tolerances retain the difference. No global periodic completion, physical residue, matching, or empirical validation. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A04.5 cold-tracer velocity comparison (12 December 2026)
+
+[Owner](../Gates/MAT-001/MAT001_A04_VELOCITY_HARMONICS_V1_2026-12-12/REPORT.md). Inherits isolated static comparators. The forced-orbit and ring-projection controls distinguish the fixture. Independent amplitude, tracer nuisances and a physical matter residue remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## A04.6 static auxiliary matching (12 December 2026)
+
+[Owner](../Gates/MAT-001/MAT001_A04_SUSCEPTIBILITY_LIMIT_V1_2026-12-12/REPORT.md). Inherits the earlier affine obstruction and engineered PKM1 susceptibility. The comparison inequality and smoothed stationary branch are bounded static results. Dynamical and constrained parents, scale fixing and a physical matter residue remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.

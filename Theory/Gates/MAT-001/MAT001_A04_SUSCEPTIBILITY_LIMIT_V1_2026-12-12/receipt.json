@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "envelope_derivative_is_susceptibility": true,
+    "explicit_root_positive_and_solves_quadratic": true,
+    "iterated_limits_differ": true,
+    "positive_stiffness": true,
+    "regularized_stationarity": true,
+    "relative_accuracy_threshold": true,
+    "singular_branch_recovers_quadratic_flux": true,
+    "smoothed_low_gradient_flux_cubic": true,
+    "smoothed_low_gradient_slope": true,
+    "stable_analytic_critical_negative_cubic": true,
+    "stable_analytic_critical_positive_stiffness": true,
+    "stable_analytic_critical_stationarity": true
+  },
+  "critical_axis": "analytic stable relaxation control",
+  "critical_energy": "-Y**(3/2)*h**(3/2)/(3*sqrt(b))",
+  "gate_effect": "NONE",
+  "minimum_stiffness": "a0**2*z*(epsilon + 2*z)/(epsilon + z)",
+  "physics_pass": false,
+  "regularized_susceptibility": "-epsilon/2 + sqrt(4*Y/a0**2 + epsilon**2)/2",
+  "review_status": "DEFERRED",
+  "stiffness_at_zero_gradient": "0",
+  "tolerance_g_over_a_eps": "9900/199",
+  "tolerance_z_over_eps": "(1 - delta)**2/(delta*(2 - delta))"
+}

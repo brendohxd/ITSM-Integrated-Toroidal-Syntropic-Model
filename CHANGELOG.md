@@ -1,5 +1,12 @@
 # ITSM Changelog & Archive History
 
+## Auxiliary matching and evidence-watch programme — 12 December 2026
+
+- The cold-tracer third-harmonic comparison retains a 0.34–0.65% shape residual after amplitude matching. [Velocity harmonics](Theory/Gates/MAT-001/MAT001_A04_VELOCITY_HARMONICS_V1_2026-12-12/REPORT.md).
+- The auxiliary sign test extends the passive-relaxation obstruction. The smoothed susceptibility changes the deep force exponent, leaving the nonlinear scale unidentified. [Auxiliary limit](Theory/Gates/MAT-001/MAT001_A04_SUSCEPTIBILITY_LIMIT_V1_2026-12-12/REPORT.md).
+- The evidence-watch execution programme prioritizes pressure closure and the Euclid metric/shear map, with separate observational controls. [Execution plan](Theory/Core/ITSM_EVIDENCE_WATCH_EXECUTION_PLAN_2026-12-12.md).
+
+
 ## Canonical infrared evolution and matter matching — 12 December 2026
 
 - **H4.** Traced the first-cell transfer discrepancy to a mixed-matrix derivative and compared canonical evolution over the registered interval. The sampled matter-readout peak is 1.1283 versus 3.0324 for the archived evolution. The 3.039 interval certificate remains scoped to the archived interpolant. [Derivative split](Theory/Gates/UVIR-003/H4_DERIVATIVE_SPLIT_2026-12-12/REPORT.md) · [Canonical comparison](Theory/Gates/UVIR-003/H4_CANONICAL_TRANSFER_V6_2026-12-12/REPORT.md).
