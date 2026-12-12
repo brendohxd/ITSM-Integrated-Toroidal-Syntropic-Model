@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## eBOSS Lyα template and covariance control — 12 December 2026
+
+- Replayed the released comparison at S/N 4.711541 with the historical response boundary and traced the initial mismatch to the newer clamping rule. Checked the covariance boost against exact bin deletion and its infinite-boost limit. The emulator posterior and ITSM flux response remain open. [Report](Theory/Gates/COS-001/LYA_EBOSS_TEMPLATE_CONTROL_V1_2026-12-12/REPORT.md).
+
 ## Supernova selection-bias control — 12 December 2026
 
 - Reconstructed both public supernova cohorts and full-covariance fits. Bias removal shifted matter density by +4.73 fiducial standard deviations in DES-Dovekie and +0.07 in Pantheon+. The DES drift-only uncertainty ratio fell below the registered reproduction tolerance. [Report](Theory/Gates/COS-001/SN_BIAS_TEMPLATE_V1_2026-12-12/REPORT.md).

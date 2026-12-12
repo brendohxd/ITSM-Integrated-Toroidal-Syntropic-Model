@@ -6656,3 +6656,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch SN bias-template control (12 December 2026)
 
 [Owner](../Gates/COS-001/SN_BIAS_TEMPLATE_V1_2026-12-12/REPORT.md). Exact scientific receipt replay on both public cohorts. The DES drift-only posterior width remains outside the frozen reproduction tolerance. Exact spline implementation, joint CPL inference and action-derived ITSM predictions remain open. Inherit Evidence Watch programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch eBOSS Ly-alpha data-vector control (12 December 2026)
+
+[Owner](../Gates/COS-001/LYA_EBOSS_TEMPLATE_CONTROL_V1_2026-12-12/REPORT.md). The historical Fisher diagnostic and covariance masking identities replay. Full PRIYA likelihood and IGM marginalization, the DESI DR1 shape comparison and physical ITSM flux response remain open. Inherit Evidence Watch programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
