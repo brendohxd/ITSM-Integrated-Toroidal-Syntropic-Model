@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Cosmological SIDM stacked lensing — 12 December 2026
+
+- Recovered the published density and lensing curves and quantified the residuals on common visible bins. Verified the compensated redistribution mechanism with an independent projection. Survey covariance, matched particle profiles and the ITSM comparison remain open. [Report](Theory/Gates/STAT-001/SIDM_STACKED_LENS_V1_2026-12-12/REPORT.md).
+
 ## Dissipative SIDM collapse-clock benchmark — 12 December 2026
 
 - Retrieved and verified six matched public fluid simulation members using bounded archive ranges. The lower-strength controls agree with the published formula within 2.2%. The stronger atomic case is a reproducible outlier under the released terminal-clock convention. [Report](Theory/Gates/STAT-001/SIDM_COOLING_CONTROL_V1_2026-12-12/REPORT.md).

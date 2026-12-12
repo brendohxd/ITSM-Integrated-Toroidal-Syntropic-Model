@@ -6636,3 +6636,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch dissipative SIDM collapse control (12 December 2026)
 
 [Owner](../Gates/STAT-001/SIDM_COOLING_CONTROL_V1_2026-12-12/REPORT.md). Six archive member clocks and the no-refit comparison replay. Full grid, cosmological controls and physical ITSM cooling remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch cosmological SIDM lensing (12 December 2026)
+
+[Owner](../Gates/STAT-001/SIDM_STACKED_LENS_V1_2026-12-12/REPORT.md). The figure extraction and compensated projection replay. Particle-level reconstruction, covariance-aware comparison and a physical ITSM redistribution and lensing solution remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.

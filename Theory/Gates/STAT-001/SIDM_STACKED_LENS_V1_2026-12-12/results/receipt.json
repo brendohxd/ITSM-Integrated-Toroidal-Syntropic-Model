@@ -1,0 +1,78 @@
+{
+  "validation": "PASS_FIGURE_EXTRACTION_AND_PROJECTION_ONLY",
+  "common_lens_bins": 8,
+  "figure7_residuals": {
+    "CDM": {
+      "shown_bins": 12,
+      "common_bins_squared_plot_error_residual_sum": 4.270324952549899,
+      "all_shown_squared_plot_error_residual_sum": 6.312515568368446,
+      "max_abs_shown_plot_error_residual": 1.0994890213741608
+    },
+    "elastic_1": {
+      "shown_bins": 12,
+      "common_bins_squared_plot_error_residual_sum": 3.771213626236259,
+      "all_shown_squared_plot_error_residual_sum": 5.6821599123490865,
+      "max_abs_shown_plot_error_residual": 1.1288141411647463
+    },
+    "mild_600": {
+      "shown_bins": 12,
+      "common_bins_squared_plot_error_residual_sum": 3.300899264565653,
+      "all_shown_squared_plot_error_residual_sum": 3.4413508626970724,
+      "max_abs_shown_plot_error_residual": 1.2470857530240675
+    },
+    "strong_1000": {
+      "shown_bins": 8,
+      "common_bins_squared_plot_error_residual_sum": 6.951412777038191,
+      "all_shown_squared_plot_error_residual_sum": 6.951412777038191,
+      "max_abs_shown_plot_error_residual": 2.0511636484595916
+    }
+  },
+  "figure5_density_ratios_to_cdm": {
+    "elastic_1": {
+      "0.02": 0.6595846252475411,
+      "0.05": 0.870234519151608,
+      "0.1": 1.0883358681284192,
+      "0.2": 1.0723695189306615,
+      "0.5": 0.9728594515461744
+    },
+    "mild_600": {
+      "0.02": 2.0460291898948917,
+      "0.05": 1.2787435642902312,
+      "0.1": 1.08119720624192,
+      "0.2": 0.9834815064131757,
+      "0.5": 0.9484307243243585
+    },
+    "strong_1000": {
+      "0.02": 0.8146761447958605,
+      "0.05": 0.5561696362930302,
+      "0.1": 0.6116622491429838,
+      "0.2": 0.7242149902761962,
+      "0.5": 0.8347835709978709
+    }
+  },
+  "compensated_redistribution_control": {
+    "0.1": {
+      "delta_sigma_local": 15.4528308335836,
+      "delta_excess_surface_density": 2.835837050417968
+    },
+    "0.3": {
+      "delta_sigma_local": -0.4192737179945264,
+      "delta_excess_surface_density": 3.5700363361911145
+    },
+    "0.5": {
+      "delta_sigma_local": -0.5372961820704149,
+      "delta_excess_surface_density": 1.3396584806289011
+    },
+    "0.8": {
+      "delta_sigma_local": -0.2960357779881438,
+      "delta_excess_surface_density": 0.34845878034021094
+    },
+    "1.0": {
+      "delta_sigma_local": 0.0,
+      "delta_excess_surface_density": 1.766974823035287e-17
+    }
+  },
+  "physics_pass": false,
+  "gate_effect": "NONE",
+  "Rule9_cleared": false
+}
