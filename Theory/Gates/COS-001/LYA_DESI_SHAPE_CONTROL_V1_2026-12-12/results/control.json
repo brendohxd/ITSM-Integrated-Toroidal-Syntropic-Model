@@ -1,0 +1,136 @@
+{
+  "validation": "PASS_DESI_TREE_SHAPE_CONTROL",
+  "checks": {
+    "cohort": true,
+    "covariance-symmetry": true,
+    "covariance-stat-sys": true,
+    "covariance-diagonal": true,
+    "distance-unit-jacobian": true,
+    "independent-quadrature": true,
+    "profiled-resolution": true,
+    "uniform-exact-compression": true,
+    "uniform-nuisance-null": true
+  },
+  "dataset": {
+    "full_rows": 1020,
+    "selected_rows": 324,
+    "symmetry_absolute_error": 9.992007221626409e-16,
+    "stat_plus_sys_absolute_error": 8.049116928532385e-16,
+    "diagonal_relative_error": 4.440892098500626e-16
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "astropy": "7.1.1",
+    "camb": "1.6.6"
+  },
+  "resolution_profiled_sn_differences": {
+    "0.05": 2.3285233325046734e-12,
+    "0.5": 1.9690977226538564e-07,
+    "2.0": 4.479625341780036e-06,
+    "uniform": 3.691751984234742e-15
+  },
+  "standard": {
+    "resolution": 128,
+    "nuisance_rank": 6,
+    "min_tree_flux_with_counterterm": 0.6942639398216711,
+    "integral_checks": {
+      "quad_relative_error": 1.995195511472758e-06,
+      "velocity_jacobian_relative_error": 2.220446049250313e-16,
+      "pivot_Mpc_inverse": 0.6950967093841625
+    },
+    "signals": {
+      "0.05": {
+        "unmarginalized_sn": 66.58038131183119,
+        "unmarginalized_retained_fraction": 0.9999999999999951,
+        "profiled_sn": 5.218094241509741e-06,
+        "profiled_retained_fraction": 0.12828224877854508,
+        "compression_rank": 2,
+        "profiled_compression_rank": 1,
+        "local_delta_log_amplitude": -0.7133498878804301,
+        "local_delta_slope": -1.8851009901817965e-11
+      },
+      "0.5": {
+        "unmarginalized_sn": 66.49311719011787,
+        "unmarginalized_retained_fraction": 0.9999004727074928,
+        "profiled_sn": 0.7987710903484757,
+        "profiled_retained_fraction": 0.4840841550341236,
+        "compression_rank": 2,
+        "profiled_compression_rank": 1,
+        "local_delta_log_amplitude": -0.7141733394085427,
+        "local_delta_slope": -0.014341525172452635
+      },
+      "2.0": {
+        "unmarginalized_sn": 61.831042421892285,
+        "unmarginalized_retained_fraction": 0.9981167068423855,
+        "profiled_sn": 5.261169730307354,
+        "profiled_retained_fraction": 0.8718677350878616,
+        "compression_rank": 2,
+        "profiled_compression_rank": 1,
+        "local_delta_log_amplitude": -0.3947438688370209,
+        "local_delta_slope": -0.45345547700350425
+      },
+      "uniform": {
+        "unmarginalized_sn": 39.164929888126736,
+        "unmarginalized_retained_fraction": 1.0000000000000009,
+        "profiled_sn": 4.3603833997496524e-14,
+        "profiled_retained_fraction": null,
+        "compression_rank": 2,
+        "profiled_compression_rank": 1
+      }
+    }
+  },
+  "higher": {
+    "resolution": 256,
+    "nuisance_rank": 6,
+    "min_tree_flux_with_counterterm": 0.6942639397960956,
+    "integral_checks": {
+      "quad_relative_error": 3.15423100305523e-07,
+      "velocity_jacobian_relative_error": 2.220446049250313e-16,
+      "pivot_Mpc_inverse": 0.6950967093841625
+    },
+    "signals": {
+      "0.05": {
+        "unmarginalized_sn": 66.58038107191673,
+        "unmarginalized_retained_fraction": 0.9999999999999926,
+        "profiled_sn": 5.218091912986408e-06,
+        "profiled_retained_fraction": 0.12828584919440647,
+        "compression_rank": 2,
+        "profiled_compression_rank": 1,
+        "local_delta_log_amplitude": -0.7133498878804301,
+        "local_delta_slope": -1.8851009901817965e-11
+      },
+      "0.5": {
+        "unmarginalized_sn": 66.4931169278293,
+        "unmarginalized_retained_fraction": 0.9999004727314754,
+        "profiled_sn": 0.7987708934387034,
+        "profiled_retained_fraction": 0.4840841671267653,
+        "compression_rank": 2,
+        "profiled_compression_rank": 1,
+        "local_delta_log_amplitude": -0.7141733394085427,
+        "local_delta_slope": -0.014341525172452635
+      },
+      "2.0": {
+        "unmarginalized_sn": 61.83104232961285,
+        "unmarginalized_retained_fraction": 0.9981167065619736,
+        "profiled_sn": 5.261165250682012,
+        "profiled_retained_fraction": 0.8718674956156715,
+        "compression_rank": 2,
+        "profiled_compression_rank": 1,
+        "local_delta_log_amplitude": -0.3947438688370209,
+        "local_delta_slope": -0.45345547700350425
+      },
+      "uniform": {
+        "unmarginalized_sn": 39.16492974700144,
+        "unmarginalized_retained_fraction": 0.9999999999999991,
+        "profiled_sn": 4.7295585981731266e-14,
+        "profiled_retained_fraction": null,
+        "compression_rank": 2,
+        "profiled_compression_rank": 1
+      }
+    }
+  },
+  "physics_pass": false,
+  "gate_effect": "NONE",
+  "Rule9_cleared": false
+}

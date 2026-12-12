@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## DESI DR1 Lyα shape control — 12 December 2026
+
+- Applied the high-SNR QMLE covariance to a tree-order comparison of full flux shapes and amplitude/slope compression. Projecting out six flux nuisance terms exposed losses of 51.6% and 12.8% of squared response for the two resolved step fixtures. Full one-loop and ITSM flux predictions remain open. [Report](Theory/Gates/COS-001/LYA_DESI_SHAPE_CONTROL_V1_2026-12-12/REPORT.md).
+
 ## eBOSS Lyα template and covariance control — 12 December 2026
 
 - Replayed the released comparison at S/N 4.711541 with the historical response boundary and traced the initial mismatch to the newer clamping rule. Checked the covariance boost against exact bin deletion and its infinite-boost limit. The emulator posterior and ITSM flux response remain open. [Report](Theory/Gates/COS-001/LYA_EBOSS_TEMPLATE_CONTROL_V1_2026-12-12/REPORT.md).
