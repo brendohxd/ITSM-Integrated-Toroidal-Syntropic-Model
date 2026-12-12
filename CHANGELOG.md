@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Little-red-dot merger-burst selection — 12 December 2026
+
+- Reproduced the colour and brightness window for a specified merger burst. The windows exclude all envelope time in six of 36 fixtures, and the two residence-time integrals agree within 3.59e-13 burst decay times. Population inference remains open. [Report](Theory/Gates/COS-001/LRD_MERGER_SELECTION_V1_2026-12-12/REPORT.md).
+
 ## GN-28074 masked-wing control — 12 December 2026
 
 - The three public NIRSpec spectra reproduce a training advantage for independent exponential widths, but shared widths score better on the masked held-out wings in all six fixtures. Full profile and population interpretation remain open. [Report](Theory/Gates/COS-001/GN28074_WING_CONTROL_V1_2026-12-12/REPORT.md).

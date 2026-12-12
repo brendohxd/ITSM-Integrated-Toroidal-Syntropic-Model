@@ -1,0 +1,19 @@
+{
+  "scientific_source_pins": {
+    "Theory/Verification/ITSM_EW_GN28074_WING_CHECKPOINT_2026-12-12.manifest.json": "4d08dcca99857c55d6fac87af1dea5b144da5dfc7ac72e26dcac7a052dbf88da"
+  },
+  "source": "https://arxiv.org/html/2612.04417v1",
+  "equations": [42,44,45,46,49,70,71,75],
+  "threshold": 2.0892961308540396,
+  "effective_temperature_K": 4500,
+  "brightness_erg_s_A": 5e39,
+  "optical_contrast_rounded": 1.6,
+  "seed_lower_Msun": 10000,
+  "seed_upper_Msun": 1000000,
+  "reservoir_yields_Msun": [100000,300000,1000000],
+  "tEdd_over_teff": [30,100,300],
+  "stellar_5100_erg_s_A": [0,1e39,3e39,1e40],
+  "comparisons": ["envelope_only","brightness_only","redness_only","all"],
+  "time_unit": "t_eff",
+  "max_seed_integral_disagreement_teff": 5e-8
+}

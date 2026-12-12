@@ -233,6 +233,8 @@ common-domain recovery can be supplied. Proceed to H4.
 
 - **A12.3 / GN-28074:** The three public NIRSpec spectra reproduce a training advantage for independent exponential widths, but shared widths score better on the masked held-out wings in all six fixtures. Full profile and population interpretation remain open. Use a full absorption/blend likelihood before inferring the line mechanism. [Report](../Gates/COS-001/GN28074_WING_CONTROL_V1_2026-12-12/REPORT.md)
 
+- **A12.3 / Merger selection:** Reproduced the colour and brightness window for a specified merger burst. The windows exclude all envelope time in six of 36 fixtures, and the two residence-time integrals agree within 3.59e-13 burst decay times. Population inference remains open. Next, link delayed merger rates and the evolving mass and stellar luminosity histories to the common survey cuts. [Report](../Gates/COS-001/LRD_MERGER_SELECTION_V1_2026-12-12/REPORT.md)
+
 ## 3. Deliver a reproducible checkpoint
 
 Keep the standing Rule-9 deferral and all substantive holds. R-tau remains
