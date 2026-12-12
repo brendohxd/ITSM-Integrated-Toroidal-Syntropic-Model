@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## RXJ2248 catalogue and likelihood normalization — 12 December 2026
+
+- Reconciled the public 55-image Bergamini catalogue and reproduced the released RMS and image likelihood from its residuals. The public catalogue differs from the 56-image Lombardi refit, and the VENUS survey products page still lists its lens models as pending. [Audit](Theory/Gates/STAT-001/STRONG_LENS_RXJ2248_INPUTS_V1_2026-12-12/REPORT.md).
+
 ## Nonlinear strong-lensing caustic control — 12 December 2026
 
 - Checked 768 circular power-law mock lens families. The curvature screen missed nine harmful cases. Enforcing exact image existence recovered eight of those misses. Realistic cluster posterior reproduction and held-out VENUS fitting remain open. [Control report](Theory/Gates/STAT-001/STRONG_LENS_CAUSTIC_V1_2026-12-12/REPORT.md).

@@ -6620,3 +6620,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch nonlinear lens caustic control (12 December 2026)
 
 [Owner](../Gates/STAT-001/STRONG_LENS_CAUSTIC_V1_2026-12-12/REPORT.md). Circular power-law image and marginalization checks replay. The fixed screen missed some harmful cases and the exact-image wall catches most of those misses. Realistic cluster posterior reproduction, held-out VENUS and an ITSM lensing solution remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch RXJ2248 inputs (12 December 2026)
+
+[Owner](../Gates/STAT-001/STRONG_LENS_RXJ2248_INPUTS_V1_2026-12-12/REPORT.md). Published Bergamini residual likelihood reconciled from the active public image set. Refit input, exact cluster mock replay and VENUS data remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
