@@ -6640,3 +6640,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch cosmological SIDM lensing (12 December 2026)
 
 [Owner](../Gates/STAT-001/SIDM_STACKED_LENS_V1_2026-12-12/REPORT.md). The figure extraction and compensated projection replay. Particle-level reconstruction, covariance-aware comparison and a physical ITSM redistribution and lensing solution remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch GRAVITAX GR smoke control (12 December 2026)
+
+[Owner](../Gates/COS-001/GRAVITAX_GR_NULL_V1_2026-12-12/REPORT.md). Cross-solver agreement is limited to the specified GR background, linear matter spectrum and drag ruler. Inherit the Evidence Watch programme review. Independent review of the Windows adapter and comparison is deferred. Physical action closure and an ITSM implementation remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.

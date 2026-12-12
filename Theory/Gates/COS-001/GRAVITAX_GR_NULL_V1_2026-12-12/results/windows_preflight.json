@@ -1,0 +1,17 @@
+{
+  "scope": "Native Windows import attempts before the matter-only runtime adapter",
+  "attempts": [
+    {
+      "exit_code": 1,
+      "failure": "Default compilation-cache write denied, then AttributeError: module 'os' has no attribute 'getuid'",
+      "local_output_sha256": "d92ba2a8f9a9a6c4c71772a308dcf7572f7aeec01f5ecff43642784aaa0440bd",
+      "recovery": "Set BOLTZMANN_CACHE_DIR to a writable ignored workspace directory"
+    },
+    {
+      "exit_code": 1,
+      "failure": "ModuleNotFoundError: No module named 'fcntl' at import of gravitax.los_integration",
+      "local_output_sha256": "bc42e9066e3215e2551ad3b498fa6c2d3fb1e7a03638a7c8301ccc9a239556f6",
+      "recovery": "Provide an import-only placeholder whose lock call raises, then run the matter-only path"
+    }
+  ]
+}

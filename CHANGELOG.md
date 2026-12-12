@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## GRAVITAX–CAMB baseline — 12 December 2026
+
+- Reproduced a matched general-relativity background and linear matter-power control with GRAVITAX and CAMB. The CPU Rodas5P run agrees with CAMB to 0.21% on the sampled power grid and 0.12% in `sigma8`. The ITSM perturbations, CMB and joint likelihood remain open. [Report](Theory/Gates/COS-001/GRAVITAX_GR_NULL_V1_2026-12-12/REPORT.md).
+
 ## Cosmological SIDM stacked lensing — 12 December 2026
 
 - Recovered the published density and lensing curves and quantified the residuals on common visible bins. Verified the compensated redistribution mechanism with an independent projection. Survey covariance, matched particle profiles and the ITSM comparison remain open. [Report](Theory/Gates/STAT-001/SIDM_STACKED_LENS_V1_2026-12-12/REPORT.md).
