@@ -1,8 +1,22 @@
 # ITSM research routes
 
+## Latest checkpoint — 12 December 2026
+
+**Evidence Watch is paused at the signed [merger-selection checkpoint](Theory/Gates/COS-001/LRD_MERGER_SELECTION_V1_2026-12-12/REPORT.md).** The [execution plan](Theory/Core/ITSM_EVIDENCE_WATCH_EXECUTION_PLAN_2026-12-12.md) and [working handoff](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md) retain the open tasks.
+
+| Route | What changed | What remains open |
+|---|---|---|
+| A09.2 · Coupled evolution | The moving-chart error budget identifies the forcing-to-chart transfer loss and the bounds needed for a renewed chart. [Owner](Theory/Gates/RES-001/RES001_RTAU_CHART_ERROR_BUDGET_V1_REPORT_2026-12-04.md) | First-overlap recovery, useful residence through the benchmark and physical admission. |
+| A01 · Infrared validity | The canonical evolution traces the sampled transfer discrepancy to the mixed derivative. The H6 mixed interaction persists at a second momentum. [H4](Theory/Gates/UVIR-003/H4_CANONICAL_TRANSFER_V6_2026-12-12/REPORT.md) · [H6](Theory/Gates/UVIR-003/UVIR003_H6_MIXED_ELASTIC_Q75_V1_REPORT_2026-12-12.md) | Continuous physical error and a justified momentum window. |
+| A04 · Matter matching and shear | An aspherical force discriminator survives spherical matching. The conditional shear map works on the fixture, while the registered P0-B event lacks a common locality and radial-elimination window. [Shear owner](Theory/Gates/MAT-001/MAT001_EW_EUCLID_METRIC_V1_2026-12-12/REPORT.md) | Independent matter residue and nonlinear normalization. Establish a physical weak-field window or retain the dynamical condensate before fitting Euclid. |
+| A12 · Pressure and tensor propagation | Periodicity does not cancel mean pressure. The sampled B1 acceleration changes sign. B1-frame passes the aligned tensor speed comparator and two positive-alpha fixtures fail at the tested setting. [Pressure](Theory/Gates/RES-001/RES001_EW_VIRIAL_BALANCE_V1_2026-12-12/REPORT.md) · [Tensor](Theory/Gates/RES-001/RES001_EW_TENSOR_CONE_V1_2026-12-12/REPORT.md) | Sustained acceleration and a controlled physical propagation domain. |
+| A10 and A12 · Observational controls | Reproduced bounded controls for rotation curves, lensing, clusters, the GR solver baseline, supernovae, Lyα and JWST. [Full dated record](CHANGELOG.md) | Completed comparator reproduction where discrepancies remain, common survey likelihoods and action-derived ITSM responses. |
+
+The latest calculations leave MAT-001 blocked and the relevant physical gates open. See the [dated register below](#change-and-completion-log) for the detailed chronology.
+
 <a id="latest-checkpoint-1-december-2026"></a>
 
-## Latest checkpoint — 1 December 2026
+## Preserved checkpoint — 1 December 2026
 
 - **A09.2 conditional estimates**
   - The first recentered chart and weak predictor residual are checked on their registered segment.
@@ -15,7 +29,7 @@
   - **Evidence:** [Joint shape radius](Theory/Gates/RES-001/RES001_RTAU_JOINT_SHAPE_RADIUS_V1_REPORT_2026-12-01.md) · [Joint charge drift](Theory/Gates/RES-001/RES001_RTAU_JOINT_CLOCK_DRIFT_V1_REPORT_2026-12-01.md) · [Fixed-chart exit](Theory/Gates/RES-001/RES001_RTAU_FIXED_BALL_CLOCK_EXIT_V1_REPORT_2026-12-01.md).
 - **Next:** Test an evolving center or a wider supported charge domain using the original equations, and close the remaining source, energy and transition estimates before claiming useful residence or dynamical coupling error. R-tau remains unadopted; `physics_pass=false`; physical admission and validity remain open. The native research goal is paused; this page is a resume pointer, not evidence that execution is active.
 
-Last consolidated 1 December 2026. This is the standing work list and resume
+Last consolidated 12 December 2026. This is the standing work list and resume
 point for ITSM. The [Master Research Plan](Theory/Core/ITSM_Master_Research_Plan.md)
 defines the programme, the [gate dashboard](active_research.md) reports
 scientific status, and each linked owner defines the deliverable and acceptance
@@ -31,7 +45,7 @@ decisions.
 
 **4 December continuation.** Operator priority is A09.2 and the unchanged benchmark \(t=0.05\). The [chart error budget](Theory/Gates/RES-001/RES001_RTAU_CHART_ERROR_BUDGET_V1_REPORT_2026-12-04.md) isolates the forcing-to-chart transfer loss in addition to the ordinary Schur work. The [coupled error criterion](Theory/Gates/RES-001/RES001_RTAU_COUPLED_ERROR_BOOTSTRAP_V1_REPORT_2026-12-04.md) assembles the required recovery and forced work estimates, with numerical bounds still open. The independent [A10 sentinel comparison](Theory/Gates/STAT-001/SPARC_RIDGE_SENTINEL_V1_REPORT_2026-12-04.md) is complete in scope and clears neither sentinel. See the [updated research scope](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md).
 
-The 27 November execution plan below is a preserved historical plan. The 1 December checkpoint above supersedes its immediate next-step pointer; do not infer that the native goal is running. The separate A16.3/A14 portal response remains a conditional diagnostic lane and does not substitute for A09.2 domain work or MAT-001 matching.
+The 27 November execution plan below is a preserved historical plan. The preserved 1 December checkpoint supersedes its historical next-step pointer. Use the 12 December summary and current handoff for resumption. The separate A16.3/A14 portal response remains a conditional diagnostic lane and does not substitute for A09.2 domain work or MAT-001 matching.
 
 ### Preserved checkpoint entries — 27 November 2026
 
