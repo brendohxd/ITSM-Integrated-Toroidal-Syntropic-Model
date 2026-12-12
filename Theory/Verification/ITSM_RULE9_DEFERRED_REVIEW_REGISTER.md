@@ -6644,3 +6644,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch GRAVITAX GR smoke control (12 December 2026)
 
 [Owner](../Gates/COS-001/GRAVITAX_GR_NULL_V1_2026-12-12/REPORT.md). Cross-solver agreement is limited to the specified GR background, linear matter spectrum and drag ruler. Inherit the Evidence Watch programme review. Independent review of the Windows adapter and comparison is deferred. Physical action closure and an ITSM implementation remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch CMB acoustic and lensing control (12 December 2026)
+
+[Owner](../Gates/COS-001/CMB_ACOUSTIC_LENSING_CONTROL_V1_2026-12-12/REPORT.md). Exact replay of the acoustic covariance and fixed-angle GR control, with two failures at the frozen held-out PP magnitude criterion. CMB spline and survey likelihood, early-physics applicability to ITSM and same-action Weyl evolution remain open. Inherit the Evidence Watch programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.

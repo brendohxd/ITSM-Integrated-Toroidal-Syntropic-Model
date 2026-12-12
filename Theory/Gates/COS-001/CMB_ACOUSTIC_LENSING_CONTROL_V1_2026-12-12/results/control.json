@@ -1,0 +1,334 @@
+{
+  "validation": "CONTROL_DISCREPANCY",
+  "versions": {
+    "camb": "1.6.6",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "checks": {
+    "standard/native-self-remapping": true,
+    "standard/LambdaCDM/angle-match": true,
+    "standard/LambdaCDM/distance-angle": true,
+    "standard/LambdaCDM/direct_chi2_error": true,
+    "standard/LambdaCDM/radians_chi2_error": true,
+    "standard/LambdaCDM/radians_logpdf_jacobian_error": true,
+    "standard/w_minus_0p8/angle-match": true,
+    "standard/w_minus_0p8/distance-angle": true,
+    "standard/w_minus_0p8/direct_chi2_error": true,
+    "standard/w_minus_0p8/radians_chi2_error": true,
+    "standard/w_minus_0p8/radians_logpdf_jacobian_error": true,
+    "standard/w_minus_0p8/held-out-pp": true,
+    "standard/w_minus_0p8/matched-kernel": true,
+    "standard/w_minus_1p2/angle-match": true,
+    "standard/w_minus_1p2/distance-angle": true,
+    "standard/w_minus_1p2/direct_chi2_error": true,
+    "standard/w_minus_1p2/radians_chi2_error": true,
+    "standard/w_minus_1p2/radians_logpdf_jacobian_error": true,
+    "standard/w_minus_1p2/held-out-pp": false,
+    "standard/w_minus_1p2/matched-kernel": true,
+    "higher/native-self-remapping": true,
+    "higher/LambdaCDM/angle-match": true,
+    "higher/LambdaCDM/distance-angle": true,
+    "higher/LambdaCDM/direct_chi2_error": true,
+    "higher/LambdaCDM/radians_chi2_error": true,
+    "higher/LambdaCDM/radians_logpdf_jacobian_error": true,
+    "higher/w_minus_0p8/angle-match": true,
+    "higher/w_minus_0p8/distance-angle": true,
+    "higher/w_minus_0p8/direct_chi2_error": true,
+    "higher/w_minus_0p8/radians_chi2_error": true,
+    "higher/w_minus_0p8/radians_logpdf_jacobian_error": true,
+    "higher/w_minus_0p8/held-out-pp": true,
+    "higher/w_minus_0p8/matched-kernel": true,
+    "higher/w_minus_1p2/angle-match": true,
+    "higher/w_minus_1p2/distance-angle": true,
+    "higher/w_minus_1p2/direct_chi2_error": true,
+    "higher/w_minus_1p2/radians_chi2_error": true,
+    "higher/w_minus_1p2/radians_logpdf_jacobian_error": true,
+    "higher/w_minus_1p2/held-out-pp": false,
+    "higher/w_minus_1p2/matched-kernel": true,
+    "w_minus_0p8/pp-resolution": true,
+    "w_minus_0p8/tt-ee-resolution": true,
+    "w_minus_1p2/pp-resolution": true,
+    "w_minus_1p2/tt-ee-resolution": true,
+    "off-center/covariance-and-unit-controls": true
+  },
+  "results": {
+    "standard": {
+      "models": {
+        "LambdaCDM": {
+          "w": -1.0,
+          "H0_km_s_Mpc": 67.87671254891205,
+          "z_star": 1089.7229163740815,
+          "r_star_Mpc": 144.7659822351164,
+          "D_M_star_Mpc": 13906.371619700409,
+          "theta_star_100_ratio": 1.041004700536222,
+          "acoustic": {
+            "coords": [
+              1.041004700536222,
+              0.02243963,
+              0.14097667
+            ],
+            "chi2": 7.419565569504901e-05,
+            "logpdf": 21.87626409698106,
+            "direct_chi2_error": 1.3552527156068805e-20,
+            "radians_chi2_error": 1.8164994248365263e-15,
+            "radians_logpdf_jacobian_error": 3.552713678800501e-15
+          },
+          "recombination": "Recfast",
+          "pp_rms": 0.0,
+          "tt_ee_rms_unlensed": [
+            0.0,
+            0.0
+          ],
+          "tt_ee_rms_native_lensed": [
+            0.0,
+            0.0
+          ],
+          "tt_ee_rms_fixed_kernel": [
+            0.0,
+            0.0
+          ],
+          "low_ell_tt_rms_unlensed": 0.0,
+          "pp_ratio_samples": {
+            "40": 1.0,
+            "100": 1.0,
+            "200": 1.0,
+            "400": 1.0
+          }
+        },
+        "w_minus_0p8": {
+          "w": -0.8,
+          "H0_km_s_Mpc": 61.958741525081315,
+          "z_star": 1089.722921380804,
+          "r_star_Mpc": 144.76598082604136,
+          "D_M_star_Mpc": 13906.385114312923,
+          "theta_star_100_ratio": 1.0410036802234341,
+          "acoustic": {
+            "coords": [
+              1.0410036802234341,
+              0.02243963,
+              0.14097667
+            ],
+            "chi2": 1.187161714958054e-05,
+            "logpdf": 21.876295259000333,
+            "direct_chi2_error": 1.6940658945086007e-21,
+            "radians_chi2_error": 3.633039507254521e-15,
+            "radians_logpdf_jacobian_error": 0.0
+          },
+          "recombination": "Recfast",
+          "pp_rms": 0.02406303567898439,
+          "tt_ee_rms_unlensed": [
+            1.96873409626043e-05,
+            7.920977359862732e-06
+          ],
+          "tt_ee_rms_native_lensed": [
+            0.00038776797095086676,
+            0.0011432569010255344
+          ],
+          "tt_ee_rms_fixed_kernel": [
+            1.9658710383562705e-05,
+            6.949692051443092e-06
+          ],
+          "low_ell_tt_rms_unlensed": 0.013197483777299807,
+          "pp_ratio_samples": {
+            "40": 0.9661231050538355,
+            "100": 0.9730848218073586,
+            "200": 0.9765643697497132,
+            "400": 0.9800798460126168
+          }
+        },
+        "w_minus_1p2": {
+          "w": -1.2,
+          "H0_km_s_Mpc": 74.14778265706285,
+          "z_star": 1089.7229178365094,
+          "r_star_Mpc": 144.7659821237863,
+          "D_M_star_Mpc": 13906.373591895674,
+          "theta_star_100_ratio": 1.0410045521008635,
+          "acoustic": {
+            "coords": [
+              1.0410045521008635,
+              0.02243963,
+              0.14097667
+            ],
+            "chi2": 6.180826948315393e-05,
+            "logpdf": 21.876270290674164,
+            "direct_chi2_error": 0.0,
+            "radians_chi2_error": 1.6579348571105212e-15,
+            "radians_logpdf_jacobian_error": 3.552713678800501e-15
+          },
+          "recombination": "Recfast",
+          "pp_rms": 0.015321304376100289,
+          "tt_ee_rms_unlensed": [
+            1.022581445137799e-05,
+            1.1442932955096264e-06
+          ],
+          "tt_ee_rms_native_lensed": [
+            0.0002526064524026163,
+            0.0007485462338952581
+          ],
+          "tt_ee_rms_fixed_kernel": [
+            1.0232533870453279e-05,
+            1.0065006141497801e-06
+          ],
+          "low_ell_tt_rms_unlensed": 0.010333777219502882,
+          "pp_ratio_samples": {
+            "40": 1.0235823697663178,
+            "100": 1.0175429735412727,
+            "200": 1.0147211018798747,
+            "400": 1.0120137733681651
+          }
+        }
+      },
+      "native_self_remapping_rms": [
+        8.428592319890079e-11,
+        2.444744426076299e-10
+      ]
+    },
+    "higher": {
+      "models": {
+        "LambdaCDM": {
+          "w": -1.0,
+          "H0_km_s_Mpc": 67.87671254891205,
+          "z_star": 1089.7228966305909,
+          "r_star_Mpc": 144.7659839582564,
+          "D_M_star_Mpc": 13906.371615897051,
+          "theta_star_100_ratio": 1.041004713211945,
+          "acoustic": {
+            "coords": [
+              1.041004713211945,
+              0.02243963,
+              0.14097667
+            ],
+            "chi2": 7.530588050447708e-05,
+            "logpdf": 21.876263541868653,
+            "direct_chi2_error": 0.0,
+            "radians_chi2_error": 2.44002409423294e-15,
+            "radians_logpdf_jacobian_error": 3.552713678800501e-15
+          },
+          "recombination": "Recfast",
+          "pp_rms": 0.0,
+          "tt_ee_rms_unlensed": [
+            0.0,
+            0.0
+          ],
+          "tt_ee_rms_native_lensed": [
+            0.0,
+            0.0
+          ],
+          "tt_ee_rms_fixed_kernel": [
+            0.0,
+            0.0
+          ],
+          "low_ell_tt_rms_unlensed": 0.0,
+          "pp_ratio_samples": {
+            "40": 1.0,
+            "100": 1.0,
+            "200": 1.0,
+            "400": 1.0
+          }
+        },
+        "w_minus_0p8": {
+          "w": -0.8,
+          "H0_km_s_Mpc": 61.958741525081315,
+          "z_star": 1089.722900316276,
+          "r_star_Mpc": 144.76598266447667,
+          "D_M_star_Mpc": 13906.385110255076,
+          "theta_star_100_ratio": 1.0410036937472769,
+          "acoustic": {
+            "coords": [
+              1.0410036937472769,
+              0.02243963,
+              0.14097667
+            ],
+            "chi2": 1.2348360110373652e-05,
+            "logpdf": 21.876295020628852,
+            "direct_chi2_error": 1.6940658945086007e-21,
+            "radians_chi2_error": 9.880656270380359e-16,
+            "radians_logpdf_jacobian_error": 3.552713678800501e-15
+          },
+          "recombination": "Recfast",
+          "pp_rms": 0.02406189957784783,
+          "tt_ee_rms_unlensed": [
+            1.92001468875364e-05,
+            7.934220829521538e-06
+          ],
+          "tt_ee_rms_native_lensed": [
+            0.0003877747773734485,
+            0.0011432918424217706
+          ],
+          "tt_ee_rms_fixed_kernel": [
+            1.9172076976584106e-05,
+            6.9616664762845045e-06
+          ],
+          "low_ell_tt_rms_unlensed": 0.01320746040791797,
+          "pp_ratio_samples": {
+            "40": 0.966120969553984,
+            "100": 0.9730830841530707,
+            "200": 0.9765675187619642,
+            "400": 0.9800843741291143
+          }
+        },
+        "w_minus_1p2": {
+          "w": -1.2,
+          "H0_km_s_Mpc": 74.14778265706285,
+          "z_star": 1089.722897900877,
+          "r_star_Mpc": 144.76598386369582,
+          "D_M_star_Mpc": 13906.37358805534,
+          "theta_star_100_ratio": 1.041004564899941,
+          "acoustic": {
+            "coords": [
+              1.041004564899941,
+              0.02243963,
+              0.14097667
+            ],
+            "chi2": 6.28318506555927e-05,
+            "logpdf": 21.87626977888358,
+            "direct_chi2_error": 2.710505431213761e-20,
+            "radians_chi2_error": 3.3432187140219893e-15,
+            "radians_logpdf_jacobian_error": 3.552713678800501e-15
+          },
+          "recombination": "Recfast",
+          "pp_rms": 0.01532072540865692,
+          "tt_ee_rms_unlensed": [
+            1.0550339640105042e-05,
+            1.1425797136954732e-06
+          ],
+          "tt_ee_rms_native_lensed": [
+            0.00025262196480060146,
+            0.0007485723433653549
+          ],
+          "tt_ee_rms_fixed_kernel": [
+            1.0558090216349007e-05,
+            1.004113120396965e-06
+          ],
+          "low_ell_tt_rms_unlensed": 0.010328276059011519,
+          "pp_ratio_samples": {
+            "40": 1.0235842061318636,
+            "100": 1.017544412256061,
+            "200": 1.0147187269815285,
+            "400": 1.0120114542728766
+          }
+        }
+      },
+      "native_self_remapping_rms": [
+        8.258878786949648e-11,
+        2.4709346684933204e-10
+      ]
+    }
+  },
+  "off_center": {
+    "coords": [
+      1.0411083968690236,
+      0.02234015135907643,
+      0.14263462808149663
+    ],
+    "chi2": 3.7124019260627277,
+    "logpdf": 20.020100231777544,
+    "direct_chi2_error": 3.1086244689504383e-15,
+    "radians_chi2_error": 1.5543122344752192e-13,
+    "radians_logpdf_jacobian_error": 7.815970093361102e-14
+  },
+  "physics_pass": false,
+  "Rule9_cleared": false,
+  "gate_effect": "NONE"
+}

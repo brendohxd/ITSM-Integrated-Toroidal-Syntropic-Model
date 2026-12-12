@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## CMB acoustic compression and held-out lensing — 12 December 2026
+
+- Reproduced the full covariance acoustic Gaussian and matched the acoustic angle across three GR controls. The two alternatives changed lensing potential power by 2.41% and 1.53% RMS. The second falls below the frozen 2% threshold at both resolutions. The numerical control preserves this outcome and leaves the observational likelihood open. [Report](Theory/Gates/COS-001/CMB_ACOUSTIC_LENSING_CONTROL_V1_2026-12-12/REPORT.md).
+
 ## GRAVITAX–CAMB baseline — 12 December 2026
 
 - Reproduced a matched general-relativity background and linear matter-power control with GRAVITAX and CAMB. The CPU Rodas5P run agrees with CAMB to 0.21% on the sampled power grid and 0.12% in `sigma8`. The ITSM perturbations, CMB and joint likelihood remain open. [Report](Theory/Gates/COS-001/GRAVITAX_GR_NULL_V1_2026-12-12/REPORT.md).
