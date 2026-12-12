@@ -1,0 +1,29 @@
+{
+  "scientific_source_pins": {
+    "Theory/Core/ITSM_EVIDENCE_WATCH_EXECUTION_PLAN_2026-12-12.md": "08fdab70b3fab202a3b852b242a4b2100cc080b1a1a240ae524eca539db8e824",
+    "Theory/Verification/ITSM_EW_LYA_DESI_CHECKPOINT_2026-12-12.manifest.json": "1506db5eb359a8ff8987401005c262418a73ba0910eeea111054bb43d40573bc"
+  },
+  "observation_source": "https://arxiv.org/html/2612.06395v1",
+  "observation": {
+    "id": "ZENITH-z13", "program": 7417, "ra_j2000": "10:00:56.04", "dec_j2000": "+02:13:19.6",
+    "z_spec": [13.47, 0.04, 0.11], "z_phot": [14.2, 3.2, 0.8],
+    "M_UV": [-20.62, 0.15, 0.19], "beta": [-2.13, 0.35, 0.42],
+    "circular_radius_arcsec": [0.105, 0.022, 0.026], "circular_radius_pc": [359, 77, 90],
+    "N_IV_2sigma_EW_upper_angstrom": 25,
+    "flux_averages_nJy": {"visit_8": [[33.6, 4.5], [-1.8, 7.9], 3.9],
+                           "visit_17": [[44.0, 3.5], [-2.0, 5.4], 7.1],
+                           "stacked": [[40.3, 2.8], [-3.6, 4.5], 8.3]},
+    "photometry_redward_nJy": {"F277W": [2.77, 51.3, 8.2], "F356W": [3.56, 39.0, 6.2], "F444W": [4.44, 35.8, 10.5]}
+  },
+  "uvlf_source": "https://arxiv.org/html/2604.16666v1",
+  "uvlf": {
+    "DPL": {"M_star": -19.46, "phi_star": 2.70e-5, "alpha": -2.35, "beta": -4.16, "rho_UV_log10": 24.41},
+    "Schechter": {"M_star": -19.90, "phi_star": 1.58e-5, "alpha": -2.44, "rho_UV_log10": 24.42}
+  },
+  "conditional_box": {
+    "area_deg2": 0.54, "redshift": [12.5, 14.5], "M_UV": [-21.0, -20.25],
+    "photometric_acceptance": [0.15, 0.35, 0.40],
+    "spectroscopic_acceptance": [0.1, 0.5, 1.0],
+    "fractional_field_scatter": [0, 0.3, 0.6]
+  }
+}

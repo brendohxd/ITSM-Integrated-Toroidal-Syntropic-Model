@@ -1,0 +1,451 @@
+{
+  "validation": "PASS_ZENITH_SOURCE_CONTROL",
+  "checks": {
+    "radius": true,
+    "AB_roundtrip": true,
+    "volume": true,
+    "visit_8/break": true,
+    "visit_17/break": true,
+    "stacked/break": true,
+    "DPL/rho_UV": true,
+    "Schechter/rho_UV": true
+  },
+  "source": {
+    "break_snr": {
+      "visit_8": 3.89363790851098,
+      "visit_17": 7.148340255851473,
+      "stacked": 8.283018867924529
+    },
+    "visit_8_to_17_flux_ratio": 0.7636363636363637,
+    "visit_ratio_delta_method_sd": 0.11895175569552392,
+    "common_flux_discrepancy_sigma": 1.8242806801586207,
+    "common_flux_chi2_1dof": 3.3279999999999994,
+    "z_phot_minus_spec": 0.7299999999999986,
+    "ly_alpha_break_microns": [
+      1.7542118100000001,
+      1.75907449,
+      1.7724468599999998
+    ],
+    "Halpha_microns": 9.4963716,
+    "radius_pc": 360.5477825051876,
+    "radius_pc_at_angle_endpoints_fixed_z": [
+      285.00443759933876,
+      449.82628103028173
+    ],
+    "Lnu_erg_s_Hz": 7.689727578553566e+28,
+    "mean_within_Re_Lnu_erg_s_Hz_kpc2": 9.414677079092563e+28,
+    "red_band_uv_pivot_nJy": 44.775406146709436,
+    "red_band_uv_pivot_sd_nJy": 4.7477850004523825,
+    "red_band_M_UV": -20.682106132931022,
+    "red_band_minus_reported_M_UV": -0.06210613293102085,
+    "AB_roundtrip_abs_error": 0.0
+  },
+  "conditional_counts": {
+    "box_volume_Mpc3": 4709595.2191634765,
+    "volume_relative_error": 1.9984014443252818e-15,
+    "families": {
+      "DPL": {
+        "rho_UV_log10_integrated": 24.407318900892633,
+        "rho_UV_log10_difference": -0.002681099107366691,
+        "box_number_density_Mpc_inverse3": 6.978779033374983e-07,
+        "box_parent_mean": 3.2867224371181125,
+        "conditional_scenarios": [
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0,
+            "mean": 0.04930083655677169,
+            "p_at_least_one": 0.04810527811084697
+          },
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0.3,
+            "mean": 0.04930083655677169,
+            "p_at_least_one": 0.048001465193790574
+          },
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0.6,
+            "mean": 0.04930083655677169,
+            "p_at_least_one": 0.04769359519731422
+          },
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0,
+            "mean": 0.24650418278385844,
+            "p_at_least_one": 0.21847190743292252
+          },
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0.3,
+            "mean": 0.24650418278385844,
+            "p_at_least_one": 0.21636315191477543
+          },
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0.6,
+            "mean": 0.24650418278385844,
+            "p_at_least_one": 0.21035631341366007
+          },
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0,
+            "mean": 0.4930083655677169,
+            "p_at_least_one": 0.38921384052846564
+          },
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0.3,
+            "mean": 0.4930083655677169,
+            "p_at_least_one": 0.3826899876911781
+          },
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0.6,
+            "mean": 0.4930083655677169,
+            "p_at_least_one": 0.3648098568767271
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0,
+            "mean": 0.11503528529913394,
+            "p_at_least_one": 0.10866530765930203
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0.3,
+            "mean": 0.11503528529913394,
+            "p_at_least_one": 0.108138005922108
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0.6,
+            "mean": 0.11503528529913394,
+            "p_at_least_one": 0.10659664024183957
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0,
+            "mean": 0.5751764264956697,
+            "p_at_least_one": 0.43739439848419653
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0.3,
+            "mean": 0.5751764264956697,
+            "p_at_least_one": 0.42923846478647865
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0.6,
+            "mean": 0.5751764264956697,
+            "p_at_least_one": 0.4071130626735231
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0,
+            "mean": 1.1503528529913394,
+            "p_at_least_one": 0.683474937143041
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0.3,
+            "mean": 1.1503528529913394,
+            "p_at_least_one": 0.665332963183705
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0.6,
+            "mean": 1.1503528529913394,
+            "p_at_least_one": 0.6180763047067404
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0,
+            "mean": 0.1314688974847245,
+            "p_at_least_one": 0.12319345439731721
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0.3,
+            "mean": 0.1314688974847245,
+            "p_at_least_one": 0.12251655999778906
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0.6,
+            "mean": 0.1314688974847245,
+            "p_at_least_one": 0.12054472712452761
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0,
+            "mean": 0.6573444874236225,
+            "p_at_least_one": 0.4817743363228409
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0.3,
+            "mean": 0.6573444874236225,
+            "p_at_least_one": 0.4719869720744631
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0.6,
+            "mean": 0.6573444874236225,
+            "p_at_least_one": 0.44567467304434266
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0,
+            "mean": 1.314688974847245,
+            "p_at_least_one": 0.731442161506368
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0.3,
+            "mean": 1.314688974847245,
+            "p_at_least_one": 0.7113523050887027
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0.6,
+            "mean": 1.314688974847245,
+            "p_at_least_one": 0.6591727770126327
+          }
+        ]
+      },
+      "Schechter": {
+        "rho_UV_log10_integrated": 24.414183680688474,
+        "rho_UV_log10_difference": -0.005816319311527707,
+        "box_number_density_Mpc_inverse3": 7.087269394308919e-07,
+        "box_parent_mean": 3.3378170056360914,
+        "conditional_scenarios": [
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0,
+            "mean": 0.05006725508454138,
+            "p_at_least_one": 0.048834548363374725
+          },
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0.3,
+            "mean": 0.05006725508454138,
+            "p_at_least_one": 0.04872756940278729
+          },
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0.6,
+            "mean": 0.05006725508454138,
+            "p_at_least_one": 0.04841036543082824
+          },
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0,
+            "mean": 0.25033627542270687,
+            "p_at_least_one": 0.22146106446221436
+          },
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0.3,
+            "mean": 0.25033627542270687,
+            "p_at_least_one": 0.21929495132225837
+          },
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0.6,
+            "mean": 0.25033627542270687,
+            "p_at_least_one": 0.21312901919479488
+          },
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0,
+            "mean": 0.5006725508454137,
+            "p_at_least_one": 0.39387712585169166
+          },
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0.3,
+            "mean": 0.5006725508454137,
+            "p_at_least_one": 0.38720209256271554
+          },
+          {
+            "photometric_acceptance": 0.15,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0.6,
+            "mean": 0.5006725508454137,
+            "p_at_least_one": 0.3689260503808266
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0,
+            "mean": 0.11682359519726321,
+            "p_at_least_one": 0.11025786589391007
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0.3,
+            "mean": 0.11682359519726321,
+            "p_at_least_one": 0.10971506650719333
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0.6,
+            "mean": 0.11682359519726321,
+            "p_at_least_one": 0.1081289994107141
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0,
+            "mean": 0.584117975986316,
+            "p_at_least_one": 0.44240254067100676
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0.3,
+            "mean": 0.584117975986316,
+            "p_at_least_one": 0.434068366075018
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0.6,
+            "mean": 0.584117975986316,
+            "p_at_least_one": 0.41148295441214533
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0,
+            "mean": 1.168235951972632,
+            "p_at_least_one": 0.6890850733498517
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0.3,
+            "mean": 1.168235951972632,
+            "p_at_least_one": 0.6707087586447009
+          },
+          {
+            "photometric_acceptance": 0.35,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0.6,
+            "mean": 1.168235951972632,
+            "p_at_least_one": 0.6228648909565779
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0,
+            "mean": 0.1335126802254437,
+            "p_at_least_one": 0.12498362649761266
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0.3,
+            "mean": 0.1335126802254437,
+            "p_at_least_one": 0.12428702436157858
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 0.1,
+            "fractional_field_scatter": 0.6,
+            "mean": 0.1335126802254437,
+            "p_at_least_one": 0.12225864261581151
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0,
+            "mean": 0.6675634011272183,
+            "p_at_least_one": 0.48704307342462627
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0.3,
+            "mean": 0.6675634011272183,
+            "p_at_least_one": 0.4770546199338787
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 0.5,
+            "fractional_field_scatter": 0.6,
+            "mean": 0.6675634011272183,
+            "p_at_least_one": 0.45022968049723394
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0,
+            "mean": 1.3351268022544367,
+            "p_at_least_one": 0.7368751914783467
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0.3,
+            "mean": 1.3351268022544367,
+            "p_at_least_one": 0.7165753031519629
+          },
+          {
+            "photometric_acceptance": 0.4,
+            "spectroscopic_acceptance": 1.0,
+            "fractional_field_scatter": 0.6,
+            "mean": 1.3351268022544367,
+            "p_at_least_one": 0.6638565711265858
+          }
+        ]
+      }
+    }
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "astropy": "7.1.1"
+  },
+  "physics_pass": false,
+  "gate_effect": "NONE",
+  "Rule9_cleared": false
+}

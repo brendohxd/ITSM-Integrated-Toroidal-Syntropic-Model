@@ -509,7 +509,7 @@ comparators.
 | A12.1 | SPARC plus stacked weak lensing to about 1 Mpc, with matched MOND and dark-matter controls | Reconcile A10 diagnostics and freeze one law and the lensing map before joint validation. |
 | A12.1 · ND-GR control | 🔴 **High** · [143-object cohort audited](Theory/Gates/STAT-001/SPARC_NDGR_COHORT_V1_2026-12-12/REPORT.md), cylindrical solver verified, published CamB likelihood unresolved. | Localize the CamB discrepancy before the production cohort fit. The A10 sampling hold stays open. [Sentinel report](Theory/Gates/STAT-001/SPARC_NDGR_CYLINDER_V1_2026-12-12/REPORT.md) |
 | A12.2 | AMIGA/GHASP gas–halo comparison, J1351+0039 pressure support and central mass-deficit controls | Separate catalog preparation from tests that require an admitted force law. Forward-model the observer's halo inference or gas dynamics as applicable. |
-| A12.3 | JWST luminosity functions and small-scale growth | Derive a physical transfer function and forward-model the samples' selection and variance. |
+| A12.3 | JWST luminosity functions and small-scale growth | ZENITH-z13 source and conditional selection checks replay. Derive a physical transfer function, obtain the joint birth population and selection inputs, and run the independent LRD comparator. [ZENITH report](Theory/Gates/COS-001/ZENITH_Z13_SELECTION_V1_2026-12-12/REPORT.md) |
 | A12.4 | DESI void catalogues | Reproduce survey selection, redshift-space treatment and reconstruction in comparable mocks. ITSM inference depends on its structure evolution. |
 | A12.5 | Thermogravity and interacting-dark-energy controls | First derive the background and, where required, perturbations under A11. Use common likelihoods and early-only and zero-exchange comparators. |
 | A12.6 | Strong-lens slip/curvature, Bullet Cluster, and relaxed-cluster profiles | Require a metric/lensing prediction and shared parameters. Use image-plane comparisons where applicable. |
@@ -867,6 +867,8 @@ Entries are grouped by date in chronological order. Each route outcome and its e
 - **Next research goal / Priority order** — First test continuous-time H4 transfer from the inherited full exit state. Give MAT-001 priority if independent identifying inputs arrive. Reopen H6 or A09.2 when a new calculation can resolve the respective domain or first-overlap hold. Use the A10 sentinel sensitivity control as the independent fallback when foundational work is held. Record results and exact blockers in their owning routes. [Handoff](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md)
 
 ### 12 December 2026
+
+- **Evidence Watch / ZENITH-z13** — Added the spectroscopic target, reproduced its continuum-break and size diagnostics, and quantified the sensitivity of conditional counts to photometric recovery, follow-up and field scatter. The joint selection and ITSM luminosity–size likelihood remain open. [Report](Theory/Gates/COS-001/ZENITH_Z13_SELECTION_V1_2026-12-12/REPORT.md)
 
 - **Evidence Watch / DESI DR1 Lyα shape** — Applied the high-SNR QMLE covariance to three tree-order step responses. Nuisance projection exposes shape information outside the amplitude/slope directions. The one-loop forecast and physical ITSM mapping remain open. [Report](Theory/Gates/COS-001/LYA_DESI_SHAPE_CONTROL_V1_2026-12-12/REPORT.md)
 

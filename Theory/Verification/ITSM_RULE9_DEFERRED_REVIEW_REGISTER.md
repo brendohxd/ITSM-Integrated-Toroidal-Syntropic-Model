@@ -6664,3 +6664,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch DESI DR1 tree-order Ly-alpha control (12 December 2026)
 
 [Owner](../Gates/COS-001/LYA_DESI_SHAPE_CONTROL_V1_2026-12-12/REPORT.md). The pinned high-SNR covariance, tree-order projection and full-versus-compressed diagnostics replay. The original one-loop forecast, contaminant marginalization, full PRIYA comparison and a hydrodynamically validated ITSM flux response remain open. Inherit Evidence Watch programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch ZENITH-z13 control (12 December 2026)
+
+[Owner](../Gates/COS-001/ZENITH_Z13_SELECTION_V1_2026-12-12/REPORT.md). Source summaries and conditional luminosity-function counts replay. Targeting and confirmation completeness, joint selection and a physical ITSM abundance and sizes remain open. Inherit Evidence Watch programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.

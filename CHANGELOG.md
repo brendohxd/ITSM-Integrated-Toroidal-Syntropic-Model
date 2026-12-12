@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## ZENITH-z13 source and selection control — 12 December 2026
+
+- Added the NIRSpec-confirmed source record and reproduced its continuum-break and size diagnostics. Evaluated conditional counts using two published luminosity functions and the pointwise photometric recovery cases. The survey targeting and confirmation likelihood and ITSM joint luminosity–size prediction remain open. [Report](Theory/Gates/COS-001/ZENITH_Z13_SELECTION_V1_2026-12-12/REPORT.md).
+
 ## DESI DR1 Lyα shape control — 12 December 2026
 
 - Applied the high-SNR QMLE covariance to a tree-order comparison of full flux shapes and amplitude/slope compression. Projecting out six flux nuisance terms exposed losses of 51.6% and 12.8% of squared response for the two resolved step fixtures. Full one-loop and ITSM flux predictions remain open. [Report](Theory/Gates/COS-001/LYA_DESI_SHAPE_CONTROL_V1_2026-12-12/REPORT.md).
