@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Strong-lensing likelihood controls — 12 December 2026
+
+- Reproduced the affine contrast-likelihood calibration on 2,500 matched mock catalogues and verified the same-redshift SIS mass-sheet control. Nonlinear cluster mocks and the held-out VENUS fit remain open. [Control report](Theory/Gates/STAT-001/STRONG_LENS_CONTRAST_V1_2026-12-12/REPORT.md).
+
 ## ND-GR cylindrical likelihood sentinel — 12 December 2026
 
 - Verified the cylindrical forward operator against two numerical controls and confirmed all 175 rotation curves match the cited archive. The converged CamB likelihood calculation differs from the paper on both log evidence and posterior mean chi-square per point. [Sentinel report](Theory/Gates/STAT-001/SPARC_NDGR_CYLINDER_V1_2026-12-12/REPORT.md).
