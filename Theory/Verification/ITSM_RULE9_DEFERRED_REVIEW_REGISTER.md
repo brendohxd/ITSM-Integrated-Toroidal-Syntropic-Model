@@ -6608,3 +6608,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch ND-GR SPARC cohort (12 December 2026)
 
 [Owner](../Gates/STAT-001/SPARC_NDGR_COHORT_V1_2026-12-12/REPORT.md). Inherits the full SPARC data validation and the separate 18-object diagnostic hold. Published cohort and rounded statistics audited. Fresh likelihood and posterior reproduction remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch ND-GR CamB likelihood (12 December 2026)
+
+[Owner](../Gates/STAT-001/SPARC_NDGR_CYLINDER_V1_2026-12-12/REPORT.md). Inherits the cohort audit and A10 sampling hold. Cylindrical forward checks pass, while the public-input CamB likelihood fails to reproduce the published sentinel. Full cohort fitting is pending likelihood reconciliation. Review DEFERRED, physics_pass=false, gate_effect=NONE.
