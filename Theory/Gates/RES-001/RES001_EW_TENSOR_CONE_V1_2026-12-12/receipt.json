@@ -1,0 +1,56 @@
+{
+  "boost_control_max_absolute_error": "4.74778387e-66",
+  "cases": [
+    {
+      "aligned_propagation_only_delay_seconds": "0.0",
+      "aligned_speed_comparator_pass": true,
+      "alpha13": "0.0",
+      "family": "B1-frame",
+      "fractional_speed_excess": "0.0",
+      "illustrative_axis_speed_range": [
+        "1.0",
+        "1.0"
+      ],
+      "intrinsic_delay_required_in_static_fixture_seconds": "1.74"
+    },
+    {
+      "aligned_propagation_only_delay_seconds": "42146023749207.1768",
+      "aligned_speed_comparator_pass": false,
+      "alpha13": "0.03125",
+      "family": "G3",
+      "fractional_speed_excess": "0.0160010160015240025",
+      "illustrative_axis_speed_range": [
+        "1.00956998370842384",
+        "1.02681136301876867"
+      ],
+      "intrinsic_delay_required_in_static_fixture_seconds": "-42146023749205.4368"
+    },
+    {
+      "aligned_propagation_only_delay_seconds": "10474033346819.718",
+      "aligned_speed_comparator_pass": false,
+      "alpha13": "0.0078125",
+      "family": "hierarchical",
+      "fractional_speed_excess": "0.00392928822105369239",
+      "illustrative_axis_speed_range": [
+        "1.00235572167074962",
+        "1.00655740234301853"
+      ],
+      "intrinsic_delay_required_in_static_fixture_seconds": "-10474033346817.978"
+    }
+  ],
+  "conditional_alpha13_bounds": [
+    "-6.000000000000027e-15",
+    "1.39999999999999853e-15"
+  ],
+  "distance_fixture_mpc": 26,
+  "eta_fixture": "1/4",
+  "gate_effect": "NONE",
+  "physics_pass": false,
+  "published_observed_delay_seconds": [
+    1.74,
+    0.05
+  ],
+  "ray_polynomial": "-(alpha*s**2*v**2*z**2 - alpha*s**2*v**2 + alpha*s**2 - 2*alpha*s*v*z + alpha*v**2 + s**2*v**2 - s**2 - v**2 + 1)/((alpha - 1)*(v - 1)*(v + 1))",
+  "review_status": "DEFERRED",
+  "tilt_axis_and_band_status": "UNESTABLISHED_FOR_GW170817"
+}

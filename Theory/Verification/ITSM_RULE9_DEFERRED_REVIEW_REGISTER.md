@@ -6600,3 +6600,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch Euclid metric and shear (12 December 2026)
 
 [Owner](../Gates/MAT-001/MAT001_EW_EUCLID_METRIC_V1_2026-12-12/REPORT.md). Inherits P0-B and the A04 isolated quadrupole. The static Weyl projection is conditional. The registered event has no overlap between the required Thomas-Fermi and AQUAL-locality inequalities. Physical shear, Euclid fit and canonical matching remain held. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch directional tensor propagation (12 December 2026)
+
+[Owner](../Gates/RES-001/RES001_EW_TENSOR_CONE_V1_2026-12-12/REPORT.md). Inherits the GR family survey TT block and scope. Local boost and aligned speed comparisons passed their controls. A physical frequency window, tilted solution and emission model remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
