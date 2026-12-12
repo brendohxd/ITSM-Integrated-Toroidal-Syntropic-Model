@@ -1,0 +1,94 @@
+{
+  "validation": "PASS_APERTURE_AND_PUBLISHED_PROFILE_CONTROL",
+  "melin_pratt": {
+    "rows": 61,
+    "max_projection_absolute_control_difference": 3.8613556796462944e-13,
+    "rounded_parameter_comparison": {
+      "pressure": {
+        "max_relative_difference_to_2R500": 0.025509433477795662,
+        "max_relative_difference_full_table": 0.03181581566137559,
+        "comparison_at_outermost_radius": -0.03181581566137559
+      },
+      "compton": {
+        "max_relative_difference_to_2R500": 0.01620436276813808,
+        "max_relative_difference_full_table": 0.032588433218305624,
+        "comparison_at_outermost_radius": -0.032588433218305624
+      }
+    }
+  },
+  "baraldi_apertures": {
+    "0.2": {
+      "pressure_integral_without_4pi": 0.006871852278051416,
+      "fraction_in_0p2R500_core": 0.7546452193791882,
+      "fraction_in_0p02R500_core": 0.07269117715857454,
+      "evolution_slope_excising_innermost_0p02R500": -0.06906893504640998,
+      "local_mass_slope_at_pivot": 1.8405201382186671,
+      "local_evolution_slope_at_pivot": -0.08609788992423162,
+      "finite_difference_slopes": [
+        1.8405201382174374,
+        -0.08609788981256841
+      ],
+      "ratio_to_self_similar": {
+        "M=0.1,E=1": 0.6737086216613357,
+        "M=0.1,E=1.5": 0.5026155146910288,
+        "M=0.1,E=2": 0.415262585698889,
+        "M=1,E=1": 0.9999999999999999,
+        "M=1,E=1.5": 0.7463977831753477,
+        "M=1,E=2": 0.6168123914918877,
+        "M=4,E=1": 1.2746378885008154,
+        "M=4,E=1.5": 0.9529712153726434,
+        "M=4,E=2": 0.7884846128916175
+      }
+    },
+    "0.5": {
+      "pressure_integral_without_4pi": 0.01264134267939354,
+      "fraction_in_0p2R500_core": 0.4102262395247615,
+      "fraction_in_0p02R500_core": 0.03951502969424703,
+      "evolution_slope_excising_innermost_0p02R500": 0.256210924134906,
+      "local_mass_slope_at_pivot": 1.824830642425204,
+      "local_evolution_slope_at_pivot": 0.23410051618580302,
+      "finite_difference_slopes": [
+        1.8248306424239042,
+        0.23410051613701663
+      ],
+      "ratio_to_self_similar": {
+        "M=0.1,E=1": 0.706153170849726,
+        "M=0.1,E=1.5": 0.606717169212485,
+        "M=0.1,E=2": 0.5549349726068968,
+        "M=1,E=1": 1.0,
+        "M=1,E=1.5": 0.8529547487827824,
+        "M=1,E=2": 0.7763301799901556,
+        "M=4,E=1": 1.251475353851747,
+        "M=4,E=1.5": 1.064615319636821,
+        "M=4,E=2": 0.9670976352843867
+      }
+    },
+    "1.0": {
+      "pressure_integral_without_4pi": 0.01671580960905708,
+      "fraction_in_0p2R500_core": 0.31023387985357714,
+      "fraction_in_0p02R500_core": 0.02988326877573033,
+      "evolution_slope_excising_innermost_0p02R500": 0.3389516591182233,
+      "local_mass_slope_at_pivot": 1.7791321691042314,
+      "local_evolution_slope_at_pivot": 0.31975808405817546,
+      "finite_difference_slopes": [
+        1.779132169101662,
+        0.31975808396676997
+      ],
+      "ratio_to_self_similar": {
+        "M=0.1,E=1": 0.7989888474226247,
+        "M=0.1,E=1.5": 0.7136353669806705,
+        "M=0.1,E=2": 0.667784927789878,
+        "M=1,E=1": 1.0,
+        "M=1,E=1.5": 0.8811223971665298,
+        "M=1,E=2": 0.8181303336445868,
+        "M=4,E=1": 1.181873107306206,
+        "M=4,E=1.5": 1.0341185396035137,
+        "M=4,E=2": 0.9561447893145706
+      }
+    }
+  },
+  "baraldi_centerline_converges_for_uncored_gnfw": false,
+  "physics_pass": false,
+  "gate_effect": "NONE",
+  "Rule9_cleared": false
+}

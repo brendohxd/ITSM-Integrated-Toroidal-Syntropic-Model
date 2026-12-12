@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Cluster pressure and thermal SZ aperture — 12 December 2026
+
+- Recovered the 61-row Planck+SPT pressure and Compton reference table and verified its projection. Propagated the published Baraldi pressure slopes through three finite SZ apertures, finding strong aperture dependence at the printed central coefficients. Raw likelihood and ITSM gas prediction remain open. [Report](Theory/Gates/STAT-001/CLUSTER_SZ_PRESSURE_V1_2026-12-12/REPORT.md).
+
 ## Equilibrium cluster redshift control — 12 December 2026
 
 - Verified the equilibrium Jeans and gravitational-redshift projection on 200 matched cluster mocks. Omitting the mean redshift term changed the fitted mass by about 0.015% under the frozen nuisance treatment. The published full-nuisance comparison and the common ITSM metric remain open. [Report](Theory/Gates/STAT-001/GRAGAS_EQUILIBRIUM_V1_2026-12-12/REPORT.md).
