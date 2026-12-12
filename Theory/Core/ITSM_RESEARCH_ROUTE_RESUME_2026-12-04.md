@@ -231,6 +231,8 @@ common-domain recovery can be supplied. Proceed to H4.
   The [saved radial residual diagnostic](../Gates/STAT-001/SPARC_SENTINEL_RESIDUAL_V1_REPORT_2026-12-04.md) localizes the discrepancies across both arms. Prior and likelihood sensitivity remain open. Any reweighting of these unconverged archives is exploratory.
 - Re-rank the remaining eligible standing routes from their owners and begin the first substantive task supported by available inputs. Reopen a paper only for a concrete implication or a documented unresolved release task.
 
+- **A12.3 / GN-28074:** The three public NIRSpec spectra reproduce a training advantage for independent exponential widths, but shared widths score better on the masked held-out wings in all six fixtures. Full profile and population interpretation remain open. Use a full absorption/blend likelihood before inferring the line mechanism. [Report](../Gates/COS-001/GN28074_WING_CONTROL_V1_2026-12-12/REPORT.md)
+
 ## 3. Deliver a reproducible checkpoint
 
 Keep the standing Rule-9 deferral and all substantive holds. R-tau remains

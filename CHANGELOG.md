@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## GN-28074 masked-wing control — 12 December 2026
+
+- The three public NIRSpec spectra reproduce a training advantage for independent exponential widths, but shared widths score better on the masked held-out wings in all six fixtures. Full profile and population interpretation remain open. [Report](Theory/Gates/COS-001/GN28074_WING_CONTROL_V1_2026-12-12/REPORT.md).
+
 ## Little-red-dot width and compaction controls — 12 December 2026
 
 - Reproduced the 29-object width–luminosity slope and scatter with the catalogue covariances. Replayed the low-spin size bound and projected compaction radius, and compared conditional virial and envelope masses. Full spectral and population inference remain open. [Report](Theory/Gates/COS-001/LRD_WIDTH_AND_COMPACTION_V1_2026-12-12/REPORT.md).

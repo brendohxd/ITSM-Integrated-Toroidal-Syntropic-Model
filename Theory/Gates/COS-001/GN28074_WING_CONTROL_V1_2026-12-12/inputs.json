@@ -1,0 +1,25 @@
+{
+  "scientific_source_pins": {
+    "Theory/Verification/ITSM_EW_LRD_CONTROL_CHECKPOINT_2026-12-12.manifest.json": "a82f9185e359c297f8ec651a947cb151cadca74982b82666b7ca244eeb37dffe"
+  },
+  "source": "https://arxiv.org/html/2507.08929v1",
+  "archive": "https://dawn-cph.github.io/dja/general/api_summary/",
+  "archive_query": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=189.06458,62.2738&size=0.6&output=csv",
+  "archive_base": "https://s3.amazonaws.com/msaexp-nirspec/extractions/jades-gdn2-v4/",
+  "lines": {
+    "Hbeta": [0.4862721, "jades-gdn2-v4_g140m-f070lp_1181_28074.spec.fits", "7dcd1ce9f21903e68dd145b7b8c27f4a5f7586a358b022303396727b0f1f03d2"],
+    "Halpha": [0.6564614, "jades-gdn2-v4_g235m-f170lp_1181_28074.spec.fits", "c88cd5da277a1c877e83e44bc4ba257fcd3f09c61702663956abd0fb2221cc17"],
+    "Pabeta": [1.282167, "jades-gdn2-v4_g395m-f290lp_1181_28074.spec.fits", "07b533d0f087b2d71ec09d5a299a7e1189b0d33a3e3c6a8ad09687151e393d08"]
+  },
+  "nominal": {"redshift": 2.26, "inner_mask_kms": 1200, "resolving_power": 1000},
+  "sensitivities": [
+    {"redshift": 2.26, "inner_mask_kms": 1500, "resolving_power": 1000},
+    {"redshift": 2.26, "inner_mask_kms": 1200, "resolving_power": 700},
+    {"redshift": 2.26, "inner_mask_kms": 1200, "resolving_power": 1400},
+    {"redshift": 2.261, "inner_mask_kms": 1200, "resolving_power": 1000},
+    {"redshift": 2.259, "inner_mask_kms": 1200, "resolving_power": 1000}
+  ],
+  "holdout_absolute_velocity_kms": [3000, 4500],
+  "outer_limit_kms": 5500,
+  "width_bounds_kms": [200, 5000]
+}
