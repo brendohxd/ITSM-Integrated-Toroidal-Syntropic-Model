@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Equilibrium cluster redshift control — 12 December 2026
+
+- Verified the equilibrium Jeans and gravitational-redshift projection on 200 matched cluster mocks. Omitting the mean redshift term changed the fitted mass by about 0.015% under the frozen nuisance treatment. The published full-nuisance comparison and the common ITSM metric remain open. [Report](Theory/Gates/STAT-001/GRAGAS_EQUILIBRIUM_V1_2026-12-12/REPORT.md).
+
 ## RXJ2248 catalogue and likelihood normalization — 12 December 2026
 
 - Reconciled the public 55-image Bergamini catalogue and reproduced the released RMS and image likelihood from its residuals. The public catalogue differs from the 56-image Lombardi refit, and the VENUS survey products page still lists its lens models as pending. [Audit](Theory/Gates/STAT-001/STRONG_LENS_RXJ2248_INPUTS_V1_2026-12-12/REPORT.md).

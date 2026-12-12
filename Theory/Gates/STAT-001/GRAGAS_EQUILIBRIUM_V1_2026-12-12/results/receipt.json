@@ -1,0 +1,129 @@
+{
+  "validation": "PASS_BOUNDED_EQUILIBRIUM_CONTROL",
+  "controls": {
+    "max_relative_jeans_difference": 2.0942075851237973e-08,
+    "max_relative_projection_difference": 5.417353121650592e-09
+  },
+  "population_fixed_shape": {
+    "tracer_sign": {
+      "mass_bias_fraction": 1.646017106859965e-05,
+      "expected_negative_loglike_per_galaxy": 8.451194430772437
+    },
+    "no_grs": {
+      "mass_bias_fraction": 0.00012365728390850705,
+      "expected_negative_loglike_per_galaxy": 8.451234542803876
+    },
+    "mass_correct_sign": {
+      "mass_bias_fraction": 1.2647674862309444e-05,
+      "expected_negative_loglike_per_galaxy": 8.45119445609789
+    },
+    "printed_eq2_variant": {
+      "mass_bias_fraction": 1.1639158222997992e-05,
+      "expected_negative_loglike_per_galaxy": 8.451357775774373
+    },
+    "tracer_mean_profile_km_s_min_max": [
+      10.246910794605427,
+      55.9236674102783
+    ],
+    "tracer_mass_kernel_max_difference_km_s": 0.6821247567255924
+  },
+  "mocks_free_mass_and_scale": {
+    "1000": {
+      "mean_mass_bias_fraction": {
+        "on_matched": {
+          "mean": 0.004845151870705594,
+          "mc_se": 0.006196205632691209
+        },
+        "on_omitted": {
+          "mean": 0.004993981421167947,
+          "mc_se": 0.006193772923287414
+        },
+        "off_matched": {
+          "mean": 0.0047156687057051,
+          "mc_se": 0.0061829536333289515
+        }
+      },
+      "mean_paired_omission_mass_fraction": {
+        "mean": 0.00014882955046235268,
+        "mc_se": 3.203754677577076e-05
+      },
+      "mean_paired_injection_mass_fraction": {
+        "mean": 0.0002783127154628462,
+        "mc_se": 0.00010086885142983004
+      },
+      "mean_paired_delta_loglike_with_grs": {
+        "mean": -0.0029333531060001406,
+        "mc_se": 0.023231962747478078
+      },
+      "mean_fitted_scale_mpc": {
+        "on_matched": {
+          "mean": 1.5301473390243203,
+          "mc_se": 0.015493383702126162
+        },
+        "on_omitted": {
+          "mean": 1.5299557033266296,
+          "mc_se": 0.01550570604771175
+        },
+        "off_matched": {
+          "mean": 1.5301708826790084,
+          "mc_se": 0.01548907403550374
+        }
+      },
+      "fits_at_bounds": {
+        "on_matched": 0,
+        "on_omitted": 0,
+        "off_matched": 0
+      }
+    },
+    "5000": {
+      "mean_mass_bias_fraction": {
+        "on_matched": {
+          "mean": 0.004272418747371336,
+          "mc_se": 0.0030097297866241587
+        },
+        "on_omitted": {
+          "mean": 0.004425244607697703,
+          "mc_se": 0.0030144531981118007
+        },
+        "off_matched": {
+          "mean": 0.003883254697084001,
+          "mc_se": 0.003007125226085541
+        }
+      },
+      "mean_paired_omission_mass_fraction": {
+        "mean": 0.00015282586032636659,
+        "mc_se": 1.2729081416951302e-05
+      },
+      "mean_paired_injection_mass_fraction": {
+        "mean": 0.0005419899106137016,
+        "mc_se": 6.227094522838809e-05
+      },
+      "mean_paired_delta_loglike_with_grs": {
+        "mean": 0.30033986413443925,
+        "mc_se": 0.07207876180127032
+      },
+      "mean_fitted_scale_mpc": {
+        "on_matched": {
+          "mean": 1.5309471649153565,
+          "mc_se": 0.007099800871303692
+        },
+        "on_omitted": {
+          "mean": 1.5307212405403383,
+          "mc_se": 0.007107647024185229
+        },
+        "off_matched": {
+          "mean": 1.5313140703143011,
+          "mc_se": 0.007116289924780609
+        }
+      },
+      "fits_at_bounds": {
+        "on_matched": 0,
+        "on_omitted": 0,
+        "off_matched": 0
+      }
+    }
+  },
+  "physics_pass": false,
+  "gate_effect": "NONE",
+  "Rule9_cleared": false
+}

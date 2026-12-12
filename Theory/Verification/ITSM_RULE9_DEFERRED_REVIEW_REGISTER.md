@@ -6624,3 +6624,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch RXJ2248 inputs (12 December 2026)
 
 [Owner](../Gates/STAT-001/STRONG_LENS_RXJ2248_INPUTS_V1_2026-12-12/REPORT.md). Published Bergamini residual likelihood reconciled from the active public image set. Refit input, exact cluster mock replay and VENUS data remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch equilibrium cluster gravitational redshift (12 December 2026)
+
+[Owner](../Gates/STAT-001/GRAGAS_EQUILIBRIUM_V1_2026-12-12/REPORT.md). Fixed-anisotropy Jeans and clock benchmark with 200 paired mocks. The full GRAGAS nuisance analysis, observational corrections and common ITSM cluster metric remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
