@@ -1,0 +1,42 @@
+{
+  "external_dust": true,
+  "gate_effect": "NONE",
+  "interval": [
+    0,
+    0.05
+  ],
+  "physical_static_pole": "UNESTABLISHED_DOMAIN",
+  "physics_pass": false,
+  "records": [
+    {
+      "checks": {
+        "initial_metric_is_direct": true,
+        "recovers_exact_initial_excess_rate": true,
+        "traceless_metric_equation": true,
+        "two_evolution_forms_agree": true
+      },
+      "comoving_mode": 1,
+      "endpoint_fractional_metric_excess": -0.045603309621558896,
+      "initial_fractional_rate_exact": -0.999831213978636,
+      "initial_fractional_rate_sampled": -0.9997946168356142,
+      "max_canonical_euler_difference": 1.8091084186266926e-13,
+      "max_gravitational_slip": 6.106226635438361e-16
+    },
+    {
+      "checks": {
+        "initial_metric_is_direct": true,
+        "recovers_exact_initial_excess_rate": true,
+        "traceless_metric_equation": true,
+        "two_evolution_forms_agree": true
+      },
+      "comoving_mode": 4,
+      "endpoint_fractional_metric_excess": -0.04559959682371606,
+      "initial_fractional_rate_exact": -0.999831213978636,
+      "initial_fractional_rate_sampled": -0.9997950609941242,
+      "max_canonical_euler_difference": 1.6700876792619113e-13,
+      "max_gravitational_slip": 4.85722573273506e-17
+    }
+  ],
+  "review_status": "DEFERRED",
+  "source_is_linear_response_per_unit_amplitude": true
+}

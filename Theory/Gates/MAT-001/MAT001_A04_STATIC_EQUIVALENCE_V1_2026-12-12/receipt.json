@@ -1,0 +1,71 @@
+{
+  "checks": {
+    "exact_flux_with_same_observed_force": true,
+    "explicit_positive_root": true,
+    "fixed_high_gradient_Newton_normalization": true,
+    "independent_bisection_controls": true,
+    "invertible_scalar_map_lower_slope_margin": true,
+    "low_branch_scale_remains_in_free_function": true,
+    "same_spherical_curve_different_internal_gradient": true,
+    "scalar_high_gradient_tracking": true,
+    "scalar_low_gradient_coefficient": true
+  },
+  "fixtures": [
+    {
+      "g_N": "1/100",
+      "lambda": "1/2",
+      "relative_error": 1.9267853884466235e-45
+    },
+    {
+      "g_N": "1",
+      "lambda": "1/2",
+      "relative_error": 1.401298464324817e-45
+    },
+    {
+      "g_N": "100",
+      "lambda": "1/2",
+      "relative_error": 8.758115402030107e-46
+    },
+    {
+      "g_N": "1/100",
+      "lambda": "2",
+      "relative_error": 1.5764607723654192e-45
+    },
+    {
+      "g_N": "1",
+      "lambda": "2",
+      "relative_error": 2.1019476964872256e-45
+    },
+    {
+      "g_N": "100",
+      "lambda": "2",
+      "relative_error": 2.45227231256843e-45
+    },
+    {
+      "g_N": "1/100",
+      "lambda": "8",
+      "relative_error": 1.0509738482436128e-45
+    },
+    {
+      "g_N": "1",
+      "lambda": "8",
+      "relative_error": 2.1019476964872256e-45
+    },
+    {
+      "g_N": "100",
+      "lambda": "8",
+      "relative_error": 2.2771100045278277e-45
+    }
+  ],
+  "g_as_function_of_scalar_gradient": "(-a0 + u + sqrt(a0*u*(-4*lambda/(lambda + 1) + 4) + (a0 - u)**2))/(-2*lambda/(lambda + 1) + 2)",
+  "gate_effect": "NONE",
+  "j_high_limit": "lambda",
+  "j_low_gradient_slope": "lambda/(a0*(lambda + 1))",
+  "j_parametric": "g*lambda/(a0*lambda + a0 + g)",
+  "matching": "NON_IDENTIFIED_BY_SPHERICAL_CURVE_AND_NEWTON_LIMIT",
+  "physics_pass": false,
+  "review_status": "DEFERRED",
+  "scalar_gradient": "g*(a0*lambda + a0 + g)/((a0 + g)*(lambda + 1))",
+  "scalar_slope_minus_lower_bound": "a0**2*lambda/((a0 + g)**2*(lambda + 1))",
+  "source": "Skordis and Zlosnik, arXiv:2007.00082v3, Eq. (2) and tracking limit"
+}

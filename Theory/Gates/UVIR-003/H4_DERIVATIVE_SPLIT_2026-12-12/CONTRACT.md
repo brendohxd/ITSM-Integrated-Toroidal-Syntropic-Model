@@ -1,0 +1,2 @@
+# H4 derivative comparison on common state
+Use the 12 frozen H4 inputs and the prior localization receipt. At the two endpoints of the first cell, reconstruct the archived generator from its original centered differences, and compare with FRW directional derivatives on the very same archived states. Separate the three derivative contributions, verify their sum, and use two directional steps to check sensitivity. No full-interval inference or finite-q gauge removal is licensed by the test.

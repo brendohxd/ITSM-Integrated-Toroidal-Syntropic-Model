@@ -1,0 +1,79 @@
+{
+  "J_coefficients_in_sqrt_Y": [
+    "0",
+    "0",
+    "-1",
+    "2/(3*a0)"
+  ],
+  "balance": [
+    "delta_e/(2*M*q**2)",
+    "0"
+  ],
+  "balance_fractional_newton_correction": "0",
+  "balance_phi": "-delta_e/(2*M*q**2)",
+  "balance_psi": "-delta_e/(2*M*q**2)",
+  "checks": {
+    "conserved_dust_energy_momentum_Ward": true,
+    "dust_contact_action_zero": true,
+    "event_balance_fixture_has_nonzero_determinant": true,
+    "event_balance_fixture_original_constraint": true,
+    "event_balance_fixture_original_euler": true,
+    "event_balance_has_isotropic_metric": true,
+    "evolving_state_initial_excess_rate": true,
+    "exact_euler_jet_matches_traceless_metric_row": true,
+    "exact_newton_event_balance": true,
+    "finite_q_constraint_elimination": true,
+    "initial_excess_rate_requires_sourced_evolution": true,
+    "local_gr_coefficient_at_high_q": true,
+    "nonlinear_coefficient_has_inverse_acceleration_dimension": true,
+    "omitted_velocity_source_derivative_rejected": true,
+    "same_quadratic_different_nonlinear_coefficient": true,
+    "time_differentiated_dust_source": true,
+    "unique_balance_off_radial_degeneracy": true,
+    "zero_state_direct_metric_is_newton": true
+  },
+  "constraint_det": "-4*H**2*M**2",
+  "dust_source_event": [
+    "delta_e*mu**2*rho**2/(2*H**2*M)",
+    "0"
+  ],
+  "gate_effect": "NONE",
+  "hypothesis_extra_instantaneous_dust_force": "REJECTED_ON_REGISTERED_EVENT_BALANCE",
+  "initial_evolving_Psi_excess_derivative": "delta_e*mu**2*rho**2/(4*H*M**2*q**2)",
+  "initial_fractional_excess_derivative_relative_to_Psi_N": "-mu**2*rho**2/(2*H*M)",
+  "large_q_curvature_balance": "1/(2*M)",
+  "leading_large_q_correction_coefficient": "0",
+  "matching": "NOT_IDENTIFIED",
+  "numeric_fixture_fractional_correction": "0",
+  "on_shell_phi": "(-H*delta_e - 2*H*delta_rho*mu**2*rho + 2*M*Rdot*q**2 + Rdot*mu**2*rho**2)/(2*H*M*q**2)",
+  "on_shell_psi": "(-H*delta_e - 2*H*delta_rho*mu**2*rho + 2*M*Rdot*q**2 + Rdot*mu**2*rho**2)/(2*H*M*q**2)",
+  "physical_static_pole": "UNESTABLISHED_DOMAIN",
+  "physics_pass": false,
+  "retained_symmetric_coordinate": [
+    [
+      "-mu**2*q**2*rho**2/H**2",
+      "mu**4*rho**3/(2*H**2*M)"
+    ],
+    [
+      "mu**4*rho**3/(2*H**2*M)",
+      "-V_rhorho + mu**2 - q**2"
+    ]
+  ],
+  "review_status": "DEFERRED",
+  "static_jet_determinant": "mu**2*q**2*rho**2*(V_rhorho - mu**2 + q**2)/H**2",
+  "static_jet_matrix": [
+    [
+      "mu**2*q**2*rho**2/H**2",
+      "-mu**4*rho**3/(H**2*M)"
+    ],
+    [
+      "0",
+      "V_rhorho - mu**2 + q**2"
+    ]
+  ],
+  "zero_initial_perturbation_acceleration": [
+    "delta_e*mu**2*rho**2/(2*M*(2*M*q**2 + mu**2*rho**2))",
+    "0"
+  ],
+  "zero_state_phi": "-delta_e/(2*M*q**2)"
+}

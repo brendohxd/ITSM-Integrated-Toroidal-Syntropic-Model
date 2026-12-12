@@ -1,5 +1,11 @@
 # ITSM Changelog & Archive History
 
+## Canonical infrared evolution and matter matching — 12 December 2026
+
+- **H4.** Traced the first-cell transfer discrepancy to a mixed-matrix derivative and compared canonical evolution over the registered interval. The sampled matter-readout peak is 1.1283 versus 3.0324 for the archived evolution. The 3.039 interval certificate remains scoped to the archived interpolant. [Derivative split](Theory/Gates/UVIR-003/H4_DERIVATIVE_SPLIT_2026-12-12/REPORT.md) · [Canonical comparison](Theory/Gates/UVIR-003/H4_CANONICAL_TRANSFER_V6_2026-12-12/REPORT.md).
+- **MAT-001.** Conserved dust sources the P0-B curvature equation, while the instantaneous balance gives the Newtonian metric. Evolving dust yields a finite-time response. The linear calculation leaves the nonlinear normalization free. [Dust report](Theory/Gates/MAT-001/MAT001_A04_METRIC_DUST_V1_2026-12-12/REPORT.md).
+- **Aspherical response.** Constructed an exact spherical degeneracy and distinguished the matched comparators with a quadrupole, first on a finite shell and then with regular interior and decaying exterior matching on a common Plummer profile. This establishes a bounded static discriminator. MAT-001 remains blocked. [Spherical comparison](Theory/Gates/MAT-001/MAT001_A04_STATIC_EQUIVALENCE_V1_2026-12-12/REPORT.md) · [Shell](Theory/Gates/MAT-001/MAT001_A04_QUADRUPOLE_V1_2026-12-12/REPORT.md) · [Isolated model](Theory/Gates/MAT-001/MAT001_A04_ISOLATED_QUADRUPOLE_V1_2026-12-12/REPORT.md).
+
 <a id="h4-transfer-and-h6-second-momentum-12-december-2026"></a>
 
 ## Infrared transfer and mixed interaction follow-up — 12 December 2026

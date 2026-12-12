@@ -1,0 +1,1 @@
+V1 completed symbolic assembly but failed before writing a receipt: NameError: col in the retained_symmetric_coordinate list comprehension. V2 changes the serialization loop variable only and pins the failed source.

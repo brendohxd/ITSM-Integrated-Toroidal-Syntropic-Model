@@ -1,0 +1,68 @@
+{
+  "J_coefficients_in_sqrt_Y": [
+    "0",
+    "0",
+    "-1",
+    "2/(3*a0)"
+  ],
+  "balance": [
+    "delta_e/(2*M*q**2)",
+    "0"
+  ],
+  "balance_fractional_newton_correction": "0",
+  "balance_phi": "-delta_e/(2*M*q**2)",
+  "balance_psi": "-delta_e/(2*M*q**2)",
+  "checks": {
+    "conserved_dust_energy_momentum_Ward": true,
+    "dust_contact_action_zero": true,
+    "event_balance_fixture_has_nonzero_determinant": true,
+    "event_balance_fixture_original_constraint": true,
+    "event_balance_fixture_original_euler": true,
+    "event_balance_has_isotropic_metric": true,
+    "exact_euler_jet_matches_traceless_metric_row": true,
+    "finite_q_constraint_elimination": true,
+    "local_gr_coefficient_at_high_q": true,
+    "nonlinear_coefficient_has_inverse_acceleration_dimension": true,
+    "nontrivial_balance_correction": false,
+    "omitted_velocity_source_derivative_rejected": true,
+    "same_quadratic_different_nonlinear_coefficient": true,
+    "time_differentiated_dust_source": true,
+    "zero_state_direct_metric_is_newton": true
+  },
+  "constraint_det": "-4*H**2*M**2",
+  "dust_source_event": [
+    "delta_e*mu**2*rho**2/(2*H**2*M)",
+    "0"
+  ],
+  "gate_effect": "NONE",
+  "large_q_curvature_balance": "1/(2*M)",
+  "leading_large_q_correction_coefficient": "0",
+  "matching": "NOT_IDENTIFIED",
+  "numeric_fixture_fractional_correction": "0",
+  "on_shell_phi": "(-H*delta_e - 2*H*delta_rho*mu**2*rho + 2*M*Rdot*q**2 + Rdot*mu**2*rho**2)/(2*H*M*q**2)",
+  "on_shell_psi": "(-H*delta_e - 2*H*delta_rho*mu**2*rho + 2*M*Rdot*q**2 + Rdot*mu**2*rho**2)/(2*H*M*q**2)",
+  "physical_static_pole": "UNESTABLISHED_DOMAIN",
+  "physics_pass": false,
+  "retained_symmetric_coordinate": [
+    [
+      "-mu**2*q**2*rho**2/H**2",
+      "mu**4*rho**3/(2*H**2*M)"
+    ],
+    [
+      "mu**4*rho**3/(2*H**2*M)",
+      "-V_rhorho + mu**2 - q**2"
+    ]
+  ],
+  "review_status": "DEFERRED",
+  "static_jet_matrix": [
+    [
+      "mu**2*q**2*rho**2/H**2",
+      "-mu**4*rho**3/(H**2*M)"
+    ],
+    [
+      "0",
+      "V_rhorho - mu**2 + q**2"
+    ]
+  ],
+  "zero_state_phi": "-delta_e/(2*M*q**2)"
+}

@@ -6556,3 +6556,31 @@ The [H6 owner](../Gates/UVIR-003/UVIR003_H6_MIXED_ELASTIC_V1_REPORT_2026-12-06.m
 ## H4 continuous transfer and H6 second momentum (12 December 2026)
 
 The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12.md) encloses the registered interpolated equations with a full entering state. The physical background error and physical entering norm remain open. The [H6 owner](../Gates/UVIR-003/UVIR003_H6_MIXED_ELASTIC_Q75_V1_REPORT_2026-12-12.md) establishes a second local nonzero mixed kernel. Continuous domain and MAT-001 matching remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## H4 canonical first-cell comparison (12 December 2026)
+
+[Preserved report](../Gates/UVIR-003/H4_FIRST_CELL_2026-12-12/REPORT.md) and [source pins](../Gates/UVIR-003/H4_FIRST_CELL_2026-12-12/checkpoint.manifest.json). The original report records the initial write block. The package was subsequently copied into the repository byte for byte. It inherits review of the affine transfer and same-action FRW quadratic operators. The symbolic control, numerical refinement and repeated sampled records support a provisional first-cell comparison. The origin of the Xi discrepancy, its later readout, continuous physical error bounds and the incoming physical amplitude remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## H4 common-state derivative split (12 December 2026)
+
+[Owner](../Gates/UVIR-003/H4_DERIVATIVE_SPLIT_2026-12-12/REPORT.md). Inherits the prepared FRW baseline and both H4 transfer diagnostics. Two sampled endpoints and directional refinement isolate the discrepancy to the mixed derivative. Finite-q constraint and later matter-readout control, continuous error enclosures and physical entrance-state amplitude remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## H4 canonical interval comparison (12 December 2026)
+
+[Owner](../Gates/UVIR-003/H4_CANONICAL_TRANSFER_V6_2026-12-12/REPORT.md). Inherits review of the ADM Schur reduction, previous H4 diagnostics and archived comparator. Two coordinate calculations and refinement support the sampled canonical readout comparison. The lapse/shear residual is a sampled algebraic check. Continuous bounds, physical entering-state amplitude and full physics clearance remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A04.1 conserved dust metric sourcing (12 December 2026)
+
+[Owner](../Gates/MAT-001/MAT001_A04_METRIC_DUST_V1_2026-12-12/REPORT.md). Inherits the corrected M4 V3 finite-q source and metric reconstruction, causal checks and M4 pole/domain disposition. The event balance rejects an extra instantaneous metric term. Two evolving routes agree on the bounded external-dust check. The linear observables cannot identify the nonlinear P0-B coefficient. No controlled physical static pole, signed residue or Track-A V is established. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A04.2 spherical metric-mixing comparator (12 December 2026)
+
+[Owner](../Gates/MAT-001/MAT001_A04_STATIC_EQUIVALENCE_V1_2026-12-12/REPORT.md). Uses the published weak-field two-potential template and inherits the declared P0-B interpolation and matching hold. Spherical inverse construction and the local curl counterexample are bounded results. No covariant action adoption, physical residue or a0 identification. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A04.3 static quadrupole discriminator (12 December 2026)
+
+[Owner](../Gates/MAT-001/MAT001_A04_QUADRUPOLE_V1_2026-12-12/REPORT.md). Inherits the A04.2 stationary spherical construction and P0-B matching hold. Adaptive and finite-volume solvers distinguish both quadrupole components for the tested shell. Physical embedding, a0 and matter residue remain open. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.
+
+## A04.4 isolated quadrupole benchmark (12 December 2026)
+
+[Owner](../Gates/MAT-001/MAT001_A04_ISOLATED_QUADRUPOLE_V1_2026-12-12/REPORT.md). Extends A04.3 using common isolated central and exterior asymptotes and the static test-particle acceleration map. Refined cutoffs and tolerances retain the difference. No global periodic completion, physical residue, matching, or empirical validation. Review DEFERRED, Rule9_cleared=false, physics_pass=false, gate_effect=NONE.

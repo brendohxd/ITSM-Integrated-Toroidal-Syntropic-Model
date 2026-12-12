@@ -1,0 +1,61 @@
+{
+  "comparisons": [
+    {
+      "angular": 0.002468756964318669,
+      "error_proxy_sum": 3.2373861707721274e-10,
+      "pair": [
+        "parent",
+        "0.5"
+      ],
+      "radial": 0.0013546192829010512
+    },
+    {
+      "angular": 0.004088841367056728,
+      "error_proxy_sum": 2.3601130771933043e-10,
+      "pair": [
+        "0.5",
+        "2.0"
+      ],
+      "radial": 0.0021971391573545607
+    },
+    {
+      "angular": 0.004633535995489088,
+      "error_proxy_sum": 3.348279639658891e-10,
+      "pair": [
+        "2.0",
+        "8.0"
+      ],
+      "radial": 0.002432742264119908
+    }
+  ],
+  "errors": {
+    "0.5": {
+      "boundary": 9.850686932821873e-11,
+      "solver": 4.695313582381289e-12
+    },
+    "2.0": {
+      "boundary": 1.2745217381482377e-10,
+      "solver": 5.356950993906651e-12
+    },
+    "8.0": {
+      "boundary": 1.9568078407639078e-10,
+      "solver": 6.3380550807679015e-12
+    },
+    "parent": {
+      "boundary": 2.1595841564678309e-10,
+      "solver": 4.578018519829641e-12
+    }
+  },
+  "gate_effect": "NONE",
+  "inner_scalar_exponent": 1.1374586088176875,
+  "max_fine_bvp_residual": 1.9997195873233075e-10,
+  "model_a0_input": 1,
+  "outer_scalar_exponent": -1.7320508075688772,
+  "physics_pass": false,
+  "readout_radius": [
+    0.2,
+    8
+  ],
+  "review_status": "DEFERRED",
+  "scope": "static isolated local comparator; test-particle acceleration"
+}
