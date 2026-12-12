@@ -1,0 +1,41 @@
+{
+  "acceleration_range": [
+    -0.13338665280938986,
+    0.3392812194334461
+  ],
+  "checks": {
+    "comoving_energy_face_zero": true,
+    "covariant_energy_row": true,
+    "covariant_momentum_rows": true,
+    "fixed_physical_face_retained": true,
+    "localized_paper_moment_combination": true,
+    "moving_cube_energy_moment": true,
+    "original_exchange_signs": true,
+    "periodic_weighted_face_contains_pressure": true,
+    "registered_friedmann_constraint": true,
+    "sampled_integrated_sector_work": true,
+    "sector_sources_cancel": true
+  },
+  "gate_effect": "NONE",
+  "interval": [
+    0.0,
+    4.0
+  ],
+  "max_acceleration_time": 0.22,
+  "negative_pressure_samples": 396,
+  "physics_pass": false,
+  "positive_acceleration_samples": 173,
+  "pressure_range": [
+    -1.2952963835933282,
+    0.14585525165218538
+  ],
+  "review_status": "DEFERRED",
+  "sample_count": 801,
+  "scope": "registered B1 sampled background; no spatial winding",
+  "work_quadrature_residuals": {
+    "matter": -2.2865338095146015e-12,
+    "plenum_with_frame": 4.668996300694062e-10,
+    "reservoir": 1.492694856608523e-10,
+    "total": 6.138822783441356e-10
+  }
+}

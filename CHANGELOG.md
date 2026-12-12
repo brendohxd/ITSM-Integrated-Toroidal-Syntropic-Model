@@ -1,5 +1,10 @@
 # ITSM Changelog & Archive History
 
+## Virial pressure and periodic work — 12 December 2026
+
+- Derived the sourced moving-region stress identity and identified the weighted face term that survives on a periodic cell. The existing zero-winding B1 solution samples both acceleration and deceleration. [Pressure checkpoint](Theory/Gates/RES-001/RES001_EW_VIRIAL_BALANCE_V1_2026-12-12/REPORT.md).
+
+
 ## Auxiliary matching and evidence-watch programme — 12 December 2026
 
 - The cold-tracer third-harmonic comparison retains a 0.34–0.65% shape residual after amplitude matching. [Velocity harmonics](Theory/Gates/MAT-001/MAT001_A04_VELOCITY_HARMONICS_V1_2026-12-12/REPORT.md).
