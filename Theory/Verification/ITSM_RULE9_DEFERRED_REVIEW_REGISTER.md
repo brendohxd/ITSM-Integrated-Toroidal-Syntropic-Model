@@ -6604,3 +6604,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch directional tensor propagation (12 December 2026)
 
 [Owner](../Gates/RES-001/RES001_EW_TENSOR_CONE_V1_2026-12-12/REPORT.md). Inherits the GR family survey TT block and scope. Local boost and aligned speed comparisons passed their controls. A physical frequency window, tilted solution and emission model remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch ND-GR SPARC cohort (12 December 2026)
+
+[Owner](../Gates/STAT-001/SPARC_NDGR_COHORT_V1_2026-12-12/REPORT.md). Inherits the full SPARC data validation and the separate 18-object diagnostic hold. Published cohort and rounded statistics audited. Fresh likelihood and posterior reproduction remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.

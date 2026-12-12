@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## ND-GR SPARC cohort audit — 12 December 2026
+
+- Reconciled the published 143-galaxy comparator with all 175 catalogue galaxies and checked Appendix D statistics against the printed rows. The full-cohort evidence comparison and the fit-selected comparison point in different directions. Fresh fits and the independent ITSM sampling hold remain open. [Cohort report](Theory/Gates/STAT-001/SPARC_NDGR_COHORT_V1_2026-12-12/REPORT.md).
+
 ## Directional tensor propagation — 12 December 2026
 
 - Derived the R4C1 local angular ray law, checked it by velocity addition, and evaluated the aligned GW170817 speed comparator. The B1-frame fixture is luminal and the two registered positive-alpha fixtures fail timing. [Tensor checkpoint](Theory/Gates/RES-001/RES001_EW_TENSOR_CONE_V1_2026-12-12/REPORT.md).
