@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Dissipative SIDM collapse-clock benchmark — 12 December 2026
+
+- Retrieved and verified six matched public fluid simulation members using bounded archive ranges. The lower-strength controls agree with the published formula within 2.2%. The stronger atomic case is a reproducible outlier under the released terminal-clock convention. [Report](Theory/Gates/STAT-001/SIDM_COOLING_CONTROL_V1_2026-12-12/REPORT.md).
+
 ## Cluster pressure and thermal SZ aperture — 12 December 2026
 
 - Recovered the 61-row Planck+SPT pressure and Compton reference table and verified its projection. Propagated the published Baraldi pressure slopes through three finite SZ apertures, finding strong aperture dependence at the printed central coefficients. Raw likelihood and ITSM gas prediction remain open. [Report](Theory/Gates/STAT-001/CLUSTER_SZ_PRESSURE_V1_2026-12-12/REPORT.md).

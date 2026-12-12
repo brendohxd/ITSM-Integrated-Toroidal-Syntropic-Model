@@ -6632,3 +6632,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch thermal SZ pressure control (12 December 2026)
 
 [Owner](../Gates/STAT-001/CLUSTER_SZ_PRESSURE_V1_2026-12-12/REPORT.md). Published fitted pressure projection and finite-aperture sensitivity replay. Raw likelihood, covariance and selection, and the ITSM gas solution remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch dissipative SIDM collapse control (12 December 2026)
+
+[Owner](../Gates/STAT-001/SIDM_COOLING_CONTROL_V1_2026-12-12/REPORT.md). Six archive member clocks and the no-refit comparison replay. Full grid, cosmological controls and physical ITSM cooling remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
