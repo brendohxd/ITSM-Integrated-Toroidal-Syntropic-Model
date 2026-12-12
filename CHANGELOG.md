@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Nonlinear strong-lensing caustic control — 12 December 2026
+
+- Checked 768 circular power-law mock lens families. The curvature screen missed nine harmful cases. Enforcing exact image existence recovered eight of those misses. Realistic cluster posterior reproduction and held-out VENUS fitting remain open. [Control report](Theory/Gates/STAT-001/STRONG_LENS_CAUSTIC_V1_2026-12-12/REPORT.md).
+
 ## Strong-lensing likelihood controls — 12 December 2026
 
 - Reproduced the affine contrast-likelihood calibration on 2,500 matched mock catalogues and verified the same-redshift SIS mass-sheet control. Nonlinear cluster mocks and the held-out VENUS fit remain open. [Control report](Theory/Gates/STAT-001/STRONG_LENS_CONTRAST_V1_2026-12-12/REPORT.md).

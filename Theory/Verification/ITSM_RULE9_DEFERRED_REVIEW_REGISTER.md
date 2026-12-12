@@ -6616,3 +6616,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch strong-lensing contrast likelihood (12 December 2026)
 
 [Owner](../Gates/STAT-001/STRONG_LENS_CONTRAST_V1_2026-12-12/REPORT.md). Matched affine calibration and same-redshift SIS mock checks replay exactly. Nonlinear cluster and VENUS image-plane tests and the common ITSM metric solution remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch nonlinear lens caustic control (12 December 2026)
+
+[Owner](../Gates/STAT-001/STRONG_LENS_CAUSTIC_V1_2026-12-12/REPORT.md). Circular power-law image and marginalization checks replay. The fixed screen missed some harmful cases and the exact-image wall catches most of those misses. Realistic cluster posterior reproduction, held-out VENUS and an ITSM lensing solution remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
