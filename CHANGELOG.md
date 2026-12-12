@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Neutrino mass and DESI BAO control — 12 December 2026
+
+- Scored all 13 released DESI DR2 BAO measurements with their full covariance across four GR histories and seven fixed neutrino masses. Raising the mass from 0.060 to 0.131 eV changes the conditional score by +11.28 in LambdaCDM and +1.30 in MEDE. Full CMB+BAO+SN inference remains open. [Report](Theory/Gates/COS-001/NEUTRINO_BAO_CONTROL_V1_2026-12-12/REPORT.md).
+
 ## CMB acoustic compression and held-out lensing — 12 December 2026
 
 - Reproduced the full covariance acoustic Gaussian and matched the acoustic angle across three GR controls. The two alternatives changed lensing potential power by 2.41% and 1.53% RMS. The second falls below the frozen 2% threshold at both resolutions. The numerical control preserves this outcome and leaves the observational likelihood open. [Report](Theory/Gates/COS-001/CMB_ACOUSTIC_LENSING_CONTROL_V1_2026-12-12/REPORT.md).
