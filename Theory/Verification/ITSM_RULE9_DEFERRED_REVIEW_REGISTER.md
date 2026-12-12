@@ -6596,3 +6596,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch virial-pressure balance (12 December 2026)
 
 [Owner](../Gates/RES-001/RES001_EW_VIRIAL_BALANCE_V1_2026-12-12/REPORT.md). Inherits R4C1 full variation and registered B1 background. The sourced finite-region identity and periodic work replay in their declared scopes. Self-gravitating inhomogeneous and winding solutions and sustained acceleration remain open. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch Euclid metric and shear (12 December 2026)
+
+[Owner](../Gates/MAT-001/MAT001_EW_EUCLID_METRIC_V1_2026-12-12/REPORT.md). Inherits P0-B and the A04 isolated quadrupole. The static Weyl projection is conditional. The registered event has no overlap between the required Thomas-Fermi and AQUAL-locality inequalities. Physical shear, Euclid fit and canonical matching remain held. Review DEFERRED, physics_pass=false, gate_effect=NONE.

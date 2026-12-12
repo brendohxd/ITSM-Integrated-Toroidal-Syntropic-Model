@@ -1,5 +1,10 @@
 # ITSM Changelog & Archive History
 
+## Euclid shear admissibility — 12 December 2026
+
+- Derived the conditional local P0-B Weyl projection and verified shear monopole and quadrupole controls. The registered background event has no common locality and radial-elimination window. [Metric checkpoint](Theory/Gates/MAT-001/MAT001_EW_EUCLID_METRIC_V1_2026-12-12/REPORT.md).
+
+
 ## Virial pressure and periodic work — 12 December 2026
 
 - Derived the sourced moving-region stress identity and identified the weighted face term that survives on a periodic cell. The existing zero-winding B1 solution samples both acceleration and deceleration. [Pressure checkpoint](Theory/Gates/RES-001/RES001_EW_VIRIAL_BALANCE_V1_2026-12-12/REPORT.md).
