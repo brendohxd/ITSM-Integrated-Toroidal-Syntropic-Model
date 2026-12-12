@@ -1,0 +1,18 @@
+{
+  "method": "https://arxiv.org/html/2612.06929v1",
+  "scientific_source_pins": {
+    "Theory/Core/ITSM_EVIDENCE_WATCH_EXECUTION_PLAN_2026-12-12.md": "08fdab70b3fab202a3b852b242a4b2100cc080b1a1a240ae524eca539db8e824",
+    "Theory/Verification/ITSM_EW_NEUTRINO_BAO_CHECKPOINT_2026-12-12.manifest.json": "16d81085b5359f42d2097f77e5c16b13e088eac8eba15f190a414763eea35ced"
+  },
+  "sources": {
+    "des_hd.csv": ["https://raw.githubusercontent.com/des-science/DES-SN5YR/main/4_DISTANCES_COVMAT/DES-Dovekie_HD.csv", "2f57019d783eaa976df80a41b0054171a2d994ee9808d715ce850c2df5720aaf"],
+    "des_meta.csv": ["https://raw.githubusercontent.com/des-science/DES-SN5YR/main/4_DISTANCES_COVMAT/DES-Dovekie_Metadata.csv", "45ad71f8470eaecfe2b386699ef66b26b0717c50f445d5f32941988d32c75388"],
+    "des_stat.npz": ["https://raw.githubusercontent.com/des-science/DES-SN5YR/main/4_DISTANCES_COVMAT/STATONLY.npz", "ba596d4f035530e53bf5bf2c24359e2dc00ef6449661a30c83bdbE50ae26f6b2"],
+    "des_tot.npz": ["https://raw.githubusercontent.com/des-science/DES-SN5YR/main/4_DISTANCES_COVMAT/STAT%2BSYS.npz", "ffd3124b32148b1372bd95fda9299269f0352a9f8eee02d416c610e38495463b"],
+    "pantheon.dat": ["https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/main/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/Pantheon%2BSH0ES.dat", "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8"],
+    "pantheon.cov": ["https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/main/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/Pantheon%2BSH0ES_STAT%2BSYS.cov", "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc"]
+  },
+  "pantheon_alias_removals": ["7876", "17186", "580104", "AT2016fbk"],
+  "pantheon_lowz_surveys": [5,18,50,51,56,57,61,62,63,64,65,66,150],
+  "published": {"Pantheon+": {"n": 1259, "full_shift_sigma": 0.25}, "DES-Dovekie": {"n": 1746, "full_shift_sigma": 4.75, "drift_width_ratio": 1.73, "anchor_offset_mag": 0.038}}
+}

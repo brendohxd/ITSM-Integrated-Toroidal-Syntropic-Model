@@ -1,0 +1,859 @@
+{
+  "validation": "CONTROL_DISCREPANCY",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "pandas": "2.3.3"
+  },
+  "cohort": {
+    "Pantheon+": {
+      "precut": 1701,
+      "zcut": 1312,
+      "cid_unique": 1263,
+      "alias_removals": [
+        "7876",
+        "17186",
+        "580104",
+        "AT2016fbk"
+      ],
+      "groups": {
+        "low": 280,
+        "main": 979
+      }
+    },
+    "DES-Dovekie": {
+      "precut": 1820,
+      "zcut": 1813,
+      "variance_cut": 67,
+      "removed_pcc_min": 0.9999,
+      "groups": {
+        "deep": 506,
+        "low": 190,
+        "shallow": 1050
+      }
+    }
+  },
+  "checks": {
+    "DES-Dovekie/anchor-offset": true,
+    "DES-Dovekie/anchor/grid-tail": true,
+    "DES-Dovekie/anchor/omega_mean-resolution": true,
+    "DES-Dovekie/anchor/omega_sd-resolution": true,
+    "DES-Dovekie/anchor/prior-tail": true,
+    "DES-Dovekie/both/grid-tail": true,
+    "DES-Dovekie/both/omega_mean-resolution": true,
+    "DES-Dovekie/both/omega_sd-resolution": true,
+    "DES-Dovekie/both/prior-tail": true,
+    "DES-Dovekie/cohort": true,
+    "DES-Dovekie/drift-width": false,
+    "DES-Dovekie/drift/grid-tail": true,
+    "DES-Dovekie/drift/omega_mean-resolution": true,
+    "DES-Dovekie/drift/omega_sd-resolution": true,
+    "DES-Dovekie/drift/prior-tail": true,
+    "DES-Dovekie/fiducial/grid-tail": true,
+    "DES-Dovekie/fiducial/omega_mean-resolution": true,
+    "DES-Dovekie/fiducial/omega_sd-resolution": true,
+    "DES-Dovekie/fiducial/prior-tail": true,
+    "DES-Dovekie/full-off-shift": true,
+    "DES-Dovekie/full-off-sign": true,
+    "DES-Dovekie/full_off/grid-tail": true,
+    "DES-Dovekie/full_off/omega_mean-resolution": true,
+    "DES-Dovekie/full_off/omega_sd-resolution": true,
+    "DES-Dovekie/full_off/prior-tail": true,
+    "DES-Dovekie/scatter_off/grid-tail": true,
+    "DES-Dovekie/scatter_off/omega_mean-resolution": true,
+    "DES-Dovekie/scatter_off/omega_sd-resolution": true,
+    "DES-Dovekie/scatter_off/prior-tail": true,
+    "DES-Dovekie/smooth_off/grid-tail": true,
+    "DES-Dovekie/smooth_off/omega_mean-resolution": true,
+    "DES-Dovekie/smooth_off/omega_sd-resolution": true,
+    "DES-Dovekie/smooth_off/prior-tail": true,
+    "Pantheon+/anchor/grid-tail": true,
+    "Pantheon+/anchor/omega_mean-resolution": true,
+    "Pantheon+/anchor/omega_sd-resolution": true,
+    "Pantheon+/anchor/prior-tail": true,
+    "Pantheon+/both/grid-tail": true,
+    "Pantheon+/both/omega_mean-resolution": true,
+    "Pantheon+/both/omega_sd-resolution": true,
+    "Pantheon+/both/prior-tail": true,
+    "Pantheon+/cohort": true,
+    "Pantheon+/drift/grid-tail": true,
+    "Pantheon+/drift/omega_mean-resolution": true,
+    "Pantheon+/drift/omega_sd-resolution": true,
+    "Pantheon+/drift/prior-tail": true,
+    "Pantheon+/fiducial/grid-tail": true,
+    "Pantheon+/fiducial/omega_mean-resolution": true,
+    "Pantheon+/fiducial/omega_sd-resolution": true,
+    "Pantheon+/fiducial/prior-tail": true,
+    "Pantheon+/full-off-shift": true,
+    "Pantheon+/full-off-sign": true,
+    "Pantheon+/full_off/grid-tail": true,
+    "Pantheon+/full_off/omega_mean-resolution": true,
+    "Pantheon+/full_off/omega_sd-resolution": true,
+    "Pantheon+/full_off/prior-tail": true,
+    "Pantheon+/scatter_off/grid-tail": true,
+    "Pantheon+/scatter_off/omega_mean-resolution": true,
+    "Pantheon+/scatter_off/omega_sd-resolution": true,
+    "Pantheon+/scatter_off/prior-tail": true,
+    "Pantheon+/smooth_off/grid-tail": true,
+    "Pantheon+/smooth_off/omega_mean-resolution": true,
+    "Pantheon+/smooth_off/omega_sd-resolution": true,
+    "Pantheon+/smooth_off/prior-tail": true
+  },
+  "results": {
+    "Pantheon+": {
+      "standard": {
+        "fiducial": {
+          "omega_mean": 0.32903575421480513,
+          "omega_sd": 0.01943225356163299,
+          "omega_mode": 0.32839999999999997,
+          "chi2_min": 1123.881013374191,
+          "nuisance_mean": [
+            0.14804288347974315,
+            3.0894893677520723,
+            -19.302757988378033,
+            -0.014521120588024796
+          ],
+          "nuisance_sd": [
+            0.004818189189376719,
+            0.08297947556982749,
+            0.008659802518755961,
+            0.010931788904782408
+          ],
+          "log_design_gram_det": 35.5951784672046,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 1.3735635902950845e-43,
+          "shift_sigma": 0.0,
+          "width_ratio": 1.0,
+          "delta_chi2": 0.0
+        },
+        "full_off": {
+          "omega_mean": 0.3303160147412017,
+          "omega_sd": 0.019538698981655316,
+          "omega_mode": 0.32959999999999995,
+          "chi2_min": 1199.2823065612365,
+          "nuisance_mean": [
+            0.13394521939855758,
+            2.462962158479583,
+            -19.327323944648374,
+            0.026651284603543574
+          ],
+          "nuisance_sd": [
+            0.00481824561482114,
+            0.08298177684263734,
+            0.008680756559043398,
+            0.010931862805861507
+          ],
+          "log_design_gram_det": 35.5951784672046,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 6.244153402045311e-43,
+          "shift_sigma": 0.06588327608715001,
+          "width_ratio": 1.0054777702279725,
+          "delta_chi2": 75.40129318704544
+        },
+        "smooth_off": {
+          "omega_mean": 0.3091362077409047,
+          "omega_sd": 0.018928780765794642,
+          "omega_mode": 0.3086,
+          "chi2_min": 1136.9980797595333,
+          "nuisance_mean": [
+            0.14860029359455038,
+            3.091344589032791,
+            -19.324071007211995,
+            -0.011396911803197613
+          ],
+          "nuisance_sd": [
+            0.004818154171708769,
+            0.08297728588146291,
+            0.008612407683141922,
+            0.010931876391767539
+          ],
+          "log_design_gram_det": 35.5951784672046,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 1.3224928863637145e-49,
+          "shift_sigma": -1.0240472835940162,
+          "width_ratio": 0.9740908693764472,
+          "delta_chi2": 13.117066385342241
+        },
+        "scatter_off": {
+          "omega_mean": 0.3507021648589669,
+          "omega_sd": 0.02003547656450844,
+          "omega_mode": 0.35,
+          "chi2_min": 1199.783116651704,
+          "nuisance_mean": [
+            0.13338812897499874,
+            2.4611033471962607,
+            -19.305963905343027,
+            0.023522839873039415
+          ],
+          "nuisance_sd": [
+            0.004818263485347801,
+            0.08298348704666676,
+            0.008724305500005584,
+            0.010931737221911823
+          ],
+          "log_design_gram_det": 35.5951784672046,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 2.079147355293581e-37,
+          "shift_sigma": 1.1149715896533934,
+          "width_ratio": 1.0310423595988092,
+          "delta_chi2": 75.90210327751288
+        },
+        "drift": {
+          "omega_mean": 0.32920289783489487,
+          "omega_sd": 0.01944736680864291,
+          "omega_mode": 0.32839999999999997,
+          "chi2_min": 1123.8396128929717,
+          "nuisance_mean": [
+            0.14803216205624287,
+            3.0892882800273957,
+            -19.30231017555235,
+            -0.014698031346817415,
+            0.04793859870413797
+          ],
+          "nuisance_sd": [
+            0.00481847734526426,
+            0.08298529067302904,
+            0.008937562147076661,
+            0.010966600153839203,
+            0.23672372033373718
+          ],
+          "log_design_gram_det": 38.47877521940163,
+          "prior_excluded_probability_bound": 7.04076070411326e-63,
+          "endpoint_weight": 1.460903630170354e-43,
+          "shift_sigma": 0.008601350304513632,
+          "width_ratio": 1.0007777403151923,
+          "delta_chi2": -0.04140048121939799
+        },
+        "anchor": {
+          "omega_mean": 0.3255076271368924,
+          "omega_sd": 0.023576943251744243,
+          "omega_mode": 0.3242,
+          "chi2_min": 1123.7867740344948,
+          "nuisance_mean": [
+            0.1480888612152853,
+            3.089351580882603,
+            -19.305388728307946,
+            -0.014674805798484765,
+            0.004055814290832912
+          ],
+          "nuisance_sd": [
+            0.004821210614611826,
+            0.08297885373035645,
+            0.012961830013285427,
+            0.010946187710802342,
+            0.014608088300592204
+          ],
+          "log_design_gram_det": 44.445875834717306,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 3.425223106546177e-29,
+          "shift_sigma": -0.18156036646612372,
+          "width_ratio": 1.2132891935032446,
+          "delta_chi2": -0.09423933969628706
+        },
+        "both": {
+          "omega_mean": 0.3261953313244259,
+          "omega_sd": 0.024366006811588656,
+          "omega_mode": 0.3248,
+          "chi2_min": 1123.7766354353091,
+          "nuisance_mean": [
+            0.14807539629823488,
+            3.089247732342807,
+            -19.304719348842653,
+            -0.014754277467746237,
+            0.027901079868432082,
+            0.0034415310446752464
+          ],
+          "nuisance_sd": [
+            0.00482276520793574,
+            0.0829843066631413,
+            0.014308220921861075,
+            0.010969862728295605,
+            0.253286541749603,
+            0.01563198180517776
+          ],
+          "log_design_gram_det": 47.2560694300906,
+          "prior_excluded_probability_bound": 8.106420765273963e-56,
+          "endpoint_weight": 1.1903588274122082e-27,
+          "shift_sigma": -0.14617053453786494,
+          "width_ratio": 1.2538950633958823,
+          "delta_chi2": -0.10437793888195301
+        },
+        "local_projection": {
+          "sigma_omega": 0.019389488414175877,
+          "shift_sigma_fiducial": [
+            0.06492496883877887,
+            -1.0296570812235828,
+            1.0945820500623606
+          ],
+          "projected_nuisance_norm": 5.3132705198156895e-14
+        }
+      },
+      "higher": {
+        "fiducial": {
+          "omega_mean": 0.32903575421482245,
+          "omega_sd": 0.019432253561626787,
+          "omega_mode": 0.32809999999999995,
+          "chi2_min": 1123.8809628023114,
+          "nuisance_mean": [
+            0.14804288347974276,
+            3.0894893677520607,
+            -19.302757988378016,
+            -0.014521120588024482
+          ],
+          "nuisance_sd": [
+            0.004818189189376721,
+            0.08297947556982739,
+            0.008659802518754544,
+            0.0109317889047824
+          ],
+          "log_design_gram_det": 35.5951784672046,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 6.867817951484722e-44,
+          "shift_sigma": 0.0,
+          "width_ratio": 1.0,
+          "delta_chi2": 0.0
+        },
+        "full_off": {
+          "omega_mean": 0.33031601474121947,
+          "omega_sd": 0.019538698981649373,
+          "omega_mode": 0.32959999999999995,
+          "chi2_min": 1199.282306561233,
+          "nuisance_mean": [
+            0.133945219398557,
+            2.4629621584795762,
+            -19.327323944648338,
+            0.02665128460354358
+          ],
+          "nuisance_sd": [
+            0.004818245614821138,
+            0.08298177684263758,
+            0.008680756559041564,
+            0.010931862805861508
+          ],
+          "log_design_gram_det": 35.5951784672046,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 3.122076701025003e-43,
+          "shift_sigma": 0.0658832760871939,
+          "width_ratio": 1.0054777702279876,
+          "delta_chi2": 75.40134375892171
+        },
+        "smooth_off": {
+          "omega_mean": 0.3091362077409159,
+          "omega_sd": 0.018928780765803996,
+          "omega_mode": 0.30829999999999996,
+          "chi2_min": 1136.9978674926217,
+          "nuisance_mean": [
+            0.14860029359455051,
+            3.0913445890327687,
+            -19.32407100721201,
+            -0.011396911803197896
+          ],
+          "nuisance_sd": [
+            0.004818154171708774,
+            0.08297728588146148,
+            0.008612407683145043,
+            0.010931876391767553
+          ],
+          "log_design_gram_det": 35.5951784672046,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 6.612464431828264e-50,
+          "shift_sigma": -1.0240472835946601,
+          "width_ratio": 0.9740908693772395,
+          "delta_chi2": 13.11690469031032
+        },
+        "scatter_off": {
+          "omega_mean": 0.35070216485896366,
+          "omega_sd": 0.02003547656449834,
+          "omega_mode": 0.35,
+          "chi2_min": 1199.7831166517024,
+          "nuisance_mean": [
+            0.13338812897499894,
+            2.4611033471962784,
+            -19.305963905342978,
+            0.023522839873039433
+          ],
+          "nuisance_sd": [
+            0.004818263485347791,
+            0.08298348704666625,
+            0.008724305500003618,
+            0.010931737221911824
+          ],
+          "log_design_gram_det": 35.5951784672046,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 1.0395736776484982e-37,
+          "shift_sigma": 1.1149715896526924,
+          "width_ratio": 1.0310423595986185,
+          "delta_chi2": 75.90215384939097
+        },
+        "drift": {
+          "omega_mean": 0.3292028978349119,
+          "omega_sd": 0.019447366808636495,
+          "omega_mode": 0.32839999999999997,
+          "chi2_min": 1123.8396128929714,
+          "nuisance_mean": [
+            0.14803216205624248,
+            3.089288280027377,
+            -19.302310175552325,
+            -0.014698031346817141,
+            0.047938598704145095
+          ],
+          "nuisance_sd": [
+            0.004818477345264262,
+            0.08298529067302887,
+            0.008937562147075282,
+            0.010966600153839195,
+            0.23672372033373723
+          ],
+          "log_design_gram_det": 38.47877521940163,
+          "prior_excluded_probability_bound": 7.040760704115492e-63,
+          "endpoint_weight": 7.30451815087166e-44,
+          "shift_sigma": 0.008601350304502096,
+          "width_ratio": 1.0007777403151816,
+          "delta_chi2": -0.041349909339942315
+        },
+        "anchor": {
+          "omega_mean": 0.32550762713691095,
+          "omega_sd": 0.023576943251739497,
+          "omega_mode": 0.3242,
+          "chi2_min": 1123.786774034498,
+          "nuisance_mean": [
+            0.14808886121528536,
+            3.089351580882588,
+            -19.305388728307875,
+            -0.014674805798484288,
+            0.0040558142908263106
+          ],
+          "nuisance_sd": [
+            0.004821210614611829,
+            0.08297885373035649,
+            0.012961830013283705,
+            0.01094618771080233,
+            0.014608088300591364
+          ],
+          "log_design_gram_det": 44.445875834717306,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 1.7126115532756702e-29,
+          "shift_sigma": -0.18156036646611884,
+          "width_ratio": 1.2132891935033876,
+          "delta_chi2": -0.09418876781342078
+        },
+        "both": {
+          "omega_mean": 0.32619533132444156,
+          "omega_sd": 0.024366006811584354,
+          "omega_mode": 0.3248,
+          "chi2_min": 1123.7766354353073,
+          "nuisance_mean": [
+            0.14807539629823477,
+            3.0892477323428005,
+            -19.304719348842628,
+            -0.014754277467746092,
+            0.027901079868465413,
+            0.0034415310446695656
+          ],
+          "nuisance_sd": [
+            0.004822765207935743,
+            0.08298430666314144,
+            0.01430822092185925,
+            0.010969862728295601,
+            0.25328654174960064,
+            0.01563198180517663
+          ],
+          "log_design_gram_det": 47.2560694300906,
+          "prior_excluded_probability_bound": 8.10642076527071e-56,
+          "endpoint_weight": 5.951794137070656e-28,
+          "shift_sigma": -0.1461705345379973,
+          "width_ratio": 1.253895063396061,
+          "delta_chi2": -0.10432736700408896
+        },
+        "local_projection": {
+          "sigma_omega": 0.019381069672135147,
+          "shift_sigma_fiducial": [
+            0.06478558783989495,
+            -1.029313406576188,
+            1.0940989944160824
+          ],
+          "projected_nuisance_norm": 3.3601898760199464e-14
+        }
+      }
+    },
+    "DES-Dovekie": {
+      "standard": {
+        "fiducial": {
+          "omega_mean": 0.3314055063807726,
+          "omega_sd": 0.015393179942461067,
+          "omega_mode": 0.3308,
+          "chi2_min": 1628.3888788608008,
+          "nuisance_mean": [
+            0.16873398237075482,
+            3.1162173531735333,
+            -19.317858399916375,
+            0.04018722539959064
+          ],
+          "nuisance_sd": [
+            0.00435079833365558,
+            0.05561632404010544,
+            0.0107592668136676,
+            0.010186238959011426
+          ],
+          "log_design_gram_det": 36.81435128114126,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 2.4803932800325357e-65,
+          "shift_sigma": 0.0,
+          "width_ratio": 1.0,
+          "delta_chi2": 0.0
+        },
+        "full_off": {
+          "omega_mean": 0.4042846775239012,
+          "omega_sd": 0.016922725419599938,
+          "omega_mode": 0.40399999999999997,
+          "chi2_min": 1808.6922492918625,
+          "nuisance_mean": [
+            0.12909801680243702,
+            2.0060621177278546,
+            -19.3556320553926,
+            0.044607056700159124
+          ],
+          "nuisance_sd": [
+            0.004350367389682074,
+            0.05561196882312125,
+            0.010943380614383408,
+            0.010184807459058766
+          ],
+          "log_design_gram_det": 36.81435128114126,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 2.7486920580699154e-37,
+          "shift_sigma": 4.734510440048597,
+          "width_ratio": 1.0993651398123216,
+          "delta_chi2": 180.3033704310617
+        },
+        "smooth_off": {
+          "omega_mean": 0.37972525191763296,
+          "omega_sd": 0.016449680781151537,
+          "omega_mode": 0.37939999999999996,
+          "chi2_min": 1639.9527594757078,
+          "nuisance_mean": [
+            0.1697059016023407,
+            3.127491166629344,
+            -19.35723387331028,
+            0.0405459789814351
+          ],
+          "nuisance_sd": [
+            0.004350512188337279,
+            0.05561337553772479,
+            0.01090375904251519,
+            0.010185290674781808
+          ],
+          "log_design_gram_det": 36.81435128114126,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 2.0713727636701136e-45,
+          "shift_sigma": 3.1390359703113417,
+          "width_ratio": 1.0686343460311396,
+          "delta_chi2": 11.56388061490702
+        },
+        "scatter_off": {
+          "omega_mean": 0.35499723798853783,
+          "omega_sd": 0.015852969404772824,
+          "omega_mode": 0.35419999999999996,
+          "chi2_min": 1821.1062589615815,
+          "nuisance_mean": [
+            0.1281081503729487,
+            1.9945625287673383,
+            -19.316139437055412,
+            0.044199313907790284
+          ],
+          "nuisance_sd": [
+            0.004350634984062803,
+            0.05561469230914877,
+            0.010801536404837733,
+            0.01018569022706552
+          ],
+          "log_design_gram_det": 36.81435128114126,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 2.9843200427574156e-55,
+          "shift_sigma": 1.5326093566079224,
+          "width_ratio": 1.0298696867073878,
+          "delta_chi2": 192.7173801007807
+        },
+        "drift": {
+          "omega_mean": 0.3448700625787379,
+          "omega_sd": 0.023032225387633175,
+          "omega_mode": 0.3434,
+          "chi2_min": 1627.8026870340734,
+          "nuisance_mean": [
+            0.168666711334841,
+            3.1152117538602417,
+            -19.317763007264006,
+            0.03988810422371469,
+            -0.13343031865515548
+          ],
+          "nuisance_sd": [
+            0.004351558786876364,
+            0.05563010982140888,
+            0.010817687816589781,
+            0.010192995074133245,
+            0.16780910077656208
+          ],
+          "log_design_gram_det": 41.14739224798255,
+          "prior_excluded_probability_bound": 9.576118021978366e-133,
+          "endpoint_weight": 1.8485187215905133e-28,
+          "shift_sigma": 0.87470920552447,
+          "width_ratio": 1.4962616869111176,
+          "delta_chi2": -0.5861918267273722
+        },
+        "anchor": {
+          "omega_mean": 0.30117284285162316,
+          "omega_sd": 0.019629414850012815,
+          "omega_mode": 0.30019999999999997,
+          "chi2_min": 1623.2975021245343,
+          "nuisance_mean": [
+            0.16968709290694584,
+            3.1288604944639546,
+            -19.34182815952636,
+            0.04190368374817584,
+            0.03665656470331973
+          ],
+          "nuisance_sd": [
+            0.00437180394689826,
+            0.05590583808586285,
+            0.014966658592557074,
+            0.010215650650576781,
+            0.016386890471599233
+          ],
+          "log_design_gram_det": 45.629562529550455,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 1.6119925551870466e-42,
+          "shift_sigma": -1.9640297613720892,
+          "width_ratio": 1.2752020650305251,
+          "delta_chi2": -5.091376736266511
+        },
+        "both": {
+          "omega_mean": 0.3189987670379958,
+          "omega_sd": 0.023822154071775965,
+          "omega_mode": 0.31759999999999994,
+          "chi2_min": 1621.2490511404376,
+          "nuisance_mean": [
+            0.1697376189925278,
+            3.129290173298141,
+            -19.346754914432417,
+            0.041656765741221076,
+            -0.2512117312309271,
+            0.04365538899025892
+          ],
+          "nuisance_sd": [
+            0.00437198123266921,
+            0.05590670576974595,
+            0.015545252003545227,
+            0.01021683457776571,
+            0.17253139775142962,
+            0.01718158737171443
+          ],
+          "log_design_gram_det": 49.45870000013268,
+          "prior_excluded_probability_bound": 1.0636176013506665e-104,
+          "endpoint_weight": 5.108330537082278e-28,
+          "shift_sigma": -0.8059893660148569,
+          "width_ratio": 1.5475784835116577,
+          "delta_chi2": -7.139827720363201
+        },
+        "local_projection": {
+          "sigma_omega": 0.0153119638819573,
+          "shift_sigma_fiducial": [
+            4.532273376110068,
+            3.0232761040267153,
+            1.508997272083356
+          ],
+          "projected_nuisance_norm": 1.191827685461913e-13
+        }
+      },
+      "higher": {
+        "fiducial": {
+          "omega_mean": 0.331405506380769,
+          "omega_sd": 0.01539317994245771,
+          "omega_mode": 0.3308,
+          "chi2_min": 1628.388878860803,
+          "nuisance_mean": [
+            0.1687339823707549,
+            3.1162173531735298,
+            -19.317858399916418,
+            0.040187225399590555
+          ],
+          "nuisance_sd": [
+            0.004350798333655584,
+            0.055616324040105435,
+            0.010759266813666025,
+            0.01018623895901141
+          ],
+          "log_design_gram_det": 36.81435128114126,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 1.2401966400184634e-65,
+          "shift_sigma": 0.0,
+          "width_ratio": 1.0,
+          "delta_chi2": 0.0
+        },
+        "full_off": {
+          "omega_mean": 0.4042846775238662,
+          "omega_sd": 0.016922725419605,
+          "omega_mode": 0.40369999999999995,
+          "chi2_min": 1808.6919485677738,
+          "nuisance_mean": [
+            0.12909801680243652,
+            2.0060621177278595,
+            -19.355632055392615,
+            0.04460705670016027
+          ],
+          "nuisance_sd": [
+            0.004350367389682066,
+            0.05561196882312126,
+            0.010943380614384433,
+            0.010184807459058764
+          ],
+          "log_design_gram_det": 36.81435128114126,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 1.3743460290382705e-37,
+          "shift_sigma": 4.7345104400475915,
+          "width_ratio": 1.0993651398128903,
+          "delta_chi2": 180.30306970697075
+        },
+        "smooth_off": {
+          "omega_mean": 0.37972525191764805,
+          "omega_sd": 0.016449680781133406,
+          "omega_mode": 0.37909999999999994,
+          "chi2_min": 1639.9525617517488,
+          "nuisance_mean": [
+            0.1697059016023407,
+            3.127491166629346,
+            -19.357233873310236,
+            0.040545978981434604
+          ],
+          "nuisance_sd": [
+            0.004350512188337279,
+            0.05561337553772471,
+            0.010903759042507021,
+            0.010185290674781773
+          ],
+          "log_design_gram_det": 36.81435128114126,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 1.035686381832448e-45,
+          "shift_sigma": 3.1390359703132416,
+          "width_ratio": 1.0686343460301948,
+          "delta_chi2": 11.563682890945756
+        },
+        "scatter_off": {
+          "omega_mean": 0.354997237988562,
+          "omega_sd": 0.01585296940478533,
+          "omega_mode": 0.3545,
+          "chi2_min": 1821.1060250863877,
+          "nuisance_mean": [
+            0.12810815037294795,
+            1.9945625287673285,
+            -19.316139437055366,
+            0.04419931390778934
+          ],
+          "nuisance_sd": [
+            0.004350634984062808,
+            0.05561469230914877,
+            0.010801536404843794,
+            0.010185690227065525
+          ],
+          "log_design_gram_det": 36.81435128114126,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 1.4921600213830748e-55,
+          "shift_sigma": 1.5326093566100596,
+          "width_ratio": 1.029869686708425,
+          "delta_chi2": 192.71714622558466
+        },
+        "drift": {
+          "omega_mean": 0.3448700625787502,
+          "omega_sd": 0.02303222538764423,
+          "omega_mode": 0.34369999999999995,
+          "chi2_min": 1627.802671421494,
+          "nuisance_mean": [
+            0.16866671133484049,
+            3.115211753860242,
+            -19.317763007264038,
+            0.03988810422371407,
+            -0.13343031865521576
+          ],
+          "nuisance_sd": [
+            0.0043515587868763715,
+            0.05563010982140887,
+            0.010817687816591927,
+            0.010192995074133246,
+            0.16780910077660088
+          ],
+          "log_design_gram_det": 41.14739224798255,
+          "prior_excluded_probability_bound": 9.540174909082738e-133,
+          "endpoint_weight": 9.242593607969632e-29,
+          "shift_sigma": 0.8747092055256921,
+          "width_ratio": 1.4962616869121619,
+          "delta_chi2": -0.5862074393089642
+        },
+        "anchor": {
+          "omega_mean": 0.30117284285162005,
+          "omega_sd": 0.0196294148500143,
+          "omega_mode": 0.2999,
+          "chi2_min": 1623.297481748408,
+          "nuisance_mean": [
+            0.16968709290694603,
+            3.128860494463955,
+            -19.341828159526337,
+            0.04190368374817559,
+            0.036656564703321
+          ],
+          "nuisance_sd": [
+            0.004371803946898262,
+            0.055905838085863024,
+            0.01496665859255889,
+            0.0102156506505768,
+            0.016386890471600014
+          ],
+          "log_design_gram_det": 45.629562529550455,
+          "prior_excluded_probability_bound": 0.0,
+          "endpoint_weight": 8.059962775952007e-43,
+          "shift_sigma": -1.964029761372485,
+          "width_ratio": 1.2752020650308997,
+          "delta_chi2": -5.091397112395043
+        },
+        "both": {
+          "omega_mean": 0.3189987670379921,
+          "omega_sd": 0.023822154071777856,
+          "omega_mode": 0.31729999999999997,
+          "chi2_min": 1621.2489259497625,
+          "nuisance_mean": [
+            0.16973761899252787,
+            3.129290173298137,
+            -19.34675491443238,
+            0.041656765741220736,
+            -0.25121173123091367,
+            0.043655388990260245
+          ],
+          "nuisance_sd": [
+            0.004371981232669216,
+            0.05590670576974601,
+            0.015545252003546272,
+            0.010216834577765713,
+            0.17253139775143114,
+            0.017181587371714623
+          ],
+          "log_design_gram_det": 49.45870000013268,
+          "prior_excluded_probability_bound": 1.0635887397210631e-104,
+          "endpoint_weight": 2.5541652685497708e-28,
+          "shift_sigma": -0.8059893660150362,
+          "width_ratio": 1.547578483512118,
+          "delta_chi2": -7.139952911040609
+        },
+        "local_projection": {
+          "sigma_omega": 0.015311967043693486,
+          "shift_sigma_fiducial": [
+            4.53227406616433,
+            3.023276696151803,
+            1.5089973700125296
+          ],
+          "projected_nuisance_norm": 1.2250831787260493e-13
+        }
+      }
+    }
+  },
+  "physics_pass": false,
+  "gate_effect": "NONE",
+  "Rule9_cleared": false
+}

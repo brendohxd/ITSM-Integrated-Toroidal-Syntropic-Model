@@ -6652,3 +6652,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch neutrino BAO control (12 December 2026)
 
 [Owner](../Gates/COS-001/NEUTRINO_BAO_CONTROL_V1_2026-12-12/REPORT.md). Exact replay of the public DESI DR2 full-covariance score at fixed angle and early densities for four GR histories. This conditional comparison leaves the original joint posterior and action-derived ITSM predictions open. Inherit the Evidence Watch programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch SN bias-template control (12 December 2026)
+
+[Owner](../Gates/COS-001/SN_BIAS_TEMPLATE_V1_2026-12-12/REPORT.md). Exact scientific receipt replay on both public cohorts. The DES drift-only posterior width remains outside the frozen reproduction tolerance. Exact spline implementation, joint CPL inference and action-derived ITSM predictions remain open. Inherit Evidence Watch programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.

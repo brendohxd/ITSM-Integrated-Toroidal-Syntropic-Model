@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Supernova selection-bias control — 12 December 2026
+
+- Reconstructed both public supernova cohorts and full-covariance fits. Bias removal shifted matter density by +4.73 fiducial standard deviations in DES-Dovekie and +0.07 in Pantheon+. The DES drift-only uncertainty ratio fell below the registered reproduction tolerance. [Report](Theory/Gates/COS-001/SN_BIAS_TEMPLATE_V1_2026-12-12/REPORT.md).
+
 ## Neutrino mass and DESI BAO control — 12 December 2026
 
 - Scored all 13 released DESI DR2 BAO measurements with their full covariance across four GR histories and seven fixed neutrino masses. Raising the mass from 0.060 to 0.131 eV changes the conditional score by +11.28 in LambdaCDM and +1.30 in MEDE. Full CMB+BAO+SN inference remains open. [Report](Theory/Gates/COS-001/NEUTRINO_BAO_CONTROL_V1_2026-12-12/REPORT.md).
