@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Three-torus optics v0.7.1 — 13 December 2026
+
+- Restored the observational motivation in a dedicated introduction. [Revision note](papers/T3-Illusion/REVISION_NOTES_v0.7.1.md).
+
 ## Three-torus optics v0.7.0 — 13 December 2026
 
 - Rewrote T3 Illusion as a scoped static-optics note and preserved v0.6.1. [Revision note](papers/T3-Illusion/REVISION_NOTES_v0.7.0.md).

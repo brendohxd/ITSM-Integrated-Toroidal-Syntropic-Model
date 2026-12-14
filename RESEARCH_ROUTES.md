@@ -934,6 +934,8 @@ Entries are grouped by date in chronological order. Each route outcome and its e
 
 ### 13 December 2026
 
+- **A06 · Three-torus optics introduction** — v0.7.1 restores the observational motivation and retains the static ray result. [Revision note](papers/T3-Illusion/REVISION_NOTES_v0.7.1.md)
+
 - **A06 · Three-torus optics** — Rewrote the historical T3 Illusion paper as a v0.7.0 static light-path and multiple-imaging methods draft. The previous edition remains preserved. Cosmological selection and any physical ITSM photon effect remain open. [Revision note](papers/T3-Illusion/REVISION_NOTES_v0.7.0.md)
 
 - **A13 / A14 · Paper checkpoint** — P1 rc9, P2 rc6, Thermodynamics v0.7.2 and R4C1 v0.1.3 built and digest-checked. P2 peak sampling explains the main threshold discrepancy; the original 18/19 failure and continuous-peak uncertainty are retained. Independent paper reviews and release decisions remain open. [Current paper tracker](papers/PAPER_STATUS.md) · [P2 threshold report](Theory/Verification/P2_THRESHOLD_V1_2026-12-13/REPORT.md)

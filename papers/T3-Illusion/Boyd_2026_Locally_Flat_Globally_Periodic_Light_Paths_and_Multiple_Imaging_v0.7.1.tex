@@ -1,0 +1,179 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Locally Flat, Globally Periodic: Light Paths and Multiple Imaging on a Flat Three-Torus},pdfauthor={Brendon Boyd}}
+\title{Locally Flat, Globally Periodic: Light Paths and Multiple Imaging on a Flat Three-Torus}
+\author{Brendon Boyd\\Independent Researcher, Burswood, Western Australia\\
+\href{https://orcid.org/0009-0007-4177-2612}{ORCID 0009-0007-4177-2612}}
+\date{Version 0.7.1 --- 13 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+An observer may receive light from several emission events of the same
+source in a locally flat space with periodic identifications. We give an
+exact finite-lookback enumeration of these rays on a static rectangular
+three-torus, including their arrival directions and emission times. A
+registered unit-cell example has 19 geometric images within the specified
+lookback window. The quotient creates multiple paths without ray bending
+at coordinate faces. The model admits a ray in every direction, and the
+finite catalogue is set by the assumed emission history. This provides
+a geometric control for comparisons with rotating observers, ordinary
+foregrounds and proposed optical effects.
+\end{abstract}
+
+\section{Introduction}
+The original \emph{T3 Illusion} manuscript began with familiar visual
+experiences: a horizon that looks level, celestial objects tracing arcs,
+and a sky that can appear dome-shaped. These observations are worth
+taking seriously as observations. The physical question is what an
+observer can infer from them. A small patch of a curved surface can
+look nearly flat, and the apparent motion of the sky depends on the
+observer's motion and frame. A terrestrial horizon is set by the
+observer's line of sight and the Earth's surface, with atmospheric
+refraction affecting what is visible. These effects can be studied
+locally.
+
+The question about the universe is different: could space be locally
+flat while its global identifications change what arrives on an
+observer's sky? A flat three-torus gives a precise way to ask this.
+Two light rays can join the same source and observer along different
+paths around the periodic directions. The observer can then receive
+light from different emission times, potentially from different
+directions. This is a global effect even though each ray is locally
+straight.
+
+We test that distinction with an exact static calculation. We ask
+which image paths can arrive in a finite lookback window and whether
+the periodic identifications themselves create any angular boundary.
+The source and observer are held fixed, and the metric contains
+neither a planet nor an extra optical medium.
+
+\section{Geometry and observers}
+Local curvature and global identifications describe different properties
+of a spatial geometry. Here we assume the static spacetime
+\(\mathbb{R}_t\times (\mathbb{R}^3/\Lambda)\), where
+\(\Lambda=\{(n_xL_x,n_yL_y,n_zL_z):\mathbf n\in\mathbb Z^3\}\)
+with \(L_i>0\). On the covering space,
+\[
+  ds^2=-c^2dt^2+d\mathbf x\cdot d\mathbf x .
+\]
+The spatial quotient identifies translations in \(\Lambda\), which
+are isometries. The faces of a rectangular cell serve as coordinate cuts.
+The physical metric and tangent transport extend smoothly across them.
+The source at \(\mathbf s\) and observer at \(\mathbf o\) are at rest
+in these coordinates, at distinct positions modulo \(\Lambda\). Light
+follows metric null geodesics in geometric optics.
+
+\section{Rays, arrival directions and a complete finite catalogue}
+Fix the reception event at \(t=0\). A lift of the observer can be joined
+to each lattice lift of the source. Define
+\begin{align}
+  \mathbf d_{\mathbf n} &= \mathbf s-\mathbf o+(n_xL_x,n_yL_y,n_zL_z),\
+  r_{\mathbf n}&=|\mathbf d_{\mathbf n}|,&
+  \widehat{\mathbf N}_{\mathbf n}&=\mathbf d_{\mathbf n}/r_{\mathbf n}.
+\end{align}
+The past-directed path is \(t=-\lambda/c\) and
+\(\mathbf x=\mathbf o+\lambda\widehat{\mathbf N}_{\mathbf n}\) for
+\(0\leq\lambda\leq r_{\mathbf n}\). Its temporal and spatial tangent
+norms cancel, and both tangents are constant on the cover. The observed
+source direction is \(+\widehat{\mathbf N}_{\mathbf n}\) in the
+observer's stationary orthonormal frame, and the emission time is
+\(-r_{\mathbf n}/c\). The measured frequency ratio is one for this static
+source and observer since their four-velocities agree and the ray's time
+component is conserved.
+
+If the source emits continuously from \(-D/c\) to zero, the finite
+catalogue consists of the lifts satisfying \(0<r_{\mathbf n}\leq D\).
+Writing \(\delta_i=s_i-o_i\), membership requires
+\[
+  \left\lceil\frac{-D-\delta_i}{L_i}\right\rceil
+   \le n_i \le
+  \left\lfloor\frac{D-\delta_i}{L_i}\right\rfloor ,
+  \qquad i=x,y,z .
+\]
+Enumerate those integer triples and then apply the spherical distance
+cut. This gives all allowed lifts in the stated time window. It does
+not assume that their angular directions are distinct in every geometry
+or that their brightness suffices for detection.
+
+\section{Registered unit-cell example}
+Set \(L_i=L_{\rm ref}\), \(D=1.6L_{\rm ref}\),
+\(\mathbf o/L_{\rm ref}=(0.50,0.50,0.50)\), and
+\(\mathbf s/L_{\rm ref}=(0.68,0.61,0.57)\).
+There are 19 lifts in the distance cut, including the direct image.
+Table~\ref{tab:paths} lists the first four by increasing lookback time.
+Longitude is \(\operatorname{atan2}(N_y,N_x)\) and latitude is
+\(\arcsin N_z\). The full lookback range is
+\(0.222261\) to \(1.596684\) in units of \(L_{\rm ref}/c\).
+
+\begin{table}[h]
+\centering
+\caption{The first four image paths in the registered static example.
+Angles are measured in the stationary observer's spatial frame.}
+\label{tab:paths}
+\begin{tabular}{rrrr}
+\toprule
+Lattice index & Lookback & Longitude & Latitude \\
+\midrule
+$(0,0,0)$ & 0.222261 & $31.43^\circ$ & $18.36^\circ$ \\
+$(-1,0,0)$ & 0.830301 & $172.36^\circ$ & $4.84^\circ$ \\
+$(0,-1,0)$ & 0.910714 & $-78.57^\circ$ & $4.41^\circ$ \\
+$(0,0,-1)$ & 0.953625 & $31.43^\circ$ & $-77.22^\circ$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The archived control checks completeness against an independent oversized
+lattice enumeration. It also checks the null condition, wrapped endpoints,
+translation of both endpoints together, and recovery of the direct ray
+when the cell is large enough at fixed source separation and depth.
+
+\section{What the geometry can distinguish}
+For every unit direction \(\widehat{\mathbf N}\), the straight null
+line \((t,\mathbf x)=(-\lambda/c,\mathbf o+\lambda\widehat{\mathbf N})\)
+projects smoothly for all \(\lambda\geq0\). Thus translation-only
+periodicity supplies no physical dome or angular wall in this model.
+A finite emission window limits which source events are visible. A
+continuously emitting source viewed by a stationary observer gives fixed
+image directions under these assumptions. A terrestrial horizon involves
+an opaque surface and observer geometry, which are absent here.
+
+The half-turn and quarter-turn spaces are distinct flat quotients with
+rotational identifications. Their image catalogues require those
+identifications explicitly. Cosmic microwave background circle searches
+constrain candidate spatial identifications and leave observationally
+allowed cases~\cite{compact}. The unit cell here is a dimensionless fixture
+whose periods have no inferred cosmic calibration.
+
+To confront data, specify the cosmological background, topology lengths
+and orientation, observer motion, source identity and evolution, foregrounds
+and survey completeness. That forward model determines which angular
+separations, relative emission epochs and detectable counterimages can
+test a proposed configuration. A modified optical response from the
+plenum additionally requires an admissible spacetime solution and a
+photon propagation law derived from its couplings.
+
+\section*{Reproducibility and edition history}
+The \href{https://github.com/brendohxd/ITSM-Integrated-Toroidal-Syntropic-Model/blob/29d83ce87a5a17784cfb994d4c5b60d24562f31d/Theory/Verification/ITSM_T3_ILLUSION_OPTICS_CONTROL_V1_2026-10-31.md}{archived optics report}
+links the executable, full image catalogue and verification receipt.
+The earlier \emph{T3 Illusion} v0.6.1 and the first scoped optics edition
+v0.7.0 remain preserved.
+This edition concerns the static null geometry and its observational
+dependencies.
+
+\section*{Declaration on the use of artificial-intelligence tools}
+Artificial-intelligence-assisted tools were used for drafting and
+verification support.
+
+\begin{thebibliography}{1}
+\bibitem{compact}
+Y.~Akrami et al. (COMPACT Collaboration),
+\emph{Promise of Future Searches for Cosmic Topology},
+Phys. Rev. Lett. \textbf{132}, 171501 (2024),
+\href{https://doi.org/10.1103/PhysRevLett.132.171501}{doi:10.1103/PhysRevLett.132.171501}.
+\end{thebibliography}
+\end{document}
