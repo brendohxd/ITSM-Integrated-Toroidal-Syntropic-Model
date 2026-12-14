@@ -89,6 +89,7 @@ See [Paper status](papers/PAPER_STATUS.md) for reviewed scope, remaining require
 | P2 — Rectangular-T³ Casimir stress | `0.2.0-rc6` | [Paper directory](papers/P2-Rectangular-T3-Casimir/README.md) |
 | Covariant entropy accounting | `0.7.2-conditional-draft` | [Paper directory](papers/Syntropic-Thermodynamics/README.md) |
 | R4C1 — Covariant exchange model | `0.1.3-conditional-draft` | [Paper directory](papers/R4C1-Covariant-Exchange-Model/README.md) |
+| Three-torus optics | `0.7.3` | [Paper status and revision history](papers/PAPER_STATUS.md#other-retained-manuscripts) |
 
 These are research drafts and release candidates, not accepted journal publications.
 
