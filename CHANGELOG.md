@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Three-torus optics v0.7.2 — 13 December 2026
+
+- Expanded the argument from observer motivation through the exact catalogue to cosmological uses and observational limits. [Revision note](papers/T3-Illusion/REVISION_NOTES_v0.7.2.md).
+
 ## Three-torus optics v0.7.1 — 13 December 2026
 
 - Restored the observational motivation in a dedicated introduction. [Revision note](papers/T3-Illusion/REVISION_NOTES_v0.7.1.md).
