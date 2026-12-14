@@ -1,0 +1,340 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Locally Flat, Globally Periodic: Light Paths and Multiple Imaging on a Flat Three-Torus},pdfauthor={Brendon Boyd}}
+\title{Locally Flat, Globally Periodic: Light Paths and Multiple Imaging on a Flat Three-Torus}
+\author{Brendon Boyd\\Independent Researcher, Burswood, Western Australia\\
+\href{https://orcid.org/0009-0007-4177-2612}{ORCID 0009-0007-4177-2612}}
+\date{Version 0.7.3 --- 13 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+An observer may receive light from several emission events of the same
+source in a locally flat space with periodic identifications. We give an
+exact finite-lookback enumeration of these rays on a static rectangular
+three-torus, including their arrival directions and emission times. A
+registered unit-cell example has 19 geometric images within the specified
+lookback window. The quotient creates multiple paths without ray bending
+at coordinate faces. The model admits a ray in every direction, and the
+finite catalogue is set by the assumed emission history. This provides
+a geometric control for comparisons with rotating observers, ordinary
+foregrounds and proposed optical effects. We state how the catalogue
+relates to comoving null propagation, matched circles and a survey
+comparison with explicit source selection.
+\end{abstract}
+
+\section{Introduction}
+In recent years, some observers have challenged the conventional
+account of Earth's shape by pointing to direct visual experiences:
+a horizon that appears flat, daily arcs traced by the Sun and Moon,
+and a sky that can look like a bounded dome. These experiences
+deserve a clear geometric explanation. Dismissing the questions
+can alienate inquisitive observers and leave them unsure which
+features of their experience a model actually explains.
+
+Observers who start from these experiences are doing something
+valuable. They are paying close attention to what they see,
+reasoning about it, and asking for explanations they can evaluate
+without relying on authority alone. These are useful habits of
+scientific inquiry. Applying them rigorously requires distinguishing
+an observation from the geometry inferred from it. A small portion
+of a curved surface can look nearly flat. The apparent motion of
+celestial objects depends on the observer's motion and reference
+frame. A terrestrial horizon depends on the surface and the line
+of sight, with atmospheric refraction affecting what is visible.
+
+A core motivation of this paper is to offer a mathematical bridge
+for these observers. Spherical Earth and the global topology of
+space concern different scales. The latter gives an opportunity
+to carry the same observational curiosity into a genuine research
+question. The three-torus provides a concrete example in which
+readers can calculate what an observer would see, compare that
+prediction with alternatives, and identify the evidence that could
+distinguish them.
+
+The question about the universe is different: could space be locally
+flat while its global identifications change what arrives on an
+observer's sky? A flat three-torus gives a precise way to ask this.
+Two light rays can join the same source and observer along different
+paths around the periodic directions. The observer can then receive
+light from different emission times, potentially from different
+directions. This is a global effect even though each ray is locally
+straight.
+
+We test that distinction with an exact static calculation. We ask
+which image paths can arrive in a finite lookback window and whether
+the periodic identifications themselves create any angular boundary.
+The source and observer are held fixed, and the metric contains
+neither a planet nor an extra optical medium.
+
+\section{Relation to cosmic topology searches}
+Locally Euclidean spatial geometry admits both simply connected and compact
+realizations~\cite{review}. Which realization applies is a global question.
+Cosmic crystallography looks for repetitions of discrete sources through
+statistics such as spatial pair separations~\cite{crystallography}.
+Matched CMB circles instead follow when copies of the last-scattering
+surface intersect, allowing the same region to be viewed from two
+directions~\cite{circles}. These are two ways of testing the global
+identifications using light received by a local observer.
+
+The covering-space construction used here is established. Our contribution
+is a fully specified finite-lookback example with sky and time outputs,
+an explicit completeness rule and a direct-image control. These give a
+benchmark for testing how an optical catalogue changes when a more
+realistic observer, background or detection model is introduced. We use
+only a rectangular translational quotient in the calculation.
+
+\section{Geometry and observers}
+Local curvature and global identifications describe different properties
+of a spatial geometry. Here we assume the static spacetime
+\(\mathbb{R}_t\times (\mathbb{R}^3/\Lambda)\), where
+\(\Lambda=\{(n_xL_x,n_yL_y,n_zL_z):\mathbf n\in\mathbb Z^3\}\)
+with \(L_i>0\). On the covering space,
+\[
+  ds^2=-c^2dt^2+d\mathbf x\cdot d\mathbf x .
+\]
+The spatial quotient identifies translations in \(\Lambda\), which
+are isometries. The faces of a rectangular cell serve as coordinate cuts.
+The physical metric and tangent transport extend smoothly across them.
+The source at \(\mathbf s\) and observer at \(\mathbf o\) are at rest
+in these coordinates, at distinct positions modulo \(\Lambda\). Light
+follows metric null geodesics in geometric optics.
+
+\section{Rays, arrival directions and a complete finite catalogue}
+Fix the reception event at \(t=0\). A lift of the observer can be joined
+to each lattice lift of the source. Define
+\begin{align}
+  \mathbf d_{\mathbf n} &= \mathbf s-\mathbf o+(n_xL_x,n_yL_y,n_zL_z),\
+  r_{\mathbf n}&=|\mathbf d_{\mathbf n}|,&
+  \widehat{\mathbf N}_{\mathbf n}&=\mathbf d_{\mathbf n}/r_{\mathbf n}.
+\end{align}
+The past-directed path is \(t=-\lambda/c\) and
+\(\mathbf x=\mathbf o+\lambda\widehat{\mathbf N}_{\mathbf n}\) for
+\(0\leq\lambda\leq r_{\mathbf n}\). Its temporal and spatial tangent
+norms cancel, and both tangents are constant on the cover. The observed
+source direction is \(+\widehat{\mathbf N}_{\mathbf n}\) in the
+observer's stationary orthonormal frame, and the emission time is
+\(-r_{\mathbf n}/c\). The measured frequency ratio is one for this static
+source and observer since their four-velocities agree and the ray's time
+component is conserved.
+
+If the source emits continuously from \(-D/c\) to zero, the finite
+catalogue consists of the lifts satisfying \(0<r_{\mathbf n}\leq D\).
+Writing \(\delta_i=s_i-o_i\), membership requires
+\[
+  \left\lceil\frac{-D-\delta_i}{L_i}\right\rceil
+   \le n_i \le
+  \left\lfloor\frac{D-\delta_i}{L_i}\right\rfloor ,
+  \qquad i=x,y,z .
+\]
+Enumerate those integer triples and then apply the spherical distance
+cut. This gives all allowed lifts in the stated time window. It does
+not assume that their angular directions are distinct in every geometry
+or that their brightness suffices for detection.
+
+\section{Registered unit-cell example}
+Set \(L_i=L_{\rm ref}\), \(D=1.6L_{\rm ref}\),
+\(\mathbf o/L_{\rm ref}=(0.50,0.50,0.50)\), and
+\(\mathbf s/L_{\rm ref}=(0.68,0.61,0.57)\).
+There are 19 lifts in the distance cut, including the direct image.
+Table~\ref{tab:paths} lists the first four by increasing lookback time.
+Longitude is \(\operatorname{atan2}(N_y,N_x)\) and latitude is
+\(\arcsin N_z\). The full lookback range is
+\(0.222261\) to \(1.596684\) in units of \(L_{\rm ref}/c\).
+
+\begin{table}[h]
+\centering
+\caption{The first four image paths in the registered static example.
+Angles are measured in the stationary observer's spatial frame.}
+\label{tab:paths}
+\begin{tabular}{rrrr}
+\toprule
+Lattice index & Lookback & Longitude & Latitude \\
+\midrule
+$(0,0,0)$ & 0.222261 & $31.43^\circ$ & $18.36^\circ$ \\
+$(-1,0,0)$ & 0.830301 & $172.36^\circ$ & $4.84^\circ$ \\
+$(0,-1,0)$ & 0.910714 & $-78.57^\circ$ & $4.41^\circ$ \\
+$(0,0,-1)$ & 0.953625 & $31.43^\circ$ & $-77.22^\circ$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The archived control checks completeness against an independent oversized
+lattice enumeration. It also checks the null condition, wrapped endpoints,
+translation of both endpoints together, and recovery of the direct ray
+when the cell is large enough at fixed source separation and depth.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\linewidth]{T3_Static_Image_Catalogue_v0.7.2.pdf}
+\caption{The 19 directions from the registered static catalogue.
+Colour represents source lookback time and the ring identifies the
+direct image. The longitude--latitude view is not equal area.
+No detection or flux weighting is applied.}
+\label{fig:catalogue}
+\end{figure}
+
+Figure~\ref{fig:catalogue} shows the full set of directions associated
+with the tabulated example.
+
+\paragraph{Direct-image control.}
+Increase the three periods while keeping \(\mathbf s-\mathbf o\) and
+\(D\) fixed. Every nonzero winding eventually has a displacement
+component larger than \(D\). Only the direct image then remains,
+provided it is within the window. This recovers the finite-lookback
+catalogue on the simply connected cover. Relabelling the observer or
+source by a lattice translation permutes the winding labels and
+preserves the unordered catalogue.
+
+\paragraph{Comparing paths.}
+For two retained paths the angular separation is
+\(\arccos(\widehat{\mathbf N}_{\mathbf n}\cdot
+\widehat{\mathbf N}_{\mathbf m})\). In the example the direct path
+and the \((-1,0,0)\) path are separated by approximately
+\(135.05^\circ\), and their lookbacks differ by
+\(0.60804L_{\rm ref}/c\). For a simultaneous observation of a steady
+source, the difference is between emission times. If the source
+emits a single recognizable flash, the same difference is instead
+between reception times for an observer at rest. The two cases put
+different demands on source matching and observation duration.
+
+\section{What the geometry can distinguish}
+For every unit direction \(\widehat{\mathbf N}\), the straight null
+line \((t,\mathbf x)=(-\lambda/c,\mathbf o+\lambda\widehat{\mathbf N})\)
+projects smoothly for all \(\lambda\geq0\). Thus translation-only
+periodicity supplies no physical dome or angular wall in this model.
+A finite emission window limits which source events are visible. A
+continuously emitting source viewed by a stationary observer gives fixed
+image directions under these assumptions. A terrestrial horizon involves
+an opaque surface and observer geometry, which are absent here.
+
+The period in this benchmark is a reference length with no inferred
+cosmic calibration. An optical effect from a proposed plenum would
+require an admissible metric and a photon propagation law derived from
+its couplings. The next section develops the conventional optical baseline
+that such a proposal would need to distinguish itself from.
+
+\section{From a static control to observations}
+\subsection{Expansion and source history}
+Consider a prescribed flat FLRW quotient with comoving source and observer
+and \(ds^2=-c^2dt^2+a^2(t)d\mathbf x^2\). With \(d\eta=dt/a(t)\),
+the metric is conformal to the static metric, so unparameterized
+null rays in comoving coordinates retain the directions derived above.
+For each lift \(\mathbf n\), the emission time and redshift satisfy
+\begin{equation}
+ r_{\mathbf n}=c\int_{t_{{\rm e},\mathbf n}}^{t_o}\frac{dt}{a(t)},
+ \qquad 1+z_{\mathbf n}=\frac{a(t_o)}{a(t_{{\rm e},\mathbf n})}.
+\end{equation}
+Here the periods and \(r_{\mathbf n}\) are comoving lengths.
+This uses the usual distance and redshift relations~\cite{hogg}.
+Different lifts observed today may show a galaxy at different stages
+of its history and different redshifts. A counterpart can be fainter
+or even precede the source's formation. The unit-cell catalogue uses
+the static limit. The expanding relations are kinematic and assume
+an independently specified scale factor.
+
+\subsection{CMB and other flat quotients}
+In the thin-shell approximation, two copies of the observer separated
+by \(d\) see last scattering on spheres of comoving radius
+\(\chi_*\). When \(0<d<2\chi_*\), their intersection lies in the
+perpendicular bisector plane and projects to a circle of angular
+radius \(\alpha\) satisfying \(\cos\alpha=d/(2\chi_*)\).
+This geometry motivates searches for paired patterns. Real comparisons
+depend on the CMB transfer functions, foregrounds, masks and the
+identification used~\cite{circles,planck,compactlimits}. The half-turn
+and quarter-turn spaces have rotational holonomies, which rotate the
+identification of patterns and change the dependence on observer
+position. The identity tangent transport used across translation
+cuts here must be replaced by the specified rotation in those
+comparisons. The CMB eigenmode and covariance calculations of
+COMPACT provide a complementary test~\cite{compactmodes,compact}.
+
+\subsection{An observational comparison}
+First specify the quotient, orientation, lengths, observer model
+and source population. Use a reference image to propose a source
+identification, then propagate its lifts to predict candidate
+directions and emission epochs. Fit the geometry on one subset
+and test the resulting candidate images on a held-out field or
+subset of sources. Model depth, targeting, masks, redshift errors
+and the probability of identifying the source at different epochs.
+Chance alignments and gravitational lensing provide control
+populations under the same selection. In the flat control,
+translation changes the permitted endpoints while local curvature
+focusing is absent. Both topology and foreground deflection could
+contribute in a perturbed cosmology.
+
+A mismatch in positions or emission epochs can reject a particular
+identification under the specified model. Missing predicted images
+constrain a configuration only when their detection probability is
+quantified. Without a survey mask and source histories, the
+benchmark count gives neither a likelihood nor a constraint on
+the size of the real universe.
+
+\section{Conclusion}
+The static calculation makes the distinction between a local
+optical measurement and a global spatial identification explicit.
+A rectangular quotient changes which light paths reach the
+observer while each path keeps its local straight-line form.
+The complete example and direct-image limit provide checks for
+future implementations. The all-direction result rules out an
+optical wall from the translation identifications alone. An
+observational or ITSM-specific claim requires the additional
+physical and survey inputs above.
+
+\section*{Reproducibility and edition history}
+The \href{https://github.com/brendohxd/ITSM-Integrated-Toroidal-Syntropic-Model/blob/29d83ce87a5a17784cfb994d4c5b60d24562f31d/Theory/Verification/ITSM_T3_ILLUSION_OPTICS_CONTROL_V1_2026-10-31.md}{archived optics report}
+links the executable, full image catalogue and verification receipt.
+The sky figure is generated from the archived catalogue by the
+companion plotting script.
+The earlier \emph{T3 Illusion} v0.6.1 and the first scoped optics edition
+v0.7.0, v0.7.1 and v0.7.2 remain preserved.
+This edition concerns the static null geometry and its observational
+dependencies.
+
+\section*{Declaration on the use of artificial-intelligence tools}
+Artificial-intelligence-assisted tools were used for drafting and
+verification support.
+
+\begin{thebibliography}{9}
+\bibitem{review}
+M.~Lachièze-Rey and J.-P.~Luminet, \emph{Cosmic Topology},
+Phys. Rep. \textbf{254}, 135--214 (1995),
+\href{https://arxiv.org/abs/gr-qc/9605010}{arXiv:gr-qc/9605010}.
+\bibitem{crystallography}
+R.~Lehoucq, M.~Lachièze-Rey and J.-P.~Luminet,
+\emph{Cosmic Crystallography}, Astron. Astrophys. \textbf{313}, 339--346 (1996),
+\href{https://arxiv.org/abs/gr-qc/9604050}{arXiv:gr-qc/9604050}.
+\bibitem{circles}
+N.~J.~Cornish, D.~N.~Spergel and G.~D.~Starkman,
+\emph{Circles in the sky: finding topology with the microwave background radiation},
+Class. Quantum Grav. \textbf{15}, 2657--2670 (1998),
+\href{https://arxiv.org/abs/astro-ph/9801212}{arXiv:astro-ph/9801212}.
+\bibitem{hogg}
+D.~W.~Hogg, \emph{Distance measures in cosmology} (1999),
+\href{https://arxiv.org/abs/astro-ph/9905116}{arXiv:astro-ph/9905116}.
+\bibitem{planck}
+Planck Collaboration, \emph{Planck 2015 results. XVIII. Background geometry
+and topology}, Astron. Astrophys. \textbf{594}, A18 (2016),
+\href{https://arxiv.org/abs/1502.01593}{arXiv:1502.01593}.
+\bibitem{compactlimits}
+P.~Petersen et al. (COMPACT Collaboration),
+\emph{Cosmic topology. Part I. Limits on orientable Euclidean manifolds
+from circle searches}, including erratum,
+\href{https://arxiv.org/abs/2211.02603v4}{arXiv:2211.02603v4}.
+\bibitem{compactmodes}
+J.~R.~Eskilt et al. (COMPACT Collaboration),
+\emph{Cosmic topology. Part IIa. Eigenmodes, correlation matrices, and
+detectability of orientable Euclidean manifolds},
+\href{https://arxiv.org/abs/2306.17112v3}{arXiv:2306.17112v3}.
+
+\bibitem{compact}
+Y.~Akrami et al. (COMPACT Collaboration),
+\emph{Promise of Future Searches for Cosmic Topology},
+Phys. Rev. Lett. \textbf{132}, 171501 (2024),
+\href{https://doi.org/10.1103/PhysRevLett.132.171501}{doi:10.1103/PhysRevLett.132.171501}.
+\end{thebibliography}
+\end{document}
