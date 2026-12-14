@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Three-torus optics v0.7.0 — 13 December 2026
+
+- Rewrote T3 Illusion as a scoped static-optics note and preserved v0.6.1. [Revision note](papers/T3-Illusion/REVISION_NOTES_v0.7.0.md).
+
 ## Four versioned paper revisions — 13 December 2026
 
 - P1 rc9 adds the matched spherical and distinct angular response example. P2 rc6 records the threshold sampling check and retains the 18/19 sensitivity failure. Thermodynamics v0.7.2 adds the matched-equilibrium entropy ledger. R4C1 v0.1.3 adds periodic work and aligned tensor timing. [Paper status and remaining requirements](papers/PAPER_STATUS.md).
