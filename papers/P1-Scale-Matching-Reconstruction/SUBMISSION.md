@@ -14,8 +14,8 @@ cosmology paper. Its narrow claims remain subject to author and independent revi
 | File | Role |
 |------|------|
 | `main.tex` + `references.bib` | Source |
-| `Boyd_2026_Present-Epoch_Scale_Matching_Cobs_Hygiene_v0.2.0-rc7.pdf` | Current local review PDF |
-| `ITSM_P1_source_v0.2.0-rc7_2026-10-17.zip` | Portable rc7 source bundle |
+| `Boyd_2026_Present-Epoch_Scale_Matching_Cobs_Hygiene_v0.2.0-rc9.pdf` | Current local review PDF |
+| `ITSM_P1_source_v0.2.0-rc7_2026-10-17.zip` | Archived rc7 source bundle. Build a fresh rc9 package before delivery. |
 | `CoverLetter.txt` | arXiv comment / journal cover letter |
 | Figure via `\graphicspath` | Bundle `itsm_t3_fundamental_domain.pdf` in `figures/`; the projection illustration is not included in rc7 |
 

@@ -46,7 +46,7 @@ Zenodo: & \href{https://doi.org/10.5281/zenodo.18808348}{doi:10.5281/zenodo.1880
 \end{tabular}%
 }
 
-\date{Version 0.2.0-rc8 --- November 13, 2026}
+\date{Version 0.2.0-rc9 --- December 13, 2026}
 
 \begin{abstract}
 The coincidence \(2\pi\azero\sim c\Hzero\) is a standard observation in the
@@ -657,6 +657,20 @@ inferences require a follow-up with a specified geometry-dependent response,
 matching inputs, data selection, and nuisance model.
 
 % =============================================================================
+\paragraph{Matched radial forces and angular response.}
+A separate static control pairs two force prescriptions that agree over
+the entire spherical acceleration curve. With a regular interior, decaying
+exterior, and common isolated Plummer source, a quadrupolar perturbation
+distinguishes their test-particle force coefficients. This gives an explicit
+case where matching the spherical normalization leaves angular response
+undetermined. The comparison is conditional on its force prescriptions and
+does not determine \(\Cobs\) or establish an observational fit.
+\href{https://github.com/brendohxd/ITSM-Integrated-Toroidal-Syntropic-Model/blob/72b6e5276b2f5426e43811336cb8f00d37b82eaa/Theory/Gates/MAT-001/MAT001_A04_ISOLATED_QUADRUPOLE_V1_2026-12-12/REPORT.md}{The quadrupole calculation} specifies the boundary conditions.
+Likewise, changing from angular coordinates of period \(2\pi\) to turns of
+period one rescales the metric and coordinate gradient together. The
+\href{https://github.com/brendohxd/ITSM-Integrated-Toroidal-Syntropic-Model/blob/d826e559a5534329ad49a9abe737548be5f24e49/Theory/Gates/RES-001/RES001_T2_PERIODIC_HARMONIC_PROJECTION_V1_NOTE_2026-12-06.md}{periodic force control} verifies that the measured
+orthonormal gradient is invariant under this relabelling.
+
 \section{Evaluation criteria, retained results, and a reconstruction path}
 \label{sec:path}
 

@@ -1,5 +1,7 @@
 # R4C1 manuscript readiness
 
+Current candidate: 0.1.3-conditional-draft
+
 ## Locally complete
 
 - [x] Complete conditional action stated in one place
@@ -11,6 +13,7 @@
 - [x] Coefficient non-identifiability and compact-domain obstructions included
 - [x] GR approaches and defective scalar zero branch reported
 - [x] Stability ledger and falsification table included
+- [x] Periodic work and aligned tensor timing controls summarized
 - [x] Claim-level ordering and reversible-reservoir scope made explicit
 - [x] AI-tool use disclosed and author responsibility stated
 
@@ -40,7 +43,7 @@
 
 ## Solo-author correction - 30 October 2026
 
-Current candidate: v0.1.2-conditional-draft. Unsupported acknowledgment and
+Current candidate: v0.1.3-conditional-draft. Unsupported acknowledgment and
 unconfirmed author-review assertion removed; scientific body unchanged.
 The v0.1.1 review package remains historical and is not a new independent
 review of this revision. Author cold read, AI-use declaration confirmation,

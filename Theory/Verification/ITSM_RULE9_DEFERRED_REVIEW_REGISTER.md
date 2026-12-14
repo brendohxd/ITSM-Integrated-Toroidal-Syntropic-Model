@@ -6680,3 +6680,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch merger-burst selection (12 December 2026)
 
 [Owner](../Gates/COS-001/LRD_MERGER_SELECTION_V1_2026-12-12/REPORT.md). Reproduced the colour and brightness window for a specified merger burst. The windows exclude all envelope time in six of 36 fixtures, and the two residence-time integrals agree within 3.59e-13 burst decay times. Population inference remains open. Exact replay verified. Inherit Evidence Watch programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## P2 sampled threshold follow-up (13 December 2026)
+
+[Owner](P2_THRESHOLD_V1_2026-12-13/REPORT.md). The mesh/tolerance discrimination and opposite-sign sampled brackets replay. The original 18/19 FAIL remains, and continuous peak precision and physical extension remain open. Inherit the P2 sensitivity review. Review DEFERRED, physics_pass=false, gate_effect=NONE.

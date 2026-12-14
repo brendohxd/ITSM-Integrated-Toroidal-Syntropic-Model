@@ -6,7 +6,7 @@ $PaperDir = $PSScriptRoot
 $Version = (Get-Content -Raw -LiteralPath (Join-Path $PaperDir "VERSION")).Trim()
 if (-not $Version) { throw "VERSION file is empty" }
 
-$SourceName = "ITSM_Covariant_Entropy_Accounting_v0.7.1-conditional-draft.tex"
+$SourceName = "ITSM_Covariant_Entropy_Accounting_v$Version.tex"
 $JobStem = "Boyd_2026_Covariant_Entropy_Accounting_Interacting_Sectors_v$Version"
 $PdfName = "$JobStem.pdf"
 $SidecarName = "$PdfName.sha256"

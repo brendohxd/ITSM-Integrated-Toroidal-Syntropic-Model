@@ -44,7 +44,7 @@ Gate: & \texttt{Analysis/Casimir/CBR-001/} \\
 \end{tabular}%
 }
 
-\date{Version 0.2.0-rc5 --- November 13, 2026}
+\date{Version 0.2.0-rc6 --- December 13, 2026}
 
 \begin{abstract}
 Compact spatial topology can source anisotropic vacuum stress.
@@ -537,6 +537,15 @@ the relative difference is \(8.74\times10^{-5}\), above the registered
 no-attractor conclusion are unchanged.  This release candidate remains on
 publication hold pending deferred external review and explicit operator
 approval; artifact hashes are provenance records, not scientific clearance.
+
+At \(r_0=1.5\), a follow-up varied the output-time sampling and the
+ODE tolerance independently. Tightening the tolerance on the original
+mesh shifted the threshold by only \(1.2\times10^{-9}\) in amplitude.
+Refining the sampling moved the estimate from \(0.67573\) to approximately
+\(0.67567\). The 32,001-to-64,001 point shift still exceeds the registered
+relative threshold tolerance. These are sampled estimates, without a
+validated bound on the continuous peak. The follow-up preserves the
+original 18/19 result.
 
 \section*{Declaration on the use of artificial-intelligence tools}
 

@@ -81,12 +81,14 @@ in its [historical checkpoint archive](CHANGELOG.md#readme-checkpoint-archive).
 
 ### Retained paper drafts
 
+See [Paper status](papers/PAPER_STATUS.md) for reviewed scope, remaining requirements and research dependencies.
+
 | Paper | Version | Read the scope and source |
 |---|---|---|
-| P1 — Present-epoch scale matching | `0.2.0-rc8` | [Paper directory](papers/P1-Scale-Matching-Reconstruction/README.md) |
-| P2 — Rectangular-T³ Casimir stress | `0.2.0-rc5` | [Paper directory](papers/P2-Rectangular-T3-Casimir/README.md) |
-| Covariant entropy accounting | `0.7.1-conditional-draft` | [Paper directory](papers/Syntropic-Thermodynamics/README.md) |
-| R4C1 — Covariant exchange model | `0.1.2-conditional-draft` | [Paper directory](papers/R4C1-Covariant-Exchange-Model/README.md) |
+| P1 — Present-epoch scale matching | `0.2.0-rc9` | [Paper directory](papers/P1-Scale-Matching-Reconstruction/README.md) |
+| P2 — Rectangular-T³ Casimir stress | `0.2.0-rc6` | [Paper directory](papers/P2-Rectangular-T3-Casimir/README.md) |
+| Covariant entropy accounting | `0.7.2-conditional-draft` | [Paper directory](papers/Syntropic-Thermodynamics/README.md) |
+| R4C1 — Covariant exchange model | `0.1.3-conditional-draft` | [Paper directory](papers/R4C1-Covariant-Exchange-Model/README.md) |
 
 These are research drafts and release candidates, not accepted journal publications.
 

@@ -17,8 +17,8 @@ scale, or a complete compact-cosmology calculation.
 
 | Item | Value |
 |------|-------|
-| Version | `0.2.0-rc4` |
-| PDF | `Boyd_2026_Anisotropic_Casimir_Rectangular_T3_Instantaneous-Closure-Control_v0.2.0-rc4.pdf` |
+| Version | `0.2.0-rc6` |
+| PDF | `Boyd_2026_Anisotropic_Casimir_Rectangular_T3_Instantaneous-Closure-Control_v0.2.0-rc6.pdf` |
 | Result | Bounded negative result; no attractor in the declared closure |
 | Sensitivity suite | `FAIL`, 18/19 checks; one threshold-amplitude bound missed |
 | Rule-9 status | Deferred; not cleared |
@@ -26,7 +26,7 @@ scale, or a complete compact-cosmology calculation.
 
 ## Local preparation checklist
 
-The current rc4 revision addresses the 9 October local referee issues; see
+The earlier rc4 revision addressed the 9 October local referee issues; see
 the [revision report](../ReleasePackages/2026-10-17/P1_P2_rc4/P1_P2_RC4_REVISION_REPORT_2026-10-17.md)
 for the new verification record. No external review or author proofread is
 certified by these checks. Threshold precision remains uncertified; the

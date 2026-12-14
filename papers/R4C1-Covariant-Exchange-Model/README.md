@@ -1,8 +1,12 @@
 # R4C1 covariant finite-density exchange model
 
-Current version: 0.1.2-conditional-draft  
-Canonical PDF: Boyd_2026_Covariant_Finite-Density_Exchange_Model_v0.1.2-conditional-draft.pdf  
+Current version: 0.1.3-conditional-draft\
+Canonical PDF: Boyd_2026_Covariant_Finite-Density_Exchange_Model_v0.1.3-conditional-draft.pdf\
 Status: conditional theory manuscript; not canonically promoted; not submitted
+
+## Current revision
+
+Added periodic work and the aligned tensor timing comparison. The stability, validity-window and matching holds remain open. [Revision notes](REVISION_NOTES_v0.1.3.md).
 
 ## Main contribution
 

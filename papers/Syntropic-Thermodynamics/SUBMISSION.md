@@ -1,6 +1,6 @@
 # Thermodynamics manuscript readiness
 
-Current candidate: 0.7.1-conditional-draft
+Current candidate: 0.7.2-conditional-draft
 
 ## Present product
 
@@ -19,7 +19,8 @@ avoids heat death, or accelerates the Universe.
 - [x] Historical v0.6.0 preserved rather than overwritten
 - [x] Reader-facing structure revised: universal problem first, explicit R4C1
   bridge, and claim-tiered methodological conditions
-- [x] AI-tool use disclosed and author responsibility stated
+- [x] AI-tool use disclosed
+- [x] Worked two-mode entropy ledger and matched equilibrium comparator added
 
 ## Still required before submission
 

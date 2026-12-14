@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Four versioned paper revisions — 13 December 2026
+
+- P1 rc9 adds the matched spherical and distinct angular response example. P2 rc6 records the threshold sampling check and retains the 18/19 sensitivity failure. Thermodynamics v0.7.2 adds the matched-equilibrium entropy ledger. R4C1 v0.1.3 adds periodic work and aligned tensor timing. [Paper status and remaining requirements](papers/PAPER_STATUS.md).
+
 ## Research route consolidation — 12 December 2026
 
 - Updated the research-route opening and current handoff to the signed December checkpoints. Preserved the 1 December material and its anchor. [Research routes](RESEARCH_ROUTES.md).

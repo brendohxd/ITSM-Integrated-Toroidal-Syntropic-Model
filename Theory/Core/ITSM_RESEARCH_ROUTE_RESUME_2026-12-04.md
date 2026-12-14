@@ -235,6 +235,8 @@ common-domain recovery can be supplied. Proceed to H4.
 
 - **A12.3 / Merger selection:** Reproduced the colour and brightness window for a specified merger burst. The windows exclude all envelope time in six of 36 fixtures, and the two residence-time integrals agree within 3.59e-13 burst decay times. Population inference remains open. Next, link delayed merger rates and the evolving mass and stellar luminosity histories to the common survey cuts. [Report](../Gates/COS-001/LRD_MERGER_SELECTION_V1_2026-12-12/REPORT.md)
 
+- **A13 / A14 (13 December):** P1 rc9, P2 rc6, Thermodynamics v0.7.2 and R4C1 v0.1.3 are local review candidates. The paper tracker records package, review and physics dependencies. [Paper status](../../papers/PAPER_STATUS.md)
+
 ## 3. Deliver a reproducible checkpoint
 
 Keep the standing Rule-9 deferral and all substantive holds. R-tau remains

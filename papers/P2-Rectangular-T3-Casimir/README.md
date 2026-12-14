@@ -1,8 +1,8 @@
 # P2 — Anisotropic Casimir on rectangular $T^3$ (instantaneous-closure control)
 
 **Directory:** `papers/P2-Rectangular-T3-Casimir/`  
-**VERSION:** see `VERSION` (currently `0.2.0-rc5`)
-**Current PDF candidate:** `Boyd_2026_Anisotropic_Casimir_Rectangular_T3_Instantaneous-Closure-Control_v0.2.0-rc5.pdf`
+**VERSION:** see `VERSION` (currently `0.2.0-rc6`)
+**Current PDF candidate:** `Boyd_2026_Anisotropic_Casimir_Rectangular_T3_Instantaneous-Closure-Control_v0.2.0-rc6.pdf`
 (written directly by the build script with a matching `.sha256` sidecar; see
 `papers/PAPERS_NAMING.md`)
 
@@ -11,6 +11,10 @@
 **Science source:** `Analysis/Casimir/CBR-001/` (Stages 1–3B)  
 **Claim firewall:** `papers/Selective-Publishing-Plan/ITSM_Selective_Publishing_Plan.md`  
 **Master plan:** `Theory/Core/ITSM_Master_Research_Plan.md`
+
+## Current revision
+
+Added the 1.5 initial-shape threshold follow-up. The output grid explains the large shift. The continuous peak remains uncertified, and the original 18/19 FAIL is preserved. [Revision notes](REVISION_NOTES_v0.2.0-rc6.md).
 
 ## v0.2.0-rc2 editorial revision
 

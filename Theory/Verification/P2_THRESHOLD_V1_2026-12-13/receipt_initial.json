@@ -1,0 +1,124 @@
+{
+  "source_pins_relative_to_CBR001": {
+    "cbr001_stage3b_ratio_test.py": "63d6b0c3ac76fb93d68388205fa6cdea9563796faec48ccaacf1b81eff0e21c5",
+    "stage2_outputs/cbr001_stage2_scan.csv": "fe648629545f40a29ca3bdc93a5978c59d85210d9157918eb191d45e2056a4d9",
+    "stage3b_outputs/cbr001_stage3b_summary.json": "9a5e80d2f713f01b02b7ea14c2460a344bcb2fcfdf814ea6696677d465c2ce3b"
+  },
+  "cases": [
+    {
+      "samples": 2001,
+      "rtol": 1e-10,
+      "atol": 1e-14,
+      "threshold": 0.6757299265901654,
+      "peak_N": 0.28,
+      "q_at_20": 1.0,
+      "sign_bracket": [
+        0.6757299255901654,
+        0.6757299275901654
+      ],
+      "bracket_scores": [
+        -1.4862511221735986e-10,
+        1.4862466812815e-10
+      ]
+    },
+    {
+      "samples": 4001,
+      "rtol": 1e-12,
+      "atol": 1e-15,
+      "threshold": 0.6756708783745076,
+      "peak_N": 0.275,
+      "q_at_20": 1.0,
+      "sign_bracket": [
+        0.6756708773745076,
+        0.6756708793745075
+      ],
+      "bracket_scores": [
+        -1.4873768883205685e-10,
+        1.4873768883205685e-10
+      ]
+    },
+    {
+      "samples": 8001,
+      "rtol": 1e-12,
+      "atol": 1e-15,
+      "threshold": 0.6756708783745076,
+      "peak_N": 0.275,
+      "q_at_20": 1.0,
+      "sign_bracket": [
+        0.6756708773745076,
+        0.6756708793745075
+      ],
+      "bracket_scores": [
+        -1.4873768883205685e-10,
+        1.4873768883205685e-10
+      ]
+    },
+    {
+      "samples": 16001,
+      "rtol": 1e-12,
+      "atol": 1e-15,
+      "threshold": 0.6756691348721559,
+      "peak_N": 0.27625,
+      "q_at_20": 1.0,
+      "sign_bracket": [
+        0.6756691338721559,
+        0.6756691358721558
+      ],
+      "bracket_scores": [
+        -1.4871104347946584e-10,
+        1.4871215370249047e-10
+      ]
+    },
+    {
+      "samples": 32001,
+      "rtol": 1e-12,
+      "atol": 1e-15,
+      "threshold": 0.6756686170210893,
+      "peak_N": 0.275625,
+      "q_at_20": 1.0,
+      "sign_bracket": [
+        0.6756686160210893,
+        0.6756686180210892
+      ],
+      "bracket_scores": [
+        -1.4872592046799582e-10,
+        1.4872414411115642e-10
+      ]
+    },
+    {
+      "samples": 64001,
+      "rtol": 1e-12,
+      "atol": 1e-15,
+      "threshold": 0.6756685293131189,
+      "peak_N": 0.2759375,
+      "q_at_20": 1.0,
+      "sign_bracket": [
+        0.675668528313119,
+        0.6756685303131189
+      ],
+      "bracket_scores": [
+        -1.48719481174453e-10,
+        1.4871837095142837e-10
+      ]
+    },
+    {
+      "samples": 64001,
+      "rtol": 2e-13,
+      "atol": 2e-16,
+      "threshold": 0.6756685294136693,
+      "peak_N": 0.2759375,
+      "q_at_20": 1.0,
+      "sign_bracket": [
+        0.6756685284136693,
+        0.6756685304136693
+      ],
+      "bracket_scores": [
+        -1.4980394702490685e-10,
+        1.4917844737283303e-10
+      ]
+    }
+  ],
+  "prior_release_sensitivity": "FAIL_18_OF_19",
+  "physics_pass": false,
+  "gate_effect": "NONE"
+}

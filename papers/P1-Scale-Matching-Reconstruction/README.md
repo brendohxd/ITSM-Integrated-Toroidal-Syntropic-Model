@@ -1,8 +1,8 @@
 # P1 — Present-epoch scale matching and $C_{\mathrm{obs}}$ hygiene
 
 **Directory:** `papers/P1-Scale-Matching-Reconstruction/`  
-**VERSION:** see `VERSION` (currently `0.2.0-rc8`)
-**Canonical PDF:** `Boyd_2026_Present-Epoch_Scale_Matching_Cobs_Hygiene_v0.2.0-rc8.pdf`
+**VERSION:** see `VERSION` (currently `0.2.0-rc9`)
+**Canonical PDF:** `Boyd_2026_Present-Epoch_Scale_Matching_Cobs_Hygiene_v0.2.0-rc9.pdf`
 
 (the build script writes this named PDF directly and emits its `.sha256`
 sidecar; see `papers/PAPERS_NAMING.md`)
@@ -11,6 +11,10 @@ sidecar; see `papers/PAPERS_NAMING.md`)
 **Status:** Local release candidate for author/external review; not submitted
 
 **Title:** *Present-epoch scale matching, the weak-field invariant $C_{\mathrm{obs}}$, and constraints on a cubic $T^3$ geometric construction*
+
+## Current revision
+
+Added the isolated quadrupole comparison and radians-versus-turns invariance check. The force normalization and physical matching remain open. [Revision notes](REVISION_NOTES_v0.2.0-rc9.md).
 
 ## Claims (allowed)
 

@@ -1,9 +1,15 @@
 # Covariant entropy accounting for interacting ITSM sectors
 
-Current version: 0.7.1-conditional-draft  
-Canonical source: ITSM_Covariant_Entropy_Accounting_v0.7.1-conditional-draft.tex  
-Canonical PDF: Boyd_2026_Covariant_Entropy_Accounting_Interacting_Sectors_v0.7.1-conditional-draft.pdf  
+Current version: 0.7.2-conditional-draft\
+Canonical source: ITSM_Covariant_Entropy_Accounting_v0.7.2-conditional-draft.tex\
+Canonical PDF: Boyd_2026_Covariant_Entropy_Accounting_Interacting_Sectors_v0.7.2-conditional-draft.pdf\
 Status: conditional manuscript; local author/external-review draft; not submitted
+
+## v0.7.2 worked thermodynamic control
+
+Adds a matched-equilibrium comparison to the entropy-accounting note.
+The same phase and velocity variances coexist with different bath heat
+and entropy rates. See [revision notes](REVISION_NOTES_v0.7.2.md).
 
 ## v0.7.1 structural refinement
 
