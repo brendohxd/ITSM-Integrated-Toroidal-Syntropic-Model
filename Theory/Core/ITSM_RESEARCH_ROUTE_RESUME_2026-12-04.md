@@ -241,6 +241,8 @@ common-domain recovery can be supplied. Proceed to H4.
 
 - **A13 / A14 (13 December):** P1 rc9, P2 rc6, Thermodynamics v0.7.2 and R4C1 v0.1.3 are local review candidates. The paper tracker records package, review and physics dependencies. [Paper status](../../papers/PAPER_STATUS.md)
 
+- **17 December Evidence Watch:** Five source-checked additions are queued. Weyl and quadratic GR ringdown are the highest-priority observational controls in this batch. [Scope and prerequisites](ITSM_EXTERNAL_EVIDENCE_WATCH_2026-12-17.md)
+
 ## 3. Deliver a reproducible checkpoint
 
 Keep the standing Rule-9 deferral and all substantive holds. R-tau remains

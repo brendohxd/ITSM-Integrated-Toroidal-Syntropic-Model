@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Evidence Watch intake — 18 December 2026
+
+- Recorded five 17 December comparison targets, led by cosmological Weyl tomography and quadratic GR ringdown. Added dependencies and scope to the research routes. [Evidence note](Theory/Core/ITSM_EXTERNAL_EVIDENCE_WATCH_2026-12-17.md).
+
 ## R4C1 Gate 1 entry decision — 14 December 2026
 
 - Parked the registered unchanged R4C1 candidate as undecided. The existing scoped exclusions stand. [Entry decision](Theory/Core/ITSM_R4C1_GATE1_ENTRY_V1_2026-12-14.md).
