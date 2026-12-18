@@ -4,7 +4,7 @@ Use [RESEARCH_ROUTES.md](../../RESEARCH_ROUTES.md), the [master plan](ITSM_Maste
 
 ## Current decision pointer · 14 December 2026
 
-Use the [R4C1 decision charter](ITSM_R4C1_PARENT_ACTION_DECISION_CHARTER_V1_2026-12-14.md) and its Gate 1 entry record for the next bounded core-theory decision. A09.2 remains parked at the first-overlap obstruction. The December evidence-watch objective remains paused.
+Use the [R4C1 decision charter](ITSM_R4C1_PARENT_ACTION_DECISION_CHARTER_V1_2026-12-14.md). The [Gate 1 entry assessment](ITSM_R4C1_GATE1_ENTRY_V1_2026-12-14.md) parks the registered candidate as undecided. A new on-shell method or a separate action decision is required for the next core calculation. A09.2 remains parked at the first-overlap obstruction. The December evidence-watch objective remains paused.
 
 ## 1. Preserved A09.2 continuation plan
 

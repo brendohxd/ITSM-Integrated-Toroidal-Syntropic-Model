@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## R4C1 Gate 1 entry decision — 14 December 2026
+
+- Parked the registered unchanged R4C1 candidate as undecided. The existing scoped exclusions stand. [Entry decision](Theory/Core/ITSM_R4C1_GATE1_ENTRY_V1_2026-12-14.md).
+
 ## R4C1 parent-action decision charter — 14 December 2026
 
 - Focused the next core decision on one registered unchanged R4C1 preparation and specified admission, rejection and park criteria. Preserved the moving-chart obstruction and paused broader dependent comparisons in the work order. [Charter](Theory/Core/ITSM_R4C1_PARENT_ACTION_DECISION_CHARTER_V1_2026-12-14.md).
