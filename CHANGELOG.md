@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## BAO phase-diagram control — 18 December 2026
+
+- Added a six-bin acoustic-anchor phase fit and covariance controls. The free slope interval is broader than the published interval, and the original inference remains open. [Report](Theory/Gates/COS-001/BAO_PHASE_DIAGRAM_V1_2026-12-18/REPORT.md).
+
 ## O19/O28 gravity-selected cluster control — 18 December 2026
 
 - Added the joint luminosity and temperature residuals, an M200/Y200 pressure comparison and centroid offsets for the two purposefully selected follow-up clusters. [Report](Theory/Gates/STAT-001/GRAVITY_SELECTED_CLUSTER_CONTROL_V1_2026-12-18/REPORT.md).

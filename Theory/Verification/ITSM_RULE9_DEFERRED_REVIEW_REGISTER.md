@@ -6700,3 +6700,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch O19/O28 gravity-selected cluster control (18 December 2026)
 
 [Owner](../Gates/STAT-001/GRAVITY_SELECTED_CLUSTER_CONTROL_V1_2026-12-18/REPORT.md). Reuse the conditional residuals and matched-aperture diagnostic at stated scope. Population selection and joint ITSM metric and gas modelling remain open. Inherit Evidence Watch programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch BAO phase-diagram control (18 December 2026)
+
+[Owner](../Gates/COS-001/BAO_PHASE_DIAGRAM_V1_2026-12-18/REPORT.md). Use the public-input acoustic-anchor and coefficient-flexibility calculations within their registered scope. The published posterior and action-derived ITSM BAO prediction remain open. Inherit Evidence Watch programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
