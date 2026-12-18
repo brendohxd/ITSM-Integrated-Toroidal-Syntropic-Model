@@ -1,8 +1,8 @@
 # ITSM research routes
 
-## Latest checkpoint — 12 December 2026
+## Latest checkpoint — 18 December 2026
 
-**Evidence Watch is paused at the signed [merger-selection checkpoint](Theory/Gates/COS-001/LRD_MERGER_SELECTION_V1_2026-12-12/REPORT.md).** The [execution plan](Theory/Core/ITSM_EVIDENCE_WATCH_EXECUTION_PLAN_2026-12-12.md) and [working handoff](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md) retain the open tasks.
+**Evidence Watch completed the [Weyl posterior control](Theory/Gates/COS-001/WEYL_TOMOGRAPHIC_COMPRESSION_V1_2026-12-18/REPORT.md).** The [execution plan](Theory/Core/ITSM_EVIDENCE_WATCH_EXECUTION_PLAN_2026-12-12.md) and [working handoff](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md) retain the open tasks. The table below summarizes the preceding core and observational checkpoint.
 
 | Route | What changed | What remains open |
 |---|---|---|
@@ -43,7 +43,7 @@ decisions.
 
 ## Current handoff
 
-**Evidence Watch queue.** Run the [Weyl tomography GR baseline and quadratic GR ringdown controls](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md#queued-evidence-watch-controls) in that order when the observational programme resumes. The first tasks are input checks at Medium. [Evidence and prerequisites](Theory/Core/ITSM_EXTERNAL_EVIDENCE_WATCH_2026-12-17.md)
+**Evidence Watch queue.** The [Weyl posterior control](Theory/Gates/COS-001/WEYL_TOMOGRAPHIC_COMPRESSION_V1_2026-12-18/REPORT.md) is complete. The next independent control is [quadratic GR ringdown](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md#queued-evidence-watch-controls).
 
 **14 December decision priority.** Start with the [R4C1 parent-action charter](Theory/Core/ITSM_R4C1_PARENT_ACTION_DECISION_CHARTER_V1_2026-12-14.md). The [Gate 1 entry assessment](Theory/Core/ITSM_R4C1_GATE1_ENTRY_V1_2026-12-14.md) parks the registered unchanged vortical B1-frame candidate as undecided. No distinct proposed method controls the characteristic obstruction and forced tails together. A09.2 is parked at the first overlap pending a different method that controls both strong reconstruction and ordinary Schur work. New broad fits remain downstream. The native Evidence Watch goal is paused.
 
@@ -533,7 +533,7 @@ comparators.
 | A12.2 | AMIGA/GHASP gas–halo comparison, J1351+0039 pressure support and central mass-deficit controls | Separate catalog preparation from tests that require an admitted force law. Forward-model the observer's halo inference or gas dynamics as applicable. |
 | A12.3 | JWST luminosity functions and small-scale growth | ZENITH-z13 source and conditional selection and LRD width, compaction, masked-wing and burst-selection controls replay. Derive the physical transfer function, obtain joint population and selection inputs, and test complete merger, virial and scattering and SIDM forward models. [ZENITH report](Theory/Gates/COS-001/ZENITH_Z13_SELECTION_V1_2026-12-12/REPORT.md) · [LRD report](Theory/Gates/COS-001/LRD_WIDTH_AND_COMPACTION_V1_2026-12-12/REPORT.md) · [Wing control](Theory/Gates/COS-001/GN28074_WING_CONTROL_V1_2026-12-12/REPORT.md) · [Burst selection](Theory/Gates/COS-001/LRD_MERGER_SELECTION_V1_2026-12-12/REPORT.md) |
 | A12.4 | DESI void catalogues | Reproduce survey selection, redshift-space treatment and reconstruction in comparable mocks. ITSM inference depends on its structure evolution. |
-| A12.5 | Thermogravity and interacting-dark-energy controls | First derive the background and, where required, perturbations under A11. Use common likelihoods and early-only and zero-exchange comparators. |
+| A12.5 · Weyl tomography | 🔴 **High** · Compressed GR control complete | The full eight-bin covariance gives $A_J=0.9362\pm0.0398$. Full likelihood replay awaits SACC inputs, and the ITSM comparison requires the A11 Weyl response. [Report](Theory/Gates/COS-001/WEYL_TOMOGRAPHIC_COMPRESSION_V1_2026-12-18/REPORT.md) |
 | A12.5 · Weyl tomography | 🔴 **High** · First queued observational control | Audit the galaxy–CMB lensing data vector and reproduce the GR benchmark across redshift bins when the matching data and covariance are available. An ITSM comparison requires the A11 Weyl response. [Execution queue](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md#queued-evidence-watch-controls) |
 | A12.5 · BAO phase diagram | 🟠 **Medium** · Supernova-independent trajectory with early-ruler inputs | Reproduce the GR control and propagate the radial/transverse covariance. An ITSM comparison requires distances and both sound horizons. |
 | A12.5 · Full-shape–BAO covariance | 🟠 **Medium** · Shared-volume likelihood control | Inventory overlap and validate covariance blocks on matching mocks before any joint parameter or evidence comparison. |
@@ -967,4 +967,5 @@ Entries are grouped by date in chronological order. Each route outcome and its e
 
 ### 18 December 2026
 
+- **A12.5 · Weyl tomography** — Recovered the published central amplitudes to the displayed precision from the released posterior compression. The diagonal approximation lowered the uncertainty by 17.3%. Full likelihood and ITSM response remain open. [Report](Theory/Gates/COS-001/WEYL_TOMOGRAPHIC_COMPRESSION_V1_2026-12-18/REPORT.md)
 - **A11 / A12 · Observational queue** — Weyl GR baseline first, quadratic GR ringdown second. Added input checks and acceptance criteria to the [handoff](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md#queued-evidence-watch-controls).

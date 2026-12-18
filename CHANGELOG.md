@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Weyl tomography compressed GR control — 18 December 2026
+
+- Replayed the eight-bin posterior comparison, LRG1 sensitivity and covariance control. The underlying likelihood and same-action ITSM prediction remain open. [Report](Theory/Gates/COS-001/WEYL_TOMOGRAPHIC_COMPRESSION_V1_2026-12-18/REPORT.md).
+
 ## Evidence Watch intake — 18 December 2026
 
 - Recorded five 17 December comparison targets, led by cosmological Weyl tomography and quadratic GR ringdown. Added dependencies and scope to the research routes. [Evidence note](Theory/Core/ITSM_EXTERNAL_EVIDENCE_WATCH_2026-12-17.md).

@@ -248,7 +248,11 @@ common-domain recovery can be supplied. Proceed to H4.
 The order below applies when the observational programme resumes. Start
 with the input checks at Medium. [Evidence and source links](ITSM_EXTERNAL_EVIDENCE_WATCH_2026-12-17.md)
 
-1. **A12.5 / A11 · Weyl tomography.** Locate the exact tomographic galaxy
+1. **A12.5 / A11 · Weyl tomography.** The posterior-level control is
+   complete and replayed. The full-covariance result is 0.9362 ± 0.0398.
+   Full likelihood replay awaits SACC inputs. [Report](../Gates/COS-001/WEYL_TOMOGRAPHIC_COMPRESSION_V1_2026-12-18/REPORT.md)
+
+   For full likelihood reproduction, locate the exact tomographic galaxy
    and CMB-lensing inputs, bin selections and kernels, data vector, scale
    cuts, covariance, bias model and Planck background assumptions. Record
    versioned inputs and any publication-only quantities. With adequate
@@ -268,8 +272,8 @@ with the input checks at Medium. [Evidence and source links](ITSM_EXTERNAL_EVIDE
    unblinding. Any ITSM recovery arm requires a derived detector-domain
    signal with specified frequency, damping, polarization and amplitude.
 
-The native Evidence Watch goal is paused. The physical prerequisites and
-the parent-action decision remain in force.
+Quadratic GR ringdown is the next independent control. The physical
+prerequisites and the parent-action decision remain in force.
 
 ## 3. Deliver a reproducible checkpoint
 
