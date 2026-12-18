@@ -1,0 +1,4763 @@
+{
+  "source_pins": {
+    "Theory/Gates/STAT-001/GRAGAS_EQUILIBRIUM_V1_2026-12-12/audit.py": "4c55871889b10679b1f9a43ce964d44053ca09113e1340e5c9d3612e5fb6c59a",
+    "Theory/Gates/STAT-001/GRAGAS_EQUILIBRIUM_V1_2026-12-12/results/receipt.json": "4857ba9fc6cd71cac67392e81f7d5672418fbeac103ba08c5440b23b414f777f"
+  },
+  "software": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "seed": 20261218,
+  "aperture_half_width_Mpc": 0.14764192784958058,
+  "checks": {
+    "inherited_max_relative": 8.672152750754947e-05,
+    "independent_max_relative": 0.00013413257359151665,
+    "refinement_max_relative": 0.00010925911478509853
+  },
+  "population": {
+    "grs_broad_on": {
+      "parameters": [
+        2.5607731911315086,
+        1.545335316745874,
+        0.8200005821677456,
+        -0.32495782241030363,
+        0.9590321000888282
+      ],
+      "offset_km_s": -24.530800949372022,
+      "negative_mean_log_likelihood": 8.449842705524595,
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "distance_to_bound": 0.035774539413851954,
+      "restart_likelihood_gap_per_member": 2.8899604487264696e-08
+    },
+    "null_broad_on": {
+      "parameters": [
+        2.5608565397169496,
+        1.5453350757718822,
+        0.8200185758947789,
+        -0.32443714685549924,
+        0.9587839774435211
+      ],
+      "offset_km_s": 0.0,
+      "negative_mean_log_likelihood": 8.449898325133345,
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "distance_to_bound": 0.036518361635001065,
+      "restart_likelihood_gap_per_member": 3.1972476222108526e-08
+    },
+    "null_tight_on": {
+      "parameters": [
+        2.5612961770403864,
+        1.539479510787125,
+        0.8198511785701608,
+        -0.33162159639618605,
+        0.9583565496930462
+      ],
+      "offset_km_s": 0.0,
+      "negative_mean_log_likelihood": 8.449898380892588,
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "distance_to_bound": 0.1827932595665056,
+      "restart_likelihood_gap_per_member": 3.9003961127548337e-07
+    },
+    "null_broad_off": {
+      "parameters": [
+        2.5606977035230027,
+        1.5456215993388702,
+        0.8200470251519134,
+        -0.3249240770953771,
+        0.9590238668994925
+      ],
+      "offset_km_s": 0.0,
+      "negative_mean_log_likelihood": 8.44983755399599,
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "distance_to_bound": 0.035822747006604115,
+      "restart_likelihood_gap_per_member": 3.136253212687734e-08
+    },
+    "null_tight_off": {
+      "parameters": [
+        2.5665092354213903,
+        1.5387522845282977,
+        0.8016552537577958,
+        -0.324645625692913,
+        0.9588323733089468
+      ],
+      "offset_km_s": 0.0,
+      "negative_mean_log_likelihood": 8.449837587659154,
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "distance_to_bound": 0.18062115190775396,
+      "restart_likelihood_gap_per_member": 1.7058411572179466e-08
+    },
+    "grs_broad_off": {
+      "parameters": [
+        2.5359212802303848,
+        1.5780753838547197,
+        0.9,
+        -0.3204824268953227,
+        0.959717285821879
+      ],
+      "offset_km_s": -18.545413271869695,
+      "negative_mean_log_likelihood": 8.449874782971866,
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "distance_to_bound": 0.0,
+      "restart_likelihood_gap_per_member": 9.587708404978912e-11
+    },
+    "null_at_truth_on": 8.449930661115255,
+    "null_at_truth_off": 8.449870613850122
+  },
+  "population_contrasts": {
+    "matched_broad_omission_mass_percent": 0.009764781036403214,
+    "tight_vs_inclusive_mass_percent": 0.06128142006593951,
+    "paired_tight_injection_mass_percent": -0.608119010717878,
+    "paired_broad_injection_mass_percent": 0.01860969918081601,
+    "tight_null_shift_from_truth_percent": -1.0125734224750382,
+    "fit_on_gain_over_truth": 0.439777953302837,
+    "fit_on_gain_over_fit": 0.2780980437528342,
+    "fit_off_gain_over_truth": -0.020845608720264863,
+    "fit_off_gain_over_fit": -0.18614487938612
+  },
+  "batches": {
+    "1000": {
+      "summary": {
+        "matched_broad_omission_mass_percent": {
+          "mean": -0.616637431418629,
+          "sem": 0.38381625816165943,
+          "positive": 11
+        },
+        "tight_vs_inclusive_mass_percent": {
+          "mean": -0.5821534029032899,
+          "sem": 0.5797325133845395,
+          "positive": 9
+        },
+        "paired_tight_injection_mass_percent": {
+          "mean": 0.1388654333433543,
+          "sem": 0.047280509189834556,
+          "positive": 19
+        },
+        "paired_broad_injection_mass_percent": {
+          "mean": 0.189569485243087,
+          "sem": 0.12622442599317021,
+          "positive": 19
+        },
+        "tight_null_shift_from_truth_percent": {
+          "mean": -0.21174772448163917,
+          "sem": 1.6884987909268232,
+          "positive": 13
+        },
+        "fit_on_gain_over_truth": {
+          "mean": 2.013462930733264,
+          "sem": 0.3362326879122084,
+          "positive": 24
+        },
+        "fit_on_gain_over_fit": {
+          "mean": 0.46917903361395474,
+          "sem": 0.10446257892932968,
+          "positive": 21
+        },
+        "fit_off_gain_over_truth": {
+          "mean": 1.8716761524625933,
+          "sem": 0.3331909297326562,
+          "positive": 24
+        },
+        "fit_off_gain_over_fit": {
+          "mean": 0.3163913613601987,
+          "sem": 0.08798148326124118,
+          "positive": 17
+        }
+      },
+      "mock_results": [
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.547268900696217,
+              2.1,
+              0.7,
+              0.29671265404296177,
+              0.9431698956454018
+            ],
+            "offset_km_s": -25.490035521184343,
+            "negative_mean_log_likelihood": 8.444129491993847,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.960546937508695e-05
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.5473451124571866,
+              2.1,
+              0.7,
+              0.2956119200848002,
+              0.9435829878184365
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.444172565487603,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.5704772471945034e-13
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.5660154784613285,
+              1.5566253330809001,
+              0.75,
+              -0.25,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.446100987013322,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.9877433032888803e-12
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.547725970354954,
+              2.1,
+              0.7,
+              0.29806869527902635,
+              0.9431084090989144
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.444243224982003,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 6.815881192778761e-12
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5665127715037643,
+              1.5547802541501299,
+              0.75,
+              -0.25,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.446187567909043,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.105427357601002e-15
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.5476888310633665,
+              2.1,
+              0.7,
+              0.2997884551694683,
+              0.9424800855479616
+            ],
+            "offset_km_s": -20.090645100052978,
+            "negative_mean_log_likelihood": 8.444281782289197,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.132200267115138e-05
+          },
+          "null_at_truth_on": 8.446626737415187,
+          "null_at_truth_off": 8.44671276197133
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.6691933532703644,
+              1.1497295974371418,
+              0.7,
+              -0.35,
+              0.762243021119863
+            ],
+            "offset_km_s": -61.994137171564915,
+            "negative_mean_log_likelihood": 8.480288960375262,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.8191672047105385e-13
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.6430299340085184,
+              1.1642821211899,
+              0.8069016003435119,
+              -0.35,
+              0.7398043985155606
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.481651040928634,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.852279892972547e-08
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.634851139143699,
+              1.5323246805892343,
+              0.8010508838628929,
+              -0.25,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.482462571464007,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.9443733851053366e-07
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.642111787303678,
+              1.1683908819605981,
+              0.8065017569168845,
+              -0.35,
+              0.7453532525444387
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.481028490358618,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.0737812295456024e-08
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.633451838529866,
+              1.528671581387158,
+              0.8027296047439543,
+              -0.25,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.481802768235495,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.6040801753547385e-07
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.668254338041453,
+              1.1516846686921953,
+              0.7,
+              -0.35,
+              0.7636722857301215
+            ],
+            "offset_km_s": -56.56832043268871,
+            "negative_mean_log_likelihood": 8.479930284752685,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.6139090891774686e-11
+          },
+          "null_at_truth_on": 8.483672754385864,
+          "null_at_truth_off": 8.482966093193763
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.61804642041526,
+              1.424140376849048,
+              0.7,
+              -0.35,
+              0.8810007620986686
+            ],
+            "offset_km_s": -29.094032690091804,
+            "negative_mean_log_likelihood": 8.438261586341376,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.4030555323406588e-11
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.618141625050319,
+              1.4325659485986741,
+              0.7,
+              -0.35,
+              0.8857362032538072
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.43851108301731,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.1013412404281553e-13
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.599692216357264,
+              1.5233071292562204,
+              0.75,
+              -0.35,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.438584946220287,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.2256862191861728e-13
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.617001394148017,
+              1.4314578428586597,
+              0.7,
+              -0.35,
+              0.8835861750238252
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.438194801568049,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.0658141036401503e-13
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5983798922619985,
+              1.5265914467531516,
+              0.75,
+              -0.35,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.438276159937974,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.184918912462308e-13
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.6167548887387886,
+              1.4262849521539498,
+              0.7,
+              -0.35,
+              0.8799707346245567
+            ],
+            "offset_km_s": -23.80142667882776,
+            "negative_mean_log_likelihood": 8.43806440582481,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.881784197001252e-14
+          },
+          "null_at_truth_on": 8.439045080853273,
+          "null_at_truth_off": 8.438752095709866
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.6301617664063857,
+              1.511840378624322,
+              0.7,
+              -0.35,
+              0.8605937198377986
+            ],
+            "offset_km_s": -42.87599159804364,
+            "negative_mean_log_likelihood": 8.477918045681442,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.970246436641901e-12
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.629401889564397,
+              1.5307374316024882,
+              0.7,
+              -0.35,
+              0.8682744888423235
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.478490640779912,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.0823342222465726e-11
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.607297401787512,
+              1.6530522354545165,
+              0.75,
+              -0.35,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.478594784180034,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.8651961575244513e-06
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.628714570620908,
+              1.5278709165262163,
+              0.7,
+              -0.35,
+              0.8664084252927153
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.478155492969345,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 6.609184417527558e-06
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.606412919468843,
+              1.6537792899802364,
+              0.75,
+              -0.35,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.478267196230878,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.7719239053803904e-06
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.6293189399177717,
+              1.512211622861685,
+              0.7,
+              -0.35,
+              0.8592662272913958
+            ],
+            "offset_km_s": -37.937447044386936,
+            "negative_mean_log_likelihood": 8.477746449295015,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.2718714970105793e-12
+          },
+          "null_at_truth_on": 8.480157885371876,
+          "null_at_truth_off": 8.479831368433109
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.680777878412489,
+              1.5223780826323536,
+              0.8204033567070874,
+              -0.35,
+              0.9977182109524849
+            ],
+            "offset_km_s": -55.01438880553313,
+            "negative_mean_log_likelihood": 8.511231178574503,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.636198311340877e-07
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.656150943383157,
+              1.5415039966872826,
+              0.9,
+              -0.35,
+              0.9903889060702702
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.512177499234735,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.460698725481052e-14
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.673965579681171,
+              1.479261185279184,
+              0.85,
+              -0.35,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.512224934824026,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.329070518200751e-15
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.654505160620562,
+              1.5472261888680054,
+              0.9,
+              -0.35,
+              0.9937638344131113
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.511529937874268,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.6219026949547697e-12
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.672797386472208,
+              1.477120869364363,
+              0.85,
+              -0.35,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.511591751923422,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.263256414560601e-14
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.65390405404833,
+              1.5545847760750187,
+              0.9,
+              -0.35,
+              0.9998992210484781
+            ],
+            "offset_km_s": -48.11045771478424,
+            "negative_mean_log_likelihood": 8.510836875057084,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.6942313926525685e-06
+          },
+          "null_at_truth_on": 8.514532000496153,
+          "null_at_truth_off": 8.513866595207865
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.4257284778225134,
+              1.7431076324457417,
+              0.9,
+              -0.35,
+              0.9502800834130324
+            ],
+            "offset_km_s": -13.579542669421224,
+            "negative_mean_log_likelihood": 8.402316814661463,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.4157564010019996e-12
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.4262426463622635,
+              1.7407099487764999,
+              0.9,
+              -0.35,
+              0.9499800109689719
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.402084817899162,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.177813485104707e-12
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.4410204386381524,
+              1.7229843943990613,
+              0.85,
+              -0.35,
+              0.9498291662655677
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.402093065543447,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.066599336103536e-09
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.427008930640541,
+              1.7426572796736153,
+              0.9,
+              -0.35,
+              0.9479867822100889
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.40272943413467,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.204725539442734e-13
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.44175566717919,
+              1.7249682020662833,
+              0.85,
+              -0.35,
+              0.9478534222979295
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.40273727819961,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.5916157281026244e-12
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.4265494718825513,
+              1.744739932359634,
+              0.9,
+              -0.35,
+              0.9482410977535154
+            ],
+            "offset_km_s": -13.596840126943018,
+            "negative_mean_log_likelihood": 8.403009436886123,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.232969447708456e-13
+          },
+          "null_at_truth_on": 8.4040280702651,
+          "null_at_truth_off": 8.404668097047118
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.5840212722866474,
+              2.0610046837632345,
+              0.8094055244924387,
+              0.18652741647414006,
+              0.9881484443287111
+            ],
+            "offset_km_s": -31.35277396989737,
+            "negative_mean_log_likelihood": 8.480585544994593,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.02599687749117685,
+            "restart_likelihood_gap_per_member": 5.236543287878703e-08
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.5926560830482868,
+              2.019432815699195,
+              0.796600416220894,
+              0.17448950393852258,
+              0.9836005398170728
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.480672525172235,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.040998650457317765,
+            "restart_likelihood_gap_per_member": 5.669175529021686e-08
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.64131568130118,
+              1.5183342877955213,
+              0.75,
+              -0.25,
+              0.9608584419849708
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.481052505325323,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.861125815518562e-06
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.5903135038166267,
+              2.0402982634695386,
+              0.7962903828783567,
+              0.18080521659849524,
+              0.9867881776280735
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.480432732421075,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.03302955592981638,
+            "restart_likelihood_gap_per_member": 6.451656631156766e-08
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.6403990615277317,
+              1.5263947576904018,
+              0.75,
+              -0.25,
+              0.9642866938832164
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.480829536804734,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.406177500802187e-06
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.5590601491157488,
+              2.1,
+              0.8649931781427718,
+              0.18149252631485346,
+              0.9904550849446037
+            ],
+            "offset_km_s": -25.084928116464017,
+            "negative_mean_log_likelihood": 8.480453532140498,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.795437777398547e-07
+          },
+          "null_at_truth_on": 8.481620149814134,
+          "null_at_truth_off": 8.481395448553393
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.493670333062218,
+              1.5812438926889172,
+              0.8015208872789721,
+              -0.35,
+              0.9635645351388347
+            ],
+            "offset_km_s": -30.81505219414606,
+            "negative_mean_log_likelihood": 8.420248257203038,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.5851372658914897e-07
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.487336315190935,
+              1.5993705910494054,
+              0.8195345933046418,
+              -0.35,
+              0.9686291599551257
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.42044206727001,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.2265127220275645e-07
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.486808463345406,
+              1.599990283900007,
+              0.8212246240152854,
+              -0.35,
+              0.968650535804651
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.420442025143062,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.918583531576814e-07
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.4627465916590974,
+              1.6251993202940427,
+              0.9,
+              -0.35,
+              0.9669174330909874
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.420305678436414,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.578544390592242e-06
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.4777182994997506,
+              1.607649564935492,
+              0.85,
+              -0.35,
+              0.9666920877038858
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.420307549912842,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.6727177740705201e-06
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.463344686050016,
+              1.6169928466853567,
+              0.9,
+              -0.35,
+              0.9629702543194129
+            ],
+            "offset_km_s": -24.892555074553524,
+            "negative_mean_log_likelihood": 8.420245841163666,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.2586605218654086e-06
+          },
+          "null_at_truth_on": 8.421539086284348,
+          "null_at_truth_off": 8.421412380916475
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.6652626589781154,
+              1.5240556802838587,
+              0.7,
+              -0.35,
+              1.0
+            ],
+            "offset_km_s": -15.573365871755387,
+            "negative_mean_log_likelihood": 8.466994175166558,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.5276668818842154e-13
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.6656582036885705,
+              1.522684054577295,
+              0.7,
+              -0.35,
+              1.0
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.467014652746819,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.1723955140041653e-13
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.6513531298925628,
+              1.4804596914020793,
+              0.75,
+              -0.35,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.467489805480437,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.014078187315363e-06
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.6654533644154954,
+              1.5260270689887876,
+              0.7,
+              -0.35,
+              1.0
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.467196927457753,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.197442310920451e-14
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.6511895714281666,
+              1.4837648694378127,
+              0.75,
+              -0.35,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.467675202452908,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.0630479453417365e-06
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.665092770034974,
+              1.527210680937661,
+              0.7,
+              -0.35,
+              1.0
+            ],
+            "offset_km_s": -15.587035575007896,
+            "negative_mean_log_likelihood": 8.46723541224886,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 6.74487169138871e-05
+          },
+          "null_at_truth_on": 8.468419530072687,
+          "null_at_truth_off": 8.468607703225253
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.5392712532036,
+              1.5337772200389455,
+              0.7,
+              -0.35,
+              0.9253135584913899
+            ],
+            "offset_km_s": -36.756910338092375,
+            "negative_mean_log_likelihood": 8.435749425252972,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.105427357601002e-14
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.5393596866200268,
+              1.5329060645837171,
+              0.7,
+              -0.35,
+              0.9228737195812854
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.436230222694231,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.400124791776761e-13
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.52337630342305,
+              1.553318073920114,
+              0.75,
+              -0.35,
+              0.9230648379677894
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.436239870953223,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.590461675339611e-12
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.537953132627595,
+              1.538097274529012,
+              0.7,
+              -0.35,
+              0.9254130399467496
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.435755949525323,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.1333156635373598e-12
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5219149039042676,
+              1.5585869988654757,
+              0.75,
+              -0.35,
+              0.9256203438731643
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.43576571048373,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.080380560684716e-12
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.5378193913545926,
+              1.5390921974296545,
+              0.7,
+              -0.35,
+              0.9268218258635428
+            ],
+            "offset_km_s": -31.221285448519023,
+            "negative_mean_log_likelihood": 8.435439757915796,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.5347723092418164e-12
+          },
+          "null_at_truth_on": 8.437100173680534,
+          "null_at_truth_off": 8.436644624557413
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.407855224066747,
+              1.7382783045754917,
+              0.7,
+              -0.35,
+              0.8484638579258273
+            ],
+            "offset_km_s": -38.2360038774537,
+            "negative_mean_log_likelihood": 8.390026287893155,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.8776980798284058e-11
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.406660257148374,
+              1.7519671249483602,
+              0.7,
+              -0.35,
+              0.8522995258276891
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.390554258742817,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.263256414560601e-13
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.3750228650757856,
+              1.9168531327744698,
+              0.75,
+              -0.35,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.390713178597014,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.263256414560601e-14
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.40503143640762,
+              1.7519641360841356,
+              0.7,
+              -0.35,
+              0.8515117346388272
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.38986493438825,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.1744385725905886e-13
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.373180142913725,
+              1.9185630576153065,
+              0.75,
+              -0.35,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.390026937269006,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.375077994860476e-13
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.405968268136526,
+              1.7411615859235932,
+              0.7,
+              -0.35,
+              0.8477619738306432
+            ],
+            "offset_km_s": -33.88885917291621,
+            "negative_mean_log_likelihood": 8.389493013188648,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.255973186038318e-13
+          },
+          "null_at_truth_on": 8.398238828885221,
+          "null_at_truth_off": 8.397654323007831
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.5132647470504,
+              1.4109273457698124,
+              0.9,
+              -0.35,
+              0.9252929733357541
+            ],
+            "offset_km_s": -27.968591722952244,
+            "negative_mean_log_likelihood": 8.43355673080241,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.329070518200751e-15
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.513077415733281,
+              1.4153669206187722,
+              0.9,
+              -0.35,
+              0.9272113361457771
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.433721910107142,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.3365308859647484e-10
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.5267868354140086,
+              1.4020291994004772,
+              0.85,
+              -0.35,
+              0.9275372682320838
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.433734944856177,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.035971474218968e-11
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.5127280770327207,
+              1.416204257311679,
+              0.9,
+              -0.35,
+              0.9267556006411795
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.433673843911107,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.071143174158351e-12
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5264372156099983,
+              1.4028033414489394,
+              0.85,
+              -0.35,
+              0.9270615912588004
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.433686777671058,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.771827377680893e-11
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.512748694871924,
+              1.413771670184055,
+              0.9,
+              -0.35,
+              0.925265058424436
+            ],
+            "offset_km_s": -22.13253193320081,
+            "negative_mean_log_likelihood": 8.43362863078193,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.808686864838819e-13
+          },
+          "null_at_truth_on": 8.434544079299592,
+          "null_at_truth_off": 8.434492286416496
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.5719605393217715,
+              1.5715461604080878,
+              0.9,
+              -0.32722023196851535,
+              0.9809573002126497
+            ],
+            "offset_km_s": -14.595071742748212,
+            "negative_mean_log_likelihood": 8.46895956171072,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.899547765395255e-13
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.56836761665864,
+              1.6257716584681057,
+              0.9,
+              -0.26094786223612687,
+              0.9846370108279766
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.468965363760343,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.434053041928564e-11
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.5887667650828106,
+              1.5522850160777706,
+              0.85,
+              -0.2880659679332007,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.468985938745487,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.417799459588423e-11
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.5715073682889034,
+              1.5809597912447175,
+              0.9,
+              -0.31112260513318274,
+              0.9785350562169008
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.469132597663567,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.090613516500753e-06
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5893104244421843,
+              1.534509382084791,
+              0.85,
+              -0.3246098902196516,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.469144133862308,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.839824470550866e-08
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.573246595820269,
+              1.5509178245109054,
+              0.9,
+              -0.35,
+              0.9759394916381287
+            ],
+            "offset_km_s": -14.51191088545739,
+            "negative_mean_log_likelihood": 8.469168744864781,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.716415451686771e-06
+          },
+          "null_at_truth_on": 8.469242652886297,
+          "null_at_truth_off": 8.469370779029632
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.522417708594197,
+              1.450868988788565,
+              0.9,
+              -0.35,
+              0.9414156396173448
+            ],
+            "offset_km_s": -29.89950212720736,
+            "negative_mean_log_likelihood": 8.451735348746524,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.460343123151688e-12
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.5219120065699454,
+              1.4591787167871235,
+              0.9,
+              -0.35,
+              0.9454225769361814
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45191399616095,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.7852386235972517e-12
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.53616686202137,
+              1.4441829295435975,
+              0.85,
+              -0.35,
+              0.9455111998906736
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.451918745975936,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.7785765663045368e-06
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.5219610208347203,
+              1.4552222374217658,
+              0.9,
+              -0.35,
+              0.9431784056043919
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.451805769770116,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 6.554756737386924e-13
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5361774842628866,
+              1.440262717244371,
+              0.85,
+              -0.35,
+              0.9432763883770121
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.451810776635835,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.6768811873553204e-11
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.5222812999236552,
+              1.4494570211226936,
+              0.9,
+              -0.35,
+              0.9399835926961698
+            ],
+            "offset_km_s": -24.239911513956358,
+            "negative_mean_log_likelihood": 8.45174946273772,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.9184653865522705e-13
+          },
+          "null_at_truth_on": 8.452395040232604,
+          "null_at_truth_off": 8.452290003778009
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.6085013749925134,
+              1.2793803683966147,
+              0.7,
+              -0.35,
+              0.8999946904036528
+            ],
+            "offset_km_s": -54.11897659805207,
+            "negative_mean_log_likelihood": 8.442261471193584,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.1035617692177766e-11
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.6084985258385225,
+              1.283301388924333,
+              0.7,
+              -0.35,
+              0.8968294483329968
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.44336687853575,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.881784197001252e-14
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.5929540264433806,
+              1.3461731947728572,
+              0.75,
+              -0.35,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.443410962319433,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.3290705182007514e-14
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.607380804982871,
+              1.287455385741045,
+              0.7,
+              -0.35,
+              0.8994258769288137
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.442815440287948,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.1546319456101628e-12
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5918368726778307,
+              1.3453074931531503,
+              0.75,
+              -0.35,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.442852330712425,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.7763568394002505e-15
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.6073087480073114,
+              1.2842682029464108,
+              0.7,
+              -0.35,
+              0.9011990227698856
+            ],
+            "offset_km_s": -47.957497908586596,
+            "negative_mean_log_likelihood": 8.441995464156156,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.460698725481052e-14
+          },
+          "null_at_truth_on": 8.443865691250735,
+          "null_at_truth_off": 8.44330973518688
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.645127168178696,
+              1.505112266462743,
+              0.7,
+              -0.35,
+              1.0
+            ],
+            "offset_km_s": -19.145614382252056,
+            "negative_mean_log_likelihood": 8.454999880603921,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.460698725481052e-14
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.645462833721756,
+              1.5039519713574743,
+              0.7,
+              -0.35,
+              1.0
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.455086676531092,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.171241461241152e-14
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.631262256588026,
+              1.4603055501746187,
+              0.75,
+              -0.35,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.455544111364727,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.881784197001252e-14
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.644383708415722,
+              1.5074328587553656,
+              0.7,
+              -0.35,
+              1.0
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.454918499425391,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.136366682594428e-05
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.630227719692473,
+              1.4637644459217092,
+              0.75,
+              -0.35,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45537738604434,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.552713678800501e-15
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.64402929474517,
+              1.50857592316479,
+              0.7,
+              -0.35,
+              1.0
+            ],
+            "offset_km_s": -15.215806724758941,
+            "negative_mean_log_likelihood": 8.454898597342755,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.2434497875801753e-14
+          },
+          "null_at_truth_on": 8.456190023231226,
+          "null_at_truth_off": 8.456008290447807
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.590078598097297,
+              1.1144552269898989,
+              0.7,
+              -0.1691021078406484,
+              0.7385557235112354
+            ],
+            "offset_km_s": -67.03252991515285,
+            "negative_mean_log_likelihood": 8.435646285451902,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.0411227435724868e-11
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.591228211413068,
+              1.1746745217593264,
+              0.7,
+              -0.10104966566909745,
+              0.7485113684927481
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.437338087908229,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.2002843163827492e-11
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.568898348863286,
+              1.4376296043531744,
+              0.75,
+              -0.25,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.438520986140972,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.552713678800501e-15
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.589001613207004,
+              1.1908071082142806,
+              0.7,
+              -0.0888197177729223,
+              0.7543158138052899
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.43637750078382,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.568611989772762e-12
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5663199067040043,
+              1.4395865941646573,
+              0.75,
+              -0.25,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.437536138426523,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.7763568394002505e-14
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.5881314927054073,
+              1.1357458201674122,
+              0.7,
+              -0.1464149126736055,
+              0.7433991518479063
+            ],
+            "offset_km_s": -61.892534941778194,
+            "negative_mean_log_likelihood": 8.434983384244156,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.362039535659278e-10
+          },
+          "null_at_truth_on": 8.439521547785617,
+          "null_at_truth_off": 8.438557475634274
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.6382522195691593,
+              1.324718464171724,
+              0.7,
+              -0.35,
+              0.9545641090498632
+            ],
+            "offset_km_s": -15.896646811415588,
+            "negative_mean_log_likelihood": 8.460413081601086,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.851497230149107e-13
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.638547183470327,
+              1.3263712102712684,
+              0.7,
+              -0.35,
+              0.9560855463832263
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.460358880826341,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.3996626080370334e-10
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.6225002159839588,
+              1.3426740184744288,
+              0.75,
+              -0.35,
+              0.9555353953802805
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.460377830908122,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 9.439560244572931e-12
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.6384822182559877,
+              1.319234390700255,
+              0.7,
+              -0.35,
+              0.9516887789747012
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.460375907232685,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 6.696865284538944e-13
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.622536480050024,
+              1.3354091496530651,
+              0.75,
+              -0.35,
+              0.9511074735128069
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.460394307915463,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.644995333866973e-12
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.6381962348916854,
+              1.3181435841050848,
+              0.7,
+              -0.35,
+              0.9505443554897719
+            ],
+            "offset_km_s": -14.19639857839908,
+            "negative_mean_log_likelihood": 8.460482819921673,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.197442310920451e-14
+          },
+          "null_at_truth_on": 8.461150444848121,
+          "null_at_truth_off": 8.461149882808614
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.5393149239267343,
+              1.754668259431707,
+              0.7,
+              -0.10636120909645136,
+              0.9655255911693201
+            ],
+            "offset_km_s": -45.96749342218716,
+            "negative_mean_log_likelihood": 8.440806230958149,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.481837206389173e-12
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.534779771527603,
+              1.8237328313632268,
+              0.7,
+              -0.06254118375225876,
+              0.9734844230521075
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.441468685755925,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.0826007585128536e-11
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.5112200961900166,
+              1.6853798031722858,
+              0.7988789951289268,
+              -0.25,
+              0.9622053898130782
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.441524173127359,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.4905920703588436e-07
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.534185520596292,
+              1.8168142360635278,
+              0.7,
+              -0.06341218022572753,
+              0.9718550021520008
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.440928365482662,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.121147867408581e-13
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.510223307102631,
+              1.6804593309818765,
+              0.7998525487714422,
+              -0.25,
+              0.9605750992176338
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.44098267886816,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.3278841848318734e-07
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.5377900634263404,
+              1.761865038736929,
+              0.7,
+              -0.09717483258773008,
+              0.964610764730383
+            ],
+            "offset_km_s": -40.35160499281219,
+            "negative_mean_log_likelihood": 8.440470436024476,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.94386778579792e-12
+          },
+          "null_at_truth_on": 8.442103617354292,
+          "null_at_truth_off": 8.441579663247474
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.459131263549855,
+              1.4764248012155128,
+              0.9,
+              -0.35,
+              0.9911199762242767
+            ],
+            "offset_km_s": -47.898229687232366,
+            "negative_mean_log_likelihood": 8.412415737907015,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.3081091765343444e-11
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.459725465416187,
+              1.4734624988008584,
+              0.9,
+              -0.35,
+              0.9862143348211793
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.41318842351085,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.2152058793144533e-13
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.477964420486721,
+              1.4202583898254404,
+              0.85,
+              -0.35,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.413221422700424,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.0776304332700306e-05
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.4585554527456455,
+              1.476570639540021,
+              0.9,
+              -0.35,
+              0.9884849913982026
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.412689977526671,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.064660050877137e-13
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.477334722981285,
+              1.417972879976515,
+              0.85,
+              -0.35,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.412731039185193,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.161915174132446e-13
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.458043844089189,
+              1.4794487757885562,
+              0.9,
+              -0.35,
+              0.9920541450455953
+            ],
+            "offset_km_s": -41.90744860797535,
+            "negative_mean_log_likelihood": 8.412167003369598,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.72715225139109e-13
+          },
+          "null_at_truth_on": 8.416124633677509,
+          "null_at_truth_off": 8.415700993890649
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.59214950493242,
+              1.3034812663936113,
+              0.9,
+              -0.35,
+              0.8473632529295703
+            ],
+            "offset_km_s": -31.399194716368832,
+            "negative_mean_log_likelihood": 8.46197806137005,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.717825964282383e-13
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.5917687377461935,
+              1.3160015039955648,
+              0.9,
+              -0.35,
+              0.8541780127696654
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.4622515331232,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.1155520951433573e-12
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.6065389973420015,
+              1.4229136492600944,
+              0.8205525795777513,
+              -0.35,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.462469091682921,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.1328916766094608e-07
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.590769992379294,
+              1.3133352782589034,
+              0.9,
+              -0.35,
+              0.8512354203235295
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.46186671842031,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.206768598029157e-13
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.605155010825513,
+              1.4260208547434199,
+              0.8206590693459334,
+              -0.35,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.462104726028812,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.69466429006593e-07
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.590979565162419,
+              1.304365740831419,
+              0.9,
+              -0.35,
+              0.8457642444702764
+            ],
+            "offset_km_s": -25.9538389591196,
+            "negative_mean_log_likelihood": 8.461719490263995,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.723066134218243e-13
+          },
+          "null_at_truth_on": 8.462969621919601,
+          "null_at_truth_off": 8.462604557141043
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.5961898289721255,
+              1.522703159696822,
+              0.7,
+              -0.35,
+              1.0
+            ],
+            "offset_km_s": -62.43887396115131,
+            "negative_mean_log_likelihood": 8.449477468258205,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.4210854715202004e-14
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.5957427587775714,
+              1.5364143566315807,
+              0.7,
+              -0.35,
+              1.0
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.450678332126882,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.861977570020827e-14
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.582804334123682,
+              1.4934938705061493,
+              0.75,
+              -0.35,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.451058573130293,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.8421709430404007e-13
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.595585935926757,
+              1.5306939309086043,
+              0.7,
+              -0.35,
+              1.0
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.450145387294352,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.1316282072803006e-14
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5826149691428397,
+              1.4879014854573036,
+              0.75,
+              -0.35,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.450537316046196,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.105427357601002e-15
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.5958362403295423,
+              1.520743550458457,
+              0.7,
+              -0.35,
+              1.0
+            ],
+            "offset_km_s": -56.62597995192968,
+            "negative_mean_log_likelihood": 8.449247902738641,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.913225216616411e-13
+          },
+          "null_at_truth_on": 8.451468483956752,
+          "null_at_truth_off": 8.450973575803761
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.6037010576550395,
+              1.7574713575991558,
+              0.9,
+              -0.35,
+              0.9785331062662153
+            ],
+            "offset_km_s": -15.917938556742772,
+            "negative_mean_log_likelihood": 8.493154171627673,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.460698725481052e-14
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.604194813380845,
+              1.7549850344526887,
+              0.9,
+              -0.35,
+              0.9782992197642777
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.493153009971877,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.991562718714704e-12
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.621887322668108,
+              1.7166172876990302,
+              0.85,
+              -0.35,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.493167517605679,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.019806626980426e-14
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.60380744105685,
+              1.7568658608507977,
+              0.9,
+              -0.35,
+              0.977603001126453
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.49316809524445,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.0118128557223827e-11
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.6213353894052145,
+              1.7201919778085326,
+              0.85,
+              -0.35,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.493181479085326,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.9912960169676808e-12
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.603367863608682,
+              1.7589480675723523,
+              0.9,
+              -0.35,
+              0.9777556957832114
+            ],
+            "offset_km_s": -15.92076989609679,
+            "negative_mean_log_likelihood": 8.493223823913105,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.6060043839825084e-13
+          },
+          "null_at_truth_on": 8.495020000545669,
+          "null_at_truth_off": 8.495052938021903
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.5766935507370823,
+              1.5231460007026596,
+              0.7,
+              -0.2077704158643682,
+              0.855518521046442
+            ],
+            "offset_km_s": -48.86459146420496,
+            "negative_mean_log_likelihood": 8.450567791621399,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.6992275909142336e-10
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.5014434731680795,
+              1.7814974749347017,
+              0.9,
+              -0.10438884061847556,
+              0.8922193257552433
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45148873450553,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.400124791776761e-13
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.52108363090518,
+              1.7032585899198671,
+              0.85,
+              -0.25,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45161002685779,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.2612133559741778e-13
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.5020989251274126,
+              1.7505911229345426,
+              0.9,
+              -0.1262043922602592,
+              0.884732878951191
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45069636510612,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.554578936222242e-12
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.518230321210611,
+              1.7099316051243845,
+              0.85,
+              -0.25,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.450829325773762,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.1872335899407744e-06
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.574498366574268,
+              1.5169029502846858,
+              0.7,
+              -0.21925627423313232,
+              0.8511604646541181
+            ],
+            "offset_km_s": -43.7716625549224,
+            "negative_mean_log_likelihood": 8.449966128470955,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 9.841016890277388e-13
+          },
+          "null_at_truth_on": 8.452468565816051,
+          "null_at_truth_off": 8.451757234021464
+        }
+      ],
+      "first_mock_refined_contrast_change": {
+        "matched_broad_omission_mass_percent": -2.189474557212634e-05,
+        "tight_vs_inclusive_mass_percent": -0.0010616908476368536,
+        "paired_tight_injection_mass_percent": -9.451168598850757e-05,
+        "paired_broad_injection_mass_percent": 0.00021815888691101293,
+        "tight_null_shift_from_truth_percent": 0.0016570173448804404,
+        "fit_on_gain_over_truth": -0.00013209267308411654,
+        "fit_on_gain_over_fit": -5.71351483813487e-06,
+        "fit_off_gain_over_truth": -0.00013076194773020688,
+        "fit_off_gain_over_fit": -4.938174242852256e-06
+      }
+    },
+    "5000": {
+      "summary": {
+        "matched_broad_omission_mass_percent": {
+          "mean": 0.27200632966713306,
+          "sem": 0.4561997384771905,
+          "positive": 18
+        },
+        "tight_vs_inclusive_mass_percent": {
+          "mean": -0.24583531404976142,
+          "sem": 0.49169143902313434,
+          "positive": 8
+        },
+        "paired_tight_injection_mass_percent": {
+          "mean": 0.04501739605951895,
+          "sem": 0.03452895312642252,
+          "positive": 13
+        },
+        "paired_broad_injection_mass_percent": {
+          "mean": -0.11715750256157027,
+          "sem": 0.1190629170176716,
+          "positive": 11
+        },
+        "tight_null_shift_from_truth_percent": {
+          "mean": 1.6586567646585841,
+          "sem": 0.5771533504426931,
+          "positive": 17
+        },
+        "fit_on_gain_over_truth": {
+          "mean": 1.927333828425617,
+          "sem": 0.295195490130674,
+          "positive": 24
+        },
+        "fit_on_gain_over_fit": {
+          "mean": 0.3551586248525685,
+          "sem": 0.20129247122685165,
+          "positive": 13
+        },
+        "fit_off_gain_over_truth": {
+          "mean": 1.4441601846316796,
+          "sem": 0.2747294115046381,
+          "positive": 22
+        },
+        "fit_off_gain_over_fit": {
+          "mean": -0.13733035763774146,
+          "sem": 0.15705657193789876,
+          "positive": 8
+        }
+      },
+      "mock_results": [
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.58157383561639,
+              1.4214069610975173,
+              0.9,
+              -0.35,
+              0.9350922654603535
+            ],
+            "offset_km_s": -13.992482576773034,
+            "negative_mean_log_likelihood": 8.45757941347385,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.813927034774679e-13
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.581460559810884,
+              1.4231287237937305,
+              0.9,
+              -0.35,
+              0.9354384284634597
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.457454161396237,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.1423332682578575e-06
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.5956603659290454,
+              1.4083971934246442,
+              0.85,
+              -0.35,
+              0.9356363637152623
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.457458981558855,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.296918293926865e-12
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.581952393660656,
+              1.419827920007846,
+              0.9,
+              -0.35,
+              0.9338353549292225
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.457574174973757,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.984279490192421e-13
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.596117647098142,
+              1.4051041687595018,
+              0.85,
+              -0.35,
+              0.9340235021361851
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.457579066203179,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.4974688156144111e-12
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.5821103200579785,
+              1.417701917275707,
+              0.9,
+              -0.35,
+              0.9333821780005048
+            ],
+            "offset_km_s": -13.981310043216578,
+            "negative_mean_log_likelihood": 8.457750941919608,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.33946195749013e-12
+          },
+          "null_at_truth_on": 8.457751378496772,
+          "null_at_truth_off": 8.457876022597862
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.5547463529269647,
+              1.3161574218996765,
+              0.9,
+              -0.35,
+              0.8793762540758965
+            ],
+            "offset_km_s": -13.164155335165189,
+            "negative_mean_log_likelihood": 8.438819109282345,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.403406492770046e-06
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.5549207596028416,
+              1.3150271704248075,
+              0.9,
+              -0.35,
+              0.878825878380967
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.43875641823923,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.1575242143967444e-06
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.5783493596659457,
+              1.3648595692036296,
+              0.8012333318509688,
+              -0.35,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.438838433388733,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.5393664766256734e-08
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.5608974748498428,
+              1.305626307764724,
+              0.8784580086985568,
+              -0.35,
+              0.8764400160825796
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.438878605770105,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.8450150146852593e-07
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.578553070356447,
+              1.3656298257558077,
+              0.8009593292459809,
+              -0.35,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.438959557198872,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.9427029585017408e-07
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.554937623517355,
+              1.3162116391444483,
+              0.9,
+              -0.35,
+              0.8790800391232241
+            ],
+            "offset_km_s": -13.166697783266628,
+            "negative_mean_log_likelihood": 8.438994196702524,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.156497203031904e-12
+          },
+          "null_at_truth_on": 8.439306563633474,
+          "null_at_truth_off": 8.439423528408916
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.6167033214739166,
+              1.7756884661343708,
+              0.7,
+              -0.11690895150850628,
+              0.9997232717725228
+            ],
+            "offset_km_s": -20.985857485855792,
+            "negative_mean_log_likelihood": 8.47348283123453,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.957634137601417e-12
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.6176124153828946,
+              1.7625632979387809,
+              0.7,
+              -0.12932755629226894,
+              0.9990899740938557
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.473448434319963,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.524647571699461e-12
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.6095861984758884,
+              1.6158977494910851,
+              0.75,
+              -0.25,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.473516327605125,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.591849952437997e-07
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.617403927744055,
+              1.7705073965650358,
+              0.7,
+              -0.12089658001004261,
+              0.9992963964800206
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.47354557376076,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.89208673570829e-12
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.6098475307029108,
+              1.6157377674529303,
+              0.75,
+              -0.25,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.473616149009853,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.580957587066223e-13
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.6162701473997463,
+              1.7871928038278462,
+              0.7,
+              -0.1047801695654903,
+              1.0
+            ],
+            "offset_km_s": -16.23508242896087,
+            "negative_mean_log_likelihood": 8.473646401143414,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.8065549056700547e-12
+          },
+          "null_at_truth_on": 8.473720760030826,
+          "null_at_truth_off": 8.473823756390264
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.507060590630829,
+              1.6201630990733271,
+              0.9,
+              -0.29707477815851957,
+              0.9313640006242105
+            ],
+            "offset_km_s": -14.01153001209895,
+            "negative_mean_log_likelihood": 8.44564441575834,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.3233858453531866e-12
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.5089533044646015,
+              1.5971333362447524,
+              0.9,
+              -0.3238368839077846,
+              0.9292489953319278
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.445506092962816,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.036811856015902e-07
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.530055182797936,
+              1.5728467905431747,
+              0.827419062660496,
+              -0.32289450273680675,
+              0.9296218741544319
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.44550808823168,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.1924374830886362,
+            "restart_likelihood_gap_per_member": 1.289675601867657e-07
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.5087321104250058,
+              1.6027914394245677,
+              0.9,
+              -0.31448411646659624,
+              0.9284432108875316
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.445617173334046,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.2505552149377763e-12
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5232998964304003,
+              1.5864997938861305,
+              0.85,
+              -0.3128677797725036,
+              0.928493057626965
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.445618629318103,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.738940904161268e-06
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.506625380093532,
+              1.628562494974768,
+              0.9,
+              -0.28451714085542673,
+              0.9307364589684228
+            ],
+            "offset_km_s": -14.045395538043492,
+            "negative_mean_log_likelihood": 8.445807578197822,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.780087188762991e-11
+          },
+          "null_at_truth_on": 8.445792610198286,
+          "null_at_truth_off": 8.445907489956136
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.5655083506411485,
+              1.59528132290836,
+              0.8023819322159358,
+              -0.35,
+              0.9495752011186409
+            ],
+            "offset_km_s": -25.568898426168165,
+            "negative_mean_log_likelihood": 8.450536031558144,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.0895303148572566e-07
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.535918410599514,
+              1.6314665100134351,
+              0.9,
+              -0.35,
+              0.9503829668760563
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.450649513297448,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.3744251816660835e-06
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.5599921912182704,
+              1.603004947787523,
+              0.8201984333400476,
+              -0.35,
+              0.9500965834866792
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45065087943465,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.80923142526035e-07
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.5593585310670943,
+              1.6049022277518343,
+              0.8196416435178545,
+              -0.35,
+              0.9502320732324304
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.450449980428672,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.7678603586878125e-07
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.559225777245458,
+              1.6051689196962404,
+              0.8200696987283003,
+              -0.35,
+              0.9502888374229724
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45044997333423,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.017223306756023e-07
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.5592348210524736,
+              1.6046207898399305,
+              0.8196937704967507,
+              -0.35,
+              0.949878293162302
+            ],
+            "offset_km_s": -20.21983633157595,
+            "negative_mean_log_likelihood": 8.450429725726172,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.998267725791038e-07
+          },
+          "null_at_truth_on": 8.450780656397672,
+          "null_at_truth_off": 8.450585240701326
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.5462069283296946,
+              1.7260500414956104,
+              0.9,
+              -0.35,
+              0.9935129723137603
+            ],
+            "offset_km_s": -18.331586463617338,
+            "negative_mean_log_likelihood": 8.455721893765276,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.3749001936957939e-12
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.5501703379747633,
+              1.7416370614653665,
+              0.8819705335584569,
+              -0.35,
+              1.0
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45572640190901,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.280892502426468e-06
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.567588541496495,
+              1.6498342239869799,
+              0.85,
+              -0.35,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.455765866935145,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.552713678800501e-15
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.5463906607648443,
+              1.7262811960396984,
+              0.9,
+              -0.35,
+              0.9935365242259385
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45577430451107,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.911533363686885e-06
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5676104040636507,
+              1.6504839553496282,
+              0.85,
+              -0.35,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.455824583716417,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.440892098500626e-14
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.546101935050589,
+              1.7277839824264518,
+              0.9,
+              -0.35,
+              0.9939977554816878
+            ],
+            "offset_km_s": -15.014919366402738,
+            "negative_mean_log_likelihood": 8.455839496481955,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.01136934569513e-13
+          },
+          "null_at_truth_on": 8.4560671199095,
+          "null_at_truth_off": 8.45613078052245
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.57865163725535,
+              1.4024785079908173,
+              0.7,
+              -0.35,
+              0.9413366160600082
+            ],
+            "offset_km_s": -38.71763493295298,
+            "negative_mean_log_likelihood": 8.435842210544502,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.72715225139109e-13
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.5787916330889358,
+              1.3998098282315974,
+              0.7,
+              -0.35,
+              0.938243567973573
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.436274230313872,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.545430450278218e-13
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.562896439223172,
+              1.4182691591503314,
+              0.75,
+              -0.35,
+              0.9384311360079246
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.436276747263198,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.5309866185097007e-06
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.5779487656004605,
+              1.4031410387985706,
+              0.7,
+              -0.35,
+              0.940236692167623
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.435906640599082,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.2896350654045818e-12
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.562007792304967,
+              1.4216512367772034,
+              0.75,
+              -0.35,
+              0.9404224470875452
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.435909214596016,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.6016290259889274e-06
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.5777940609154806,
+              1.405387523652466,
+              0.7,
+              -0.35,
+              0.9422139571391728
+            ],
+            "offset_km_s": -32.799419423908844,
+            "negative_mean_log_likelihood": 8.435661566973508,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 6.750155989720952e-14
+          },
+          "null_at_truth_on": 8.436709614809779,
+          "null_at_truth_off": 8.43635475917225
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.606998050114922,
+              1.536398549729805,
+              0.7,
+              -0.35,
+              0.9997793558902626
+            ],
+            "offset_km_s": -27.40170597166155,
+            "negative_mean_log_likelihood": 8.457454087025098,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.790923296444817e-13
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.607007123731292,
+              1.5370697570650256,
+              0.7,
+              -0.35,
+              0.9996324214676265
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.457460219048947,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.6060043839825084e-13
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.593624570569157,
+              1.4901915872770184,
+              0.75,
+              -0.35,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45754492696371,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.948752353404416e-13
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.6076489777561265,
+              1.534063100341435,
+              0.7,
+              -0.35,
+              0.9992732649165559
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.457551141567114,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.376764022178236e-06
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.594204135238456,
+              1.487985978414619,
+              0.75,
+              -0.35,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.457634181547705,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.842170943040401e-14
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.607725572898024,
+              1.5325709633425317,
+              0.7,
+              -0.35,
+              0.9990147407702314
+            ],
+            "offset_km_s": -21.515778980559585,
+            "negative_mean_log_likelihood": 8.457658747276454,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.327027459614328e-13
+          },
+          "null_at_truth_on": 8.4577736171704,
+          "null_at_truth_off": 8.457867388458096
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.6415225876670436,
+              1.5718168765789922,
+              0.7,
+              -0.182192183662506,
+              0.9523629653056571
+            ],
+            "offset_km_s": -15.498696819127577,
+            "negative_mean_log_likelihood": 8.465779294452016,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.291411422243982e-12
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.641978033253863,
+              1.560860335640466,
+              0.7,
+              -0.19488231831647912,
+              0.9512704329811277
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.46566302034856,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.644817698183033e-11
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.6261400649250306,
+              1.5379600940326967,
+              0.75,
+              -0.25,
+              0.9478690850246768
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.465672727958772,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 6.330935775622493e-12
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.642320329623871,
+              1.5623833626558095,
+              0.7,
+              -0.1930769845850167,
+              0.9512128529821449
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.465851286956635,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.0576428621789091e-11
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.626526138040921,
+              1.5379748548724246,
+              0.75,
+              -0.25,
+              0.9476874903208276
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.465861263106495,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.1671553440683056e-12
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.6050910975852637,
+              1.6282287096196875,
+              0.8030561576735682,
+              -0.1738273446217226,
+              0.9538277749697274
+            ],
+            "offset_km_s": -15.298927676138065,
+            "negative_mean_log_likelihood": 8.46602430721369,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.11543056257568152,
+            "restart_likelihood_gap_per_member": 2.339286808705765e-07
+          },
+          "null_at_truth_on": 8.465902741365099,
+          "null_at_truth_off": 8.46609670598729
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.5469120330415658,
+              1.5303761519269221,
+              0.9,
+              -0.35,
+              0.9542117407578389
+            ],
+            "offset_km_s": -23.464355709828357,
+            "negative_mean_log_likelihood": 8.453429612571782,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.2382096176443156e-13
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.547238358203054,
+              1.527552302717186,
+              0.9,
+              -0.35,
+              0.9529039075944223
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.453461492515986,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.1183234600339347e-10
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.5619254609670117,
+              1.5113601525829727,
+              0.85,
+              -0.35,
+              0.952801844295985
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.453467328565727,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.212630575599178e-11
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.546873041565459,
+              1.5299928059767578,
+              0.9,
+              -0.35,
+              0.9540894538293612
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.453376746532985,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.1109868580660986e-10
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5615791013596434,
+              1.5137758799370435,
+              0.85,
+              -0.35,
+              0.9539909215375784
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45338251790604,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.355449169044732e-11
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.546612444340341,
+              1.5319274652581822,
+              0.9,
+              -0.35,
+              0.9548755165799722
+            ],
+            "offset_km_s": -17.740972664670956,
+            "negative_mean_log_likelihood": 8.453434366458822,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.6245711567370904e-05
+          },
+          "null_at_truth_on": 8.453516934824242,
+          "null_at_truth_off": 8.453433229358282
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.650197778562743,
+              1.6145023564000387,
+              0.7,
+              -0.32693199800900796,
+              0.9580191878402474
+            ],
+            "offset_km_s": -17.414240075552296,
+            "negative_mean_log_likelihood": 8.475949056406542,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.983811561804941e-07
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.6505619441354233,
+              1.608764813343066,
+              0.7,
+              -0.333599608622062,
+              0.9574017244104847
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.475834597301445,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.184918912462308e-12
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.63317978067091,
+              1.6331081951509776,
+              0.75,
+              -0.33211738903452137,
+              0.9583375165265953
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.475838782040128,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 9.502837272634679e-08
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.6507699782665948,
+              1.6083971787635187,
+              0.7,
+              -0.3343292891718157,
+              0.9572247545945424
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.475940367739248,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.075934128877634e-06
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.6333852138236993,
+              1.6330041315523958,
+              0.75,
+              -0.3325079298012629,
+              0.9581796825709591
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.475944666229307,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.224144590419087e-06
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.609556115066074,
+              1.6751052309443755,
+              0.819138811559603,
+              -0.3181205140589654,
+              0.9601325857633549
+            ],
+            "offset_km_s": -15.588880641264682,
+            "negative_mean_log_likelihood": 8.476115953822935,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.04554212277290655,
+            "restart_likelihood_gap_per_member": 7.296926973765494e-08
+          },
+          "null_at_truth_on": 8.476728892793073,
+          "null_at_truth_off": 8.476842656987554
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.6211786660720624,
+              1.479854853533273,
+              0.7,
+              -0.35,
+              0.9480689541043108
+            ],
+            "offset_km_s": -31.788795071849297,
+            "negative_mean_log_likelihood": 8.455129481518346,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.638334409421077e-14
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.621378823792404,
+              1.4760818778970006,
+              0.7,
+              -0.35,
+              0.9454168950629424
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45528584285529,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.0375701953744283e-12
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.6050076868718124,
+              1.4957488733621656,
+              0.75,
+              -0.35,
+              0.9456535389320899
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.455294239858436,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 6.408384933820344e-11
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.621252150850026,
+              1.4772329301578409,
+              0.7,
+              -0.35,
+              0.9467929990483838
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45515746657008,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.958155082476992e-06
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.6048518753528067,
+              1.4969703836387027,
+              0.75,
+              -0.35,
+              0.9470525364534861
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45516565298519,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.918449415607483e-06
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.6211124741250384,
+              1.479650982823886,
+              0.7,
+              -0.35,
+              0.948385744164487
+            ],
+            "offset_km_s": -26.287752050689527,
+            "negative_mean_log_likelihood": 8.4551320599825,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.6201263381153694e-12
+          },
+          "null_at_truth_on": 8.45534977175185,
+          "null_at_truth_off": 8.455218485741714
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.61681912291285,
+              1.5758597918258812,
+              0.7,
+              -0.20907212959027913,
+              0.9535432982609087
+            ],
+            "offset_km_s": -40.06651898898185,
+            "negative_mean_log_likelihood": 8.451915648434198,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.9237944570704713e-12
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.6169816216369677,
+              1.5730359461845045,
+              0.7,
+              -0.21076082749678213,
+              0.9511406903690804
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45230919272415,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.546673900065798e-11
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.601065214675775,
+              1.562570189407598,
+              0.75,
+              -0.25,
+              0.9490676288751063
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.452317196109778,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.327294326842093e-11
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.6162135499430303,
+              1.5785196731105455,
+              0.7,
+              -0.20559762404104662,
+              0.9526080672710164
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45199517094025,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.693490372024826e-12
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.6004869671821513,
+              1.5635186891934572,
+              0.75,
+              -0.25,
+              0.9502098002075657
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.4520038190302,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.23163759378076e-12
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.61586204814269,
+              1.5849828387333038,
+              0.7,
+              -0.19907988796748546,
+              0.9542755678756748
+            ],
+            "offset_km_s": -34.40541017767105,
+            "negative_mean_log_likelihood": 8.45177870875704,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.2347456390671141e-11
+          },
+          "null_at_truth_on": 8.45236750929115,
+          "null_at_truth_off": 8.452051957242961
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.5858502358486315,
+              2.0829952982378694,
+              0.7,
+              0.0917656325970605,
+              1.0
+            ],
+            "offset_km_s": -39.56187366252024,
+            "negative_mean_log_likelihood": 8.464608556098327,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.5223378113660146e-12
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.5852126324029134,
+              2.0904206110867176,
+              0.7,
+              0.09356799649310504,
+              1.0
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.464918657304525,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 6.288303211476887e-13
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.572337685894721,
+              1.7164621362731611,
+              0.8211702626639256,
+              -0.25,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.46526381594829,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.2270174976645194e-07
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.5856093820793014,
+              2.0860892736264915,
+              0.7,
+              0.09256476329856206,
+              1.0
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.464820649904674,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.708050131554728e-06
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5716770635554336,
+              1.715287875509551,
+              0.8235994357608052,
+              -0.25,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.465170015114374,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.1676155565207864e-07
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.585657710395618,
+              2.0856686621756237,
+              0.7,
+              0.0943216187155026,
+              1.0
+            ],
+            "offset_km_s": -34.03944691070815,
+            "negative_mean_log_likelihood": 8.46466374961984,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.9896085607106215e-12
+          },
+          "null_at_truth_on": 8.465644491555706,
+          "null_at_truth_off": 8.465546038000516
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.548833487642475,
+              1.4919175388645773,
+              0.9,
+              -0.35,
+              0.9419734175529855
+            ],
+            "offset_km_s": -25.453077255181718,
+            "negative_mean_log_likelihood": 8.457314977295672,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.881784197001252e-14
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.548975787134209,
+              1.4909818131119659,
+              0.9,
+              -0.35,
+              0.9411437008693828
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.457332835162207,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.7906565946977935e-12
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.563430666110338,
+              1.475052727881846,
+              0.85,
+              -0.35,
+              0.9411655518001362
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.457340720363593,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.8394176726797014e-11
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.5491674305697622,
+              1.4906194297231514,
+              0.9,
+              -0.35,
+              0.9414382652945985
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.45736691181939,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.3714363805993344e-12
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5636327360374365,
+              1.4747121931624056,
+              0.85,
+              -0.35,
+              0.941463554296431
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.457375102069772,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.727438327582604e-09
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.5491263769767385,
+              1.4906488527178827,
+              0.9,
+              -0.35,
+              0.9417325499045209
+            ],
+            "offset_km_s": -19.82211595438328,
+            "negative_mean_log_likelihood": 8.45744773490217,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.3677947663381929e-13
+          },
+          "null_at_truth_on": 8.457405859137067,
+          "null_at_truth_off": 8.457441554978747
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.5728570558003767,
+              1.6091076808409444,
+              0.7,
+              -0.35,
+              0.9635522218146508
+            ],
+            "offset_km_s": -14.787915770730914,
+            "negative_mean_log_likelihood": 8.44574184014909,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.2054513425805453e-06
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.573377354442148,
+              1.6058502203715794,
+              0.7,
+              -0.35,
+              0.9628935333159199
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.44565963623062,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.345473652023202e-06
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.5562560245824626,
+              1.6285319851165818,
+              0.75,
+              -0.35,
+              0.9636932931489475
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.445662292291955,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.488091446930298e-06
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.573497998359949,
+              1.6084160759981678,
+              0.7,
+              -0.35,
+              0.9623613813821391
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.445950894349501,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.2436275887448573e-12
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5563816038294047,
+              1.6311506458086744,
+              0.75,
+              -0.35,
+              0.963163761251747
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.445953886225244,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.611189428516127e-06
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.538813181290082,
+              1.6559535392309535,
+              0.8019265287703213,
+              -0.35,
+              0.9643635089458354
+            ],
+            "offset_km_s": -14.578387690796806,
+            "negative_mean_log_likelihood": 8.446095464448645,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.7112360595206155e-07
+          },
+          "null_at_truth_on": 8.445954360830989,
+          "null_at_truth_off": 8.44625735787978
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.595685480595049,
+              1.4267339841889561,
+              0.7,
+              -0.35,
+              0.9286983630729307
+            ],
+            "offset_km_s": -30.671189865910996,
+            "negative_mean_log_likelihood": 8.447169171950154,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.460165818429232e-11
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.5959015158361094,
+              1.4235313658324227,
+              0.7,
+              -0.35,
+              0.9264930163904728
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.447339336484115,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.545430450278218e-13
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.5800506742870275,
+              1.4423810816304945,
+              0.75,
+              -0.35,
+              0.9264994271009543
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.44734897543606,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.4868995751603507e-12
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.5958840831356382,
+              1.4250566664773414,
+              0.7,
+              -0.35,
+              0.9279505482409466
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.44728023405003,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 9.023892744153272e-13
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.580001561458454,
+              1.443978890931937,
+              0.75,
+              -0.35,
+              0.9279924128434207
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.447289938398956,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.33148803280892e-08
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.5956960978803902,
+              1.4272994411676065,
+              0.7,
+              -0.35,
+              0.9292227697766295
+            ],
+            "offset_km_s": -25.04129433417411,
+            "negative_mean_log_likelihood": 8.447241778686951,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.8333780594257405e-12
+          },
+          "null_at_truth_on": 8.447444587734717,
+          "null_at_truth_off": 8.447384256131468
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.6044311433538683,
+              1.3936107253160075,
+              0.7,
+              -0.35,
+              0.880989578465128
+            ],
+            "offset_km_s": -17.080896771195864,
+            "negative_mean_log_likelihood": 8.450776568748772,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.2026824808563106e-13
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.6044768488197985,
+              1.394925731744991,
+              0.7,
+              -0.35,
+              0.8815798195003729
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.450710726542502,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.2594369991347776e-12
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.5863712887963026,
+              1.4869800879681965,
+              0.75,
+              -0.35,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.450782426694008,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.268496584496461e-13
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.6045649408019087,
+              1.3922824849811264,
+              0.7,
+              -0.35,
+              0.8798518911876961
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.450745434098149,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.400124791776761e-13
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.586378555941153,
+              1.4874928270462453,
+              0.75,
+              -0.35,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.450822499571753,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.0658141036401503e-14
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.6045465141895145,
+              1.3906943714348232,
+              0.7,
+              -0.35,
+              0.8793102329917195
+            ],
+            "offset_km_s": -14.130040720690213,
+            "negative_mean_log_likelihood": 8.45087481662531,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.94031507211912e-13
+          },
+          "null_at_truth_on": 8.451006906657344,
+          "null_at_truth_off": 8.451052561783065
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.5425551679971683,
+              1.7984825848621955,
+              0.9,
+              -0.24676455797830882,
+              0.9838558555293994
+            ],
+            "offset_km_s": -23.6622673592403,
+            "negative_mean_log_likelihood": 8.46575276894879,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.975948399987828e-07
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.613665967158456,
+              1.6916642918134848,
+              0.7,
+              -0.2536060474134809,
+              0.9780101652531189
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.46574721300115,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.11226608321158e-12
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.5980023727075774,
+              1.676697990572268,
+              0.75,
+              -0.2775367288257027,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.46575293317009,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.8388601130681081e-06
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.6130169680900845,
+              1.702792030541549,
+              0.7,
+              -0.2443626812822941,
+              0.9801403269808718
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.465685007520248,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.105693562905799e-11
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5979127993986952,
+              1.6786239582799483,
+              0.75,
+              -0.2732582356027913,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.465693399506831,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.1154224797138568e-06
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.5414459804065506,
+              1.810100821349525,
+              0.9,
+              -0.2363208224919463,
+              0.9852281316416553
+            ],
+            "offset_km_s": -18.1383207458529,
+            "negative_mean_log_likelihood": 8.465773499675382,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.595612613731646e-11
+          },
+          "null_at_truth_on": 8.46604249021967,
+          "null_at_truth_off": 8.465982724984308
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.614868862421584,
+              1.4085436790506245,
+              0.7,
+              -0.35,
+              0.9548791876944391
+            ],
+            "offset_km_s": -35.0817473149039,
+            "negative_mean_log_likelihood": 8.447332230630847,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 6.102425764709096e-06
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.5821963475457173,
+              1.444449722864166,
+              0.8032054267733271,
+              -0.35,
+              0.9540025075654351
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.44758783332479,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 8.60936886226682e-08
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.582957927701842,
+              1.4436162709616973,
+              0.8007176365573451,
+              -0.35,
+              0.9539919469699649
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.447587814739173,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.0334730049521568e-07
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.5819945463279654,
+              1.444927919399439,
+              0.8032138163262652,
+              -0.35,
+              0.9547793305512443
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.447445958326131,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.886145070301609e-08
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.5827421355524702,
+              1.4440867275744087,
+              0.8007795494178487,
+              -0.35,
+              0.9547619668012283
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.447445941178467,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 9.487173180389163e-08
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.581838320635577,
+              1.4455658872214983,
+              0.8031974165597264,
+              -0.35,
+              0.9553915157804799
+            ],
+            "offset_km_s": -28.819307546957713,
+            "negative_mean_log_likelihood": 8.44735041634752,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 5.2199892408566484e-08
+          },
+          "null_at_truth_on": 8.44780645411878,
+          "null_at_truth_off": 8.447671365659398
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.5879812172374748,
+              1.5006727317865924,
+              0.7,
+              -0.2635848177682241,
+              0.9479213265475167
+            ],
+            "offset_km_s": -16.432881878767414,
+            "negative_mean_log_likelihood": 8.448071481441687,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.227551476607914e-12
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.5876477277278824,
+              1.5169536898313987,
+              0.7,
+              -0.23838419340932937,
+              0.9484489196531565
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.44809707952728,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.689582056016661e-13
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.5708641481615553,
+              1.5300418750909812,
+              0.75,
+              -0.25,
+              0.9481959063413804
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.448100850672796,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 9.423863627233686e-07
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.5877529968029065,
+              1.5134764404563805,
+              0.7,
+              -0.24812167652362074,
+              0.9492782215415216
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.448160373178762,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.2185807918285718e-12
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.570636619989014,
+              1.5343338780509437,
+              0.75,
+              -0.25,
+              0.9496612221334287
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.448164311628897,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 3.652189661806915e-12
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.588068161019359,
+              1.4976583500136096,
+              0.7,
+              -0.27225057371860506,
+              0.9486452048566325
+            ],
+            "offset_km_s": -14.44211597265956,
+            "negative_mean_log_likelihood": 8.448191573955183,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 9.698908343125368e-13
+          },
+          "null_at_truth_on": 8.448253133147714,
+          "null_at_truth_off": 8.448311461500442
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.579423415576151,
+              1.7047468218355508,
+              0.7,
+              -0.11228005507475461,
+              1.0
+            ],
+            "offset_km_s": -15.71223607196847,
+            "negative_mean_log_likelihood": 8.444660961936327,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.021494083237485e-12
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.579080485654983,
+              1.717853691384625,
+              0.7,
+              -0.09500815839126314,
+              1.0
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.444654169680888,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.597033699203166e-12
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.5713534324999467,
+              1.549476045296712,
+              0.75,
+              -0.25,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.445101248520874,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.263256414560601e-14
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.57915676314291,
+              1.713215240588863,
+              0.7,
+              -0.10359715676120312,
+              1.0
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.444738912906963,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.123190925995004e-13
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.571090604327294,
+              1.5519795364439712,
+              0.75,
+              -0.25,
+              0.97
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.445179656746904,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 9.947598300641403e-14
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.579426751646679,
+              1.7017535629706297,
+              0.7,
+              -0.11889421493131216,
+              1.0
+            ],
+            "offset_km_s": -15.322696182188228,
+            "negative_mean_log_likelihood": 8.44480210251389,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.6574298317427747e-12
+          },
+          "null_at_truth_on": 8.44561118106318,
+          "null_at_truth_off": 8.44567887191179
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.5876625764702057,
+              1.6271849697772613,
+              0.8027441835160943,
+              -0.35,
+              0.9684788637196464
+            ],
+            "offset_km_s": -26.65394027148152,
+            "negative_mean_log_likelihood": 8.464405225938238,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.074839506287617e-07
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.6222583632315963,
+              1.5835419426208248,
+              0.7,
+              -0.35,
+              0.9667254460299304
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.464342271180469,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.460698725481052e-14
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.6051121247035383,
+              1.6054131452158886,
+              0.75,
+              -0.35,
+              0.9673739787734225
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.464346278829622,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.4244605495150608e-11
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.622604917467466,
+              1.5814136328914026,
+              0.7,
+              -0.35,
+              0.9665832035350572
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.464354524395617,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.842170943040401e-14
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.6054675229241258,
+              1.603238529458963,
+              0.75,
+              -0.35,
+              0.9672188539379423
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.464358393869066,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.7639223415244487e-11
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.557836542792119,
+              1.6598354626693368,
+              0.9,
+              -0.35,
+              0.9684052099820984
+            ],
+            "offset_km_s": -20.599283133049173,
+            "negative_mean_log_likelihood": 8.46451773350397,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.5579538487363607e-13
+          },
+          "null_at_truth_on": 8.464600543104497,
+          "null_at_truth_off": 8.464606732543281
+        },
+        {
+          "grs_broad_on": {
+            "parameters": [
+              2.619165679163975,
+              1.4460446453123035,
+              0.7,
+              -0.35,
+              0.90857737317903
+            ],
+            "offset_km_s": -45.445304217240256,
+            "negative_mean_log_likelihood": 8.461579521478976,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 2.602362769721367e-12
+          },
+          "null_broad_on": {
+            "parameters": [
+              2.619225974600567,
+              1.4476520311998993,
+              0.7,
+              -0.35,
+              0.9064201089661788
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.462181776369647,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.8349766151004587e-12
+          },
+          "null_tight_on": {
+            "parameters": [
+              2.60223965719196,
+              1.4933321397290489,
+              0.75,
+              -0.35,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.462194522378898,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.884981308350689e-13
+          },
+          "null_broad_off": {
+            "parameters": [
+              2.6182137134721524,
+              1.449858845135009,
+              0.7,
+              -0.35,
+              0.9078981252059656
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.461747912651411,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 7.105427357601002e-15
+          },
+          "null_tight_off": {
+            "parameters": [
+              2.601336046294303,
+              1.4926886885721102,
+              0.75,
+              -0.35,
+              0.92
+            ],
+            "offset_km_s": 0.0,
+            "negative_mean_log_likelihood": 8.461758756128058,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 4.336813915983839e-06
+          },
+          "grs_broad_off": {
+            "parameters": [
+              2.618132977840698,
+              1.4485275407975406,
+              0.7,
+              -0.35,
+              0.9089954018980508
+            ],
+            "offset_km_s": -40.0070106886216,
+            "negative_mean_log_likelihood": 8.461341711666039,
+            "optimizer_success": true,
+            "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "distance_to_bound": 0.0,
+            "restart_likelihood_gap_per_member": 1.0553749826058834e-05
+          },
+          "null_at_truth_on": 8.462409414776504,
+          "null_at_truth_off": 8.461961674589677
+        }
+      ],
+      "first_mock_refined_contrast_change": {
+        "matched_broad_omission_mass_percent": -0.00023890261399150958,
+        "tight_vs_inclusive_mass_percent": -0.000802302587432635,
+        "paired_tight_injection_mass_percent": -0.001163591897523908,
+        "paired_broad_injection_mass_percent": -0.0003428030393104464,
+        "tight_null_shift_from_truth_percent": 0.0004780331923415204,
+        "fit_on_gain_over_truth": -0.0015172691419138573,
+        "fit_on_gain_over_fit": -5.201329622650519e-05,
+        "fit_off_gain_over_truth": -0.0015510200755670667,
+        "fit_off_gain_over_fit": -5.5471369705628604e-05
+      }
+    }
+  },
+  "physics_pass": false,
+  "gate_effect": "NONE",
+  "Rule9_cleared": false
+}

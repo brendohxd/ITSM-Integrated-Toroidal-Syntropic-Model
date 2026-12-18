@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## GRAGAS free-nuisance cluster control — 18 December 2026
+
+- Added 48 paired mock fits, explicit 15/100 km/s errors, free anisotropy and tracer scale, matched nuisance comparisons, and a population check. [Report](Theory/Gates/STAT-001/GRAGAS_FREE_NUISANCE_V1_2026-12-18/REPORT.md).
+
 ## ND-GR two-sentinel likelihood control — 18 December 2026
 
 - Checked CamB and F583-1 with the same public-input cylindrical likelihood, isolated MOND and two convention diagnostics. [Report](Theory/Gates/STAT-001/SPARC_NDGR_TWO_SENTINELS_V1_2026-12-18/REPORT.md).

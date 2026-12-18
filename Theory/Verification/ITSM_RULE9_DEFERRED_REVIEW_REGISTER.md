@@ -6692,3 +6692,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch ND-GR two-sentinel likelihood comparison (18 December 2026)
 
 [Owner](../Gates/STAT-001/SPARC_NDGR_TWO_SENTINELS_V1_2026-12-18/REPORT.md). Reuse the public-input likelihood and alternative convention diagnostics provisionally for the two registered galaxies. The original pipeline and 143-object fit remain open. Independent ITSM sampling and matching holds persist. Inherit Evidence Watch programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch GRAGAS free-nuisance control (18 December 2026)
+
+[Owner](../Gates/STAT-001/GRAGAS_FREE_NUISANCE_V1_2026-12-18/REPORT.md). The paired mock and population comparisons are available for provisional equilibrium-controls reuse. Original joint posterior reproduction, selection reconciliation and a physical ITSM metric remain open. Inherit Evidence Watch programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
