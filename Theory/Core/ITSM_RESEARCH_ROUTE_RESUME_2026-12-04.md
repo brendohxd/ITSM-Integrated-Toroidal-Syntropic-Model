@@ -243,6 +243,34 @@ common-domain recovery can be supplied. Proceed to H4.
 
 - **17 December Evidence Watch:** Five source-checked additions are queued. Weyl and quadratic GR ringdown are the highest-priority observational controls in this batch. [Scope and prerequisites](ITSM_EXTERNAL_EVIDENCE_WATCH_2026-12-17.md)
 
+### Queued Evidence Watch controls
+
+The order below applies when the observational programme resumes. Start
+with the input checks at Medium. [Evidence and source links](ITSM_EXTERNAL_EVIDENCE_WATCH_2026-12-17.md)
+
+1. **A12.5 / A11 · Weyl tomography.** Locate the exact tomographic galaxy
+   and CMB-lensing inputs, bin selections and kernels, data vector, scale
+   cuts, covariance, bias model and Planck background assumptions. Record
+   versioned inputs and any publication-only quantities. With adequate
+   inputs, freeze a GR replay contract, reproduce the per-bin diagnostics
+   and global amplitude, then vary the background priors using the same
+   treatment of the data. Record numerical tolerances and input gaps
+   before interpreting any discrepant bin. The ITSM arm requires the
+   physical Weyl potential and the A11 perturbation and observation map.
+2. **A12.7 · Quadratic GR ringdown.** Locate the exact waveform release
+   or the published equations and calibration parameters, plus the
+   numerical-relativity cases for a matched control. Verify the parent
+   mode and quadratic contribution in the waveform convention before
+   staging injections. Freeze the residual statistic, noise model,
+   start-time range, waveform uncertainty and simulation split. Compare
+   linear and quadratic GR templates on GR-only injections with blinded
+   labels, and report false-positive rates at a threshold frozen before
+   unblinding. Any ITSM recovery arm requires a derived detector-domain
+   signal with specified frequency, damping, polarization and amplitude.
+
+The native Evidence Watch goal is paused. The physical prerequisites and
+the parent-action decision remain in force.
+
 ## 3. Deliver a reproducible checkpoint
 
 Keep the standing Rule-9 deferral and all substantive holds. R-tau remains

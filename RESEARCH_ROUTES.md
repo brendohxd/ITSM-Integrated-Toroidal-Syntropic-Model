@@ -43,7 +43,7 @@ decisions.
 
 ## Current handoff
 
-**17 December evidence watch.** Five comparator updates are queued. Weyl tomography and quadratic GR ringdown are the highest-priority new observational controls. [Evidence and prerequisites](Theory/Core/ITSM_EXTERNAL_EVIDENCE_WATCH_2026-12-17.md)
+**Evidence Watch queue.** Run the [Weyl tomography GR baseline and quadratic GR ringdown controls](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md#queued-evidence-watch-controls) in that order when the observational programme resumes. The first tasks are input checks at Medium. [Evidence and prerequisites](Theory/Core/ITSM_EXTERNAL_EVIDENCE_WATCH_2026-12-17.md)
 
 **14 December decision priority.** Start with the [R4C1 parent-action charter](Theory/Core/ITSM_R4C1_PARENT_ACTION_DECISION_CHARTER_V1_2026-12-14.md). The [Gate 1 entry assessment](Theory/Core/ITSM_R4C1_GATE1_ENTRY_V1_2026-12-14.md) parks the registered unchanged vortical B1-frame candidate as undecided. No distinct proposed method controls the characteristic obstruction and forced tails together. A09.2 is parked at the first overlap pending a different method that controls both strong reconstruction and ordinary Schur work. New broad fits remain downstream. The native Evidence Watch goal is paused.
 
@@ -534,7 +534,7 @@ comparators.
 | A12.3 | JWST luminosity functions and small-scale growth | ZENITH-z13 source and conditional selection and LRD width, compaction, masked-wing and burst-selection controls replay. Derive the physical transfer function, obtain joint population and selection inputs, and test complete merger, virial and scattering and SIDM forward models. [ZENITH report](Theory/Gates/COS-001/ZENITH_Z13_SELECTION_V1_2026-12-12/REPORT.md) · [LRD report](Theory/Gates/COS-001/LRD_WIDTH_AND_COMPACTION_V1_2026-12-12/REPORT.md) · [Wing control](Theory/Gates/COS-001/GN28074_WING_CONTROL_V1_2026-12-12/REPORT.md) · [Burst selection](Theory/Gates/COS-001/LRD_MERGER_SELECTION_V1_2026-12-12/REPORT.md) |
 | A12.4 | DESI void catalogues | Reproduce survey selection, redshift-space treatment and reconstruction in comparable mocks. ITSM inference depends on its structure evolution. |
 | A12.5 | Thermogravity and interacting-dark-energy controls | First derive the background and, where required, perturbations under A11. Use common likelihoods and early-only and zero-exchange comparators. |
-| A12.5 · Weyl tomography | 🔴 **High** · Galaxy–CMB lensing cross-spectra across redshift | Derive the cosmological Weyl response under A11. Freeze selection, scale cuts, bias, covariance and Planck-prior sensitivity. |
+| A12.5 · Weyl tomography | 🔴 **High** · First queued observational control | Audit the galaxy–CMB lensing data vector and reproduce the GR benchmark across redshift bins when the matching data and covariance are available. An ITSM comparison requires the A11 Weyl response. [Execution queue](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md#queued-evidence-watch-controls) |
 | A12.5 · BAO phase diagram | 🟠 **Medium** · Supernova-independent trajectory with early-ruler inputs | Reproduce the GR control and propagate the radial/transverse covariance. An ITSM comparison requires distances and both sound horizons. |
 | A12.5 · Full-shape–BAO covariance | 🟠 **Medium** · Shared-volume likelihood control | Inventory overlap and validate covariance blocks on matching mocks before any joint parameter or evidence comparison. |
 | A12.6 | Strong-lens slip/curvature, Bullet Cluster, and relaxed-cluster profiles | Require a metric/lensing prediction and shared parameters. Use image-plane comparisons where applicable. |
@@ -544,7 +544,7 @@ comparators.
 | A12.6 · Gravity-selected clusters | 🟠 **Medium** · O19 and O28 | Model gravity selection and merger controls. Jointly predict lensing, gas, X-ray, SZ and offsets with shared physical parameters. |
 | A12.6 · Dissipative SIDM | 🔴 **High** · [Six archived clocks verified](Theory/Gates/STAT-001/SIDM_COOLING_CONTROL_V1_2026-12-12/REPORT.md). Published cosmological density and lensing figures audited on common support. | Complete matched particle and survey-covariance checks when inputs are available. A same-conditions ITSM test needs a physical redistribution law and lensing map. [Report](Theory/Gates/STAT-001/SIDM_STACKED_LENS_V1_2026-12-12/REPORT.md) |
 | A12.7 | Dark-siren propagation and PTA thermal history | Derive the tensor response and GW/EM distance map for sirens. For induced PTA signals, include a Standard Model thermal transfer control before evaluating a topology attribution. |
-| A12.7 · Quadratic GR ringdown | 🔴 **High** · Numerical-relativity-calibrated null | Benchmark the quadratic mode with blind GR-only injections and waveform nuisance variation. ITSM recovery requires a frozen detector-domain waveform. |
+| A12.7 · Quadratic GR ringdown | 🔴 **High** · Second queued observational control | Verify the quadratic GR waveform and build a blinded GR-only false-positive control. ITSM injections require a derived detector-domain waveform. [Execution queue](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md#queued-evidence-watch-controls) |
 | A12.8 | Two-rung TRGB and other independent H0 branches | Preserve the reconstruction-dependent likelihood and propagate its uncertainty. Keep the observational calibration separate from the blind coefficient derivation under A04/A08. |
 
 **24 November calculation:** [regulator mixed pairing](Theory/Gates/RES-001/RES001_RTAU_REGULATOR_MIXED_PAIRING_V2_REPORT_2026-11-24.md) verified by direct eliminated-action and separate auxiliary-Schur algebra (11 main / 11 audit controls, exact replays). This does not export the reduced cross block. Next derive the compatible general-planar ordinary lift before composing the complete pairing.
@@ -964,3 +964,7 @@ Entries are grouped by date in chronological order. Each route outcome and its e
 ### 17 December 2026
 
 - **A11 / A12 · Evidence Watch** — Recorded Weyl tomography, the BAO phase diagram, quadratic GR ringdown, gravity-selected O19/O28 and full-shape–BAO cross-covariance. Source records checked on 18 December. Tests remain queued on their owning routes. [Evidence note](Theory/Core/ITSM_EXTERNAL_EVIDENCE_WATCH_2026-12-17.md)
+
+### 18 December 2026
+
+- **A11 / A12 · Observational queue** — Weyl GR baseline first, quadratic GR ringdown second. Added input checks and acceptance criteria to the [handoff](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md#queued-evidence-watch-controls).
