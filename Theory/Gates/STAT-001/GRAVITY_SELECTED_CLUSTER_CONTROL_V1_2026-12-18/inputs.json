@@ -1,0 +1,55 @@
+{
+  "sources": {
+    "Tang_v1": "https://arxiv.org/html/2612.27103v1",
+    "WtG_V": "https://arxiv.org/pdf/1606.03407",
+    "Andreon_Radovich_v1": "https://arxiv.org/html/2511.08693v1"
+  },
+  "WtG_fixed_cosmology": {
+    "ln_L_intercept": 1.65,
+    "L_slope": 1.35,
+    "ln_L_intrinsic_sigma": 0.43,
+    "ln_T_intercept": 2.16,
+    "T_slope": 0.63,
+    "ln_T_intrinsic_sigma": 0.161,
+    "intrinsic_L_T_correlation": 0.54,
+    "ln_lensing_mass_intrinsic_sigma": 0.17
+  },
+  "clusters": {
+    "O19": {
+      "z": 0.422,
+      "log10_M500": 14.89,
+      "M500_error_dex": 0.11,
+      "r500_kpc": 1208,
+      "L500_in_1e43_erg_s": 16.57,
+      "L500_error_in_1e43_erg_s": 1.01,
+      "T500_core_excised_keV": 2.1,
+      "T500_lower_upper_keV": [0.3, 0.4],
+      "lensing_deg": [130.5909, 1.6474],
+      "xray_peak_deg": [130.5942, 1.6443],
+      "galaxy_barycentre_deg": [130.5845, 1.6467],
+      "log10_M200": 15.06,
+      "M200_error_dex": 0.10,
+      "log10_Y200_Mpc2": -5.05,
+      "Y200_error_in_1e_6_Mpc2": 13.4,
+      "follow_up": "Compton Y at fixed mass outlier"
+    },
+    "O28": {
+      "z": 0.313,
+      "log10_M500": 14.51,
+      "M500_error_dex": 0.14,
+      "r500_kpc": 938,
+      "L500_in_1e43_erg_s": 7.36,
+      "L500_error_in_1e43_erg_s": 0.49,
+      "T500_core_excised_keV": 3.2,
+      "T500_lower_upper_keV": [0.6, 0.7],
+      "lensing_deg": [223.0843, -0.9708],
+      "xray_peak_deg": [223.0908, -0.9743],
+      "galaxy_barycentre_deg": [223.0843, -0.9708],
+      "log10_M200": 14.67,
+      "M200_error_dex": 0.14,
+      "log10_Y200_Mpc2": -4.51,
+      "Y200_error_in_1e_6_Mpc2": 10.2,
+      "follow_up": "Candidate X-ray luminosity at fixed mass outlier"
+    }
+  }
+}

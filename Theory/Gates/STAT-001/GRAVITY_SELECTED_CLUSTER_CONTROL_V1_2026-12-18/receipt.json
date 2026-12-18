@@ -1,0 +1,2398 @@
+{
+  "input_sha256": "31e183c783987cddcc2f8de70b1eef4f51696d48e17230dd33de526ae4506114",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "xray_comparison": {
+    "O19": {
+      "baseline": {
+        "conditional_inputs": {
+          "intrinsic_scale": 1.0,
+          "extra_lensing_scatter": false,
+          "ln_mass_prior_slope": 0.0,
+          "measurement_LT_correlation": 0.0
+        },
+        "median_Lref_in_1e43_erg_s": 62.49768815989769,
+        "median_Tref_keV": 8.508244971269555,
+        "median_Tref_given_observed_L_keV": 5.706078619653561,
+        "ln_LT_residuals": [
+          -1.3275357351781212,
+          -1.3990983452441197
+        ],
+        "ln_LT_covariance": [
+          [
+            0.3055341154843792,
+            0.09194629854983871
+          ],
+          [
+            0.09194629854983871,
+            0.07916109043436918
+          ]
+        ],
+        "marginal_L_T_standardized": [
+          -2.4016867685946193,
+          -4.972701141290336
+        ],
+        "temperature_standardized_given_L": -4.405120527312071,
+        "joint_squared_distance": 25.173186194588638
+      },
+      "sensitivity_grid": [
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 62.49768815989769,
+          "median_Tref_keV": 8.508244971269555,
+          "median_Tref_given_observed_L_keV": 5.706078619653561,
+          "ln_LT_residuals": [
+            -1.3275357351781212,
+            -1.3990983452441197
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3055341154843792,
+              0.09194629854983871
+            ],
+            [
+              0.09194629854983871,
+              0.07916109043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -2.4016867685946193,
+            -4.972701141290336
+          ],
+          "temperature_standardized_given_L": -4.405120527312071,
+          "joint_squared_distance": 25.173186194588638
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 62.49768815989769,
+          "median_Tref_keV": 8.508244971269555,
+          "median_Tref_given_observed_L_keV": 5.83341225976854,
+          "ln_LT_residuals": [
+            -1.3275357351781212,
+            -1.3990983452441197
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3055341154843792,
+              0.08686683767677494
+            ],
+            [
+              0.08686683767677494,
+              0.07916109043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -2.4016867685946193,
+            -4.972701141290336
+          ],
+          "temperature_standardized_given_L": -4.377782952828358,
+          "joint_squared_distance": 24.933082916517037
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 62.49768815989769,
+          "median_Tref_keV": 8.508244971269555,
+          "median_Tref_given_observed_L_keV": 5.5815244600866585,
+          "ln_LT_residuals": [
+            -1.3275357351781212,
+            -1.3990983452441197
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3055341154843792,
+              0.09702575942290248
+            ],
+            [
+              0.09702575942290248,
+              0.07916109043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -2.4016867685946193,
+            -4.972701141290336
+          ],
+          "temperature_standardized_given_L": -4.445614367167651,
+          "joint_squared_distance": 25.5315864360099
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 52.5579597219438,
+          "median_Tref_keV": 7.847562322323652,
+          "median_Tref_given_observed_L_keV": 5.544604933293914,
+          "ln_LT_residuals": [
+            -1.1543227239087919,
+            -1.3182656066517662
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3055341154843792,
+              0.09194629854983871
+            ],
+            [
+              0.09194629854983871,
+              0.07916109043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -2.0883216468202046,
+            -4.685403931041913
+          ],
+          "temperature_standardized_given_L": -4.278612953831581,
+          "joint_squared_distance": 22.667616109273254
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 52.5579597219438,
+          "median_Tref_keV": 7.847562322323652,
+          "median_Tref_given_observed_L_keV": 5.652035923565033,
+          "ln_LT_residuals": [
+            -1.1543227239087919,
+            -1.3182656066517662
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3055341154843792,
+              0.08686683767677494
+            ],
+            [
+              0.08686683767677494,
+              0.07916109043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -2.0883216468202046,
+            -4.685403931041913
+          ],
+          "temperature_standardized_given_L": -4.242437214978339,
+          "joint_squared_distance": 22.359360823611016
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 52.5579597219438,
+          "median_Tref_keV": 7.847562322323652,
+          "median_Tref_given_observed_L_keV": 5.439215936001381,
+          "ln_LT_residuals": [
+            -1.1543227239087919,
+            -1.3182656066517662
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3055341154843792,
+              0.09702575942290248
+            ],
+            [
+              0.09702575942290248,
+              0.07916109043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -2.0883216468202046,
+            -4.685403931041913
+          ],
+          "temperature_standardized_given_L": -4.328157511177996,
+          "joint_squared_distance": 23.094034742144355
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 44.19906098072201,
+          "median_Tref_keV": 7.23818303430496,
+          "median_Tref_given_observed_L_keV": 5.387700716288712,
+          "ln_LT_residuals": [
+            -0.9811097126394626,
+            -1.2374328680594124
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3055341154843792,
+              0.09194629854983871
+            ],
+            [
+              0.09194629854983871,
+              0.07916109043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.7749565250457902,
+            -4.39810672079349
+          ],
+          "temperature_standardized_given_L": -4.152105380351089,
+          "joint_squared_distance": 20.390449755343088
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 44.19906098072201,
+          "median_Tref_keV": 7.23818303430496,
+          "median_Tref_given_observed_L_keV": 5.476299061115418,
+          "ln_LT_residuals": [
+            -0.9811097126394626,
+            -1.2374328680594124
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3055341154843792,
+              0.08686683767677494
+            ],
+            [
+              0.08686683767677494,
+              0.07916109043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.7749565250457902,
+            -4.39810672079349
+          ],
+          "temperature_standardized_given_L": -4.10709147712832,
+          "joint_squared_distance": 20.0186710673027
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 44.19906098072201,
+          "median_Tref_keV": 7.23818303430496,
+          "median_Tref_given_observed_L_keV": 5.300535760438474,
+          "ln_LT_residuals": [
+            -0.9811097126394626,
+            -1.2374328680594124
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3055341154843792,
+              0.09702575942290248
+            ],
+            [
+              0.09702575942290248,
+              0.07916109043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.7749565250457902,
+            -4.39810672079349
+          ],
+          "temperature_standardized_given_L": -4.21070065518834,
+          "joint_squared_distance": 20.88047067340615
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 62.49768815989769,
+          "median_Tref_keV": 8.508244971269555,
+          "median_Tref_given_observed_L_keV": 5.524437270134413,
+          "ln_LT_residuals": [
+            -1.3275357351781212,
+            -1.3990983452441197
+          ],
+          "ln_LT_covariance": [
+            [
+              0.35820436548437923,
+              0.11652574854983871
+            ],
+            [
+              0.11652574854983871,
+              0.09063150043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -2.2180982708272987,
+            -4.647385064742373
+          ],
+          "temperature_standardized_given_L": -4.212379557275411,
+          "joint_squared_distance": 22.66410147359884
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 62.49768815989769,
+          "median_Tref_keV": 8.508244971269555,
+          "median_Tref_given_observed_L_keV": 5.629419357202355,
+          "ln_LT_residuals": [
+            -1.3275357351781212,
+            -1.3990983452441197
+          ],
+          "ln_LT_covariance": [
+            [
+              0.35820436548437923,
+              0.11144628767677495
+            ],
+            [
+              0.11144628767677495,
+              0.09063150043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -2.2180982708272987,
+            -4.647385064742373
+          ],
+          "temperature_standardized_given_L": -4.168473229209618,
+          "joint_squared_distance": 22.29612900168432
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 62.49768815989769,
+          "median_Tref_keV": 8.508244971269555,
+          "median_Tref_given_observed_L_keV": 5.421412976207437,
+          "ln_LT_residuals": [
+            -1.3275357351781212,
+            -1.3990983452441197
+          ],
+          "ln_LT_covariance": [
+            [
+              0.35820436548437923,
+              0.12160520942290248
+            ],
+            [
+              0.12160520942290248,
+              0.09063150043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -2.2180982708272987,
+            -4.647385064742373
+          ],
+          "temperature_standardized_given_L": -4.269374601002376,
+          "joint_squared_distance": 23.14751942273125
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 48.61278466909013,
+          "median_Tref_keV": 7.566941459407943,
+          "median_Tref_given_observed_L_keV": 5.3316742878934456,
+          "ln_LT_residuals": [
+            -1.0762927239087918,
+            -1.281851606651766
+          ],
+          "ln_LT_covariance": [
+            [
+              0.35820436548437923,
+              0.11652574854983871
+            ],
+            [
+              0.11652574854983871,
+              0.09063150043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.7983116887514723,
+            -4.257926565505293
+          ],
+          "temperature_standardized_given_L": -4.057705878770722,
+          "joint_squared_distance": 19.698901928510654
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 48.61278466909013,
+          "median_Tref_keV": 7.566941459407943,
+          "median_Tref_given_observed_L_keV": 5.413671506204422,
+          "ln_LT_residuals": [
+            -1.0762927239087918,
+            -1.281851606651766
+          ],
+          "ln_LT_covariance": [
+            [
+              0.35820436548437923,
+              0.11144628767677495
+            ],
+            [
+              0.11144628767677495,
+              0.09063150043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.7983116887514723,
+            -4.257926565505293
+          ],
+          "temperature_standardized_given_L": -4.003272932692155,
+          "joint_squared_distance": 19.260119103525824
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 48.61278466909013,
+          "median_Tref_keV": 7.566941459407943,
+          "median_Tref_given_observed_L_keV": 5.250919025952196,
+          "ln_LT_residuals": [
+            -1.0762927239087918,
+            -1.281851606651766
+          ],
+          "ln_LT_covariance": [
+            [
+              0.35820436548437923,
+              0.12160520942290248
+            ],
+            [
+              0.12160520942290248,
+              0.09063150043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.7983116887514723,
+            -4.257926565505293
+          ],
+          "temperature_standardized_given_L": -4.1255343120965975,
+          "joint_squared_distance": 20.253958290186517
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 37.81264400112161,
+          "median_Tref_keV": 6.7297783789085,
+          "median_Tref_given_observed_L_keV": 5.145637342261367,
+          "ln_LT_residuals": [
+            -0.8250497126394625,
+            -1.1646048680594125
+          ],
+          "ln_LT_covariance": [
+            [
+              0.35820436548437923,
+              0.11652574854983871
+            ],
+            [
+              0.11652574854983871,
+              0.09063150043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.3785251066756459,
+            -3.8684680662682127
+          ],
+          "temperature_standardized_given_L": -3.903032200266034,
+          "joint_squared_distance": 17.133991826048625
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 37.81264400112161,
+          "median_Tref_keV": 6.7297783789085,
+          "median_Tref_given_observed_L_keV": 5.206192205168162,
+          "ln_LT_residuals": [
+            -0.8250497126394625,
+            -1.1646048680594125
+          ],
+          "ln_LT_covariance": [
+            [
+              0.35820436548437923,
+              0.11144628767677495
+            ],
+            [
+              0.11144628767677495,
+              0.09063150043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.3785251066756459,
+            -3.8684680662682127
+          ],
+          "temperature_standardized_given_L": -3.8380726361746924,
+          "joint_squared_distance": 16.631133030288055
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 37.81264400112161,
+          "median_Tref_keV": 6.7297783789085,
+          "median_Tref_given_observed_L_keV": 5.085786812056316,
+          "ln_LT_residuals": [
+            -0.8250497126394625,
+            -1.1646048680594125
+          ],
+          "ln_LT_covariance": [
+            [
+              0.35820436548437923,
+              0.12160520942290248
+            ],
+            [
+              0.12160520942290248,
+              0.09063150043436918
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.3785251066756459,
+            -3.8684680662682127
+          ],
+          "temperature_standardized_given_L": -3.9816940231908204,
+          "joint_squared_distance": 17.7542187640486
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 62.49768815989769,
+          "median_Tref_keV": 8.508244971269555,
+          "median_Tref_given_observed_L_keV": 6.209404165060388,
+          "ln_LT_residuals": [
+            -1.3275357351781212,
+            -1.3990983452441197
+          ],
+          "ln_LT_covariance": [
+            [
+              0.8602341154843791,
+              0.2040988985498387
+            ],
+            [
+              0.2040988985498387,
+              0.15692409043436917
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.4313237890558645,
+            -3.5318596155870856
+          ],
+          "temperature_standardized_given_L": -3.2912907017749635,
+          "joint_squared_distance": 12.881282272707569
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 62.49768815989769,
+          "median_Tref_keV": 8.508244971269555,
+          "median_Tref_given_observed_L_keV": 6.258269444053148,
+          "ln_LT_residuals": [
+            -1.3275357351781212,
+            -1.3990983452441197
+          ],
+          "ln_LT_covariance": [
+            [
+              0.8602341154843791,
+              0.19901943767677494
+            ],
+            [
+              0.19901943767677494,
+              0.15692409043436917
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.4313237890558645,
+            -3.5318596155870856
+          ],
+          "temperature_standardized_given_L": -3.2793119989178052,
+          "joint_squared_distance": 12.802574975363529
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 62.49768815989769,
+          "median_Tref_keV": 8.508244971269555,
+          "median_Tref_given_observed_L_keV": 6.1609204317189254,
+          "ln_LT_residuals": [
+            -1.3275357351781212,
+            -1.3990983452441197
+          ],
+          "ln_LT_covariance": [
+            [
+              0.8602341154843791,
+              0.20917835942290247
+            ],
+            [
+              0.20917835942290247,
+              0.15692409043436917
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.4313237890558645,
+            -3.5318596155870856
+          ],
+          "temperature_standardized_given_L": -3.304869841807093,
+          "joint_squared_distance": 12.970852460403277
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 52.5579597219438,
+          "median_Tref_keV": 7.847562322323652,
+          "median_Tref_given_observed_L_keV": 5.967503550923516,
+          "ln_LT_residuals": [
+            -1.1543227239087919,
+            -1.3182656066517662
+          ],
+          "ln_LT_covariance": [
+            [
+              0.8602341154843791,
+              0.2040988985498387
+            ],
+            [
+              0.2040988985498387,
+              0.15692409043436917
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.244568813627254,
+            -3.327806851160559
+          ],
+          "temperature_standardized_given_L": -3.1706558114115566,
+          "joint_squared_distance": 11.602009806291427
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 52.5579597219438,
+          "median_Tref_keV": 7.847562322323652,
+          "median_Tref_given_observed_L_keV": 6.008316859263288,
+          "ln_LT_residuals": [
+            -1.1543227239087919,
+            -1.3182656066517662
+          ],
+          "ln_LT_covariance": [
+            [
+              0.8602341154843791,
+              0.19901943767677494
+            ],
+            [
+              0.19901943767677494,
+              0.15692409043436917
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.244568813627254,
+            -3.327806851160559
+          ],
+          "temperature_standardized_given_L": -3.1569074639487567,
+          "joint_squared_distance": 11.515016267788921
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 52.5579597219438,
+          "median_Tref_keV": 7.847562322323652,
+          "median_Tref_given_observed_L_keV": 5.92696747931687,
+          "ln_LT_residuals": [
+            -1.1543227239087919,
+            -1.3182656066517662
+          ],
+          "ln_LT_covariance": [
+            [
+              0.8602341154843791,
+              0.20917835942290247
+            ],
+            [
+              0.20917835942290247,
+              0.15692409043436917
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.244568813627254,
+            -3.327806851160559
+          ],
+          "temperature_standardized_given_L": -3.185995572661848,
+          "joint_squared_distance": 11.699519320874446
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 44.19906098072201,
+          "median_Tref_keV": 7.23818303430496,
+          "median_Tref_given_observed_L_keV": 5.735026692361947,
+          "ln_LT_residuals": [
+            -0.9811097126394626,
+            -1.2374328680594124
+          ],
+          "ln_LT_covariance": [
+            [
+              0.8602341154843791,
+              0.2040988985498387
+            ],
+            [
+              0.2040988985498387,
+              0.15692409043436917
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.0578138381986433,
+            -3.1237540867340323
+          ],
+          "temperature_standardized_given_L": -3.0500209210481484,
+          "joint_squared_distance": 10.421597735115942
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 44.19906098072201,
+          "median_Tref_keV": 7.23818303430496,
+          "median_Tref_given_observed_L_keV": 5.7683472730006775,
+          "ln_LT_residuals": [
+            -0.9811097126394626,
+            -1.2374328680594124
+          ],
+          "ln_LT_covariance": [
+            [
+              0.8602341154843791,
+              0.19901943767677494
+            ],
+            [
+              0.19901943767677494,
+              0.15692409043436917
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.0578138381986433,
+            -3.1237540867340323
+          ],
+          "temperature_standardized_given_L": -3.0345029289797076,
+          "joint_squared_distance": 10.32717814227097
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 44.19906098072201,
+          "median_Tref_keV": 7.23818303430496,
+          "median_Tref_given_observed_L_keV": 5.701898586454982,
+          "ln_LT_residuals": [
+            -0.9811097126394626,
+            -1.2374328680594124
+          ],
+          "ln_LT_covariance": [
+            [
+              0.8602341154843791,
+              0.20917835942290247
+            ],
+            [
+              0.20917835942290247,
+              0.15692409043436917
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.0578138381986433,
+            -3.1237540867340323
+          ],
+          "temperature_standardized_given_L": -3.0671213035166014,
+          "joint_squared_distance": 10.526203206769921
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 62.49768815989769,
+          "median_Tref_keV": 8.508244971269555,
+          "median_Tref_given_observed_L_keV": 6.1012525651000855,
+          "ln_LT_residuals": [
+            -1.3275357351781212,
+            -1.3990983452441197
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9129043654843791,
+              0.2286783485498387
+            ],
+            [
+              0.2286783485498387,
+              0.1683945004343692
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.3894201038784448,
+            -3.409449726540299
+          ],
+          "temperature_standardized_given_L": -3.1996628332168457,
+          "joint_squared_distance": 12.16833047133084
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 62.49768815989769,
+          "median_Tref_keV": 8.508244971269555,
+          "median_Tref_given_observed_L_keV": 6.146486305785523,
+          "ln_LT_residuals": [
+            -1.3275357351781212,
+            -1.3990983452441197
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9129043654843791,
+              0.22359888767677494
+            ],
+            [
+              0.22359888767677494,
+              0.1683945004343692
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.3894201038784448,
+            -3.409449726540299
+          ],
+          "temperature_standardized_given_L": -3.185945979632551,
+          "joint_squared_distance": 12.0807400101984
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 62.49768815989769,
+          "median_Tref_keV": 8.508244971269555,
+          "median_Tref_given_observed_L_keV": 6.056351712376094,
+          "ln_LT_residuals": [
+            -1.3275357351781212,
+            -1.3990983452441197
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9129043654843791,
+              0.23375780942290247
+            ],
+            [
+              0.23375780942290247,
+              0.1683945004343692
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.3894201038784448,
+            -3.409449726540299
+          ],
+          "temperature_standardized_given_L": -3.2149458767692107,
+          "joint_squared_distance": 12.266365215616936
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 48.61278466909013,
+          "median_Tref_keV": 7.566941459407943,
+          "median_Tref_given_observed_L_keV": 5.778722109118264,
+          "ln_LT_residuals": [
+            -1.0762927239087918,
+            -1.281851606651766
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9129043654843791,
+              0.2286783485498387
+            ],
+            [
+              0.2286783485498387,
+              0.1683945004343692
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.1264651554229692,
+            -3.1237322412825397
+          ],
+          "temperature_standardized_given_L": -3.0367286536012377,
+          "joint_squared_distance": 10.490644661984877
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 48.61278466909013,
+          "median_Tref_keV": 7.566941459407943,
+          "median_Tref_given_observed_L_keV": 5.813432187895893,
+          "ln_LT_residuals": [
+            -1.0762927239087918,
+            -1.281851606651766
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9129043654843791,
+              0.22359888767677494
+            ],
+            [
+              0.22359888767677494,
+              0.1683945004343692
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.1264651554229692,
+            -3.1237322412825397
+          ],
+          "temperature_standardized_given_L": -3.0206790485860555,
+          "joint_squared_distance": 10.393425660948855
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 48.61278466909013,
+          "median_Tref_keV": 7.566941459407943,
+          "median_Tref_given_observed_L_keV": 5.744219272728574,
+          "ln_LT_residuals": [
+            -1.0762927239087918,
+            -1.281851606651766
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9129043654843791,
+              0.23375780942290247
+            ],
+            [
+              0.23375780942290247,
+              0.1683945004343692
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.1264651554229692,
+            -3.1237322412825397
+          ],
+          "temperature_standardized_given_L": -3.0543349500922687,
+          "joint_squared_distance": 10.597885733737236
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 37.81264400112161,
+          "median_Tref_keV": 6.7297783789085,
+          "median_Tref_given_observed_L_keV": 5.473241577545552,
+          "ln_LT_residuals": [
+            -0.8250497126394625,
+            -1.1646048680594125
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9129043654843791,
+              0.2286783485498387
+            ],
+            [
+              0.2286783485498387,
+              0.1683945004343692
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.8635102069674935,
+            -2.838014756024781
+          ],
+          "temperature_standardized_given_L": -2.8737944739856305,
+          "joint_squared_distance": 9.004344556247391
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 37.81264400112161,
+          "median_Tref_keV": 6.7297783789085,
+          "median_Tref_given_observed_L_keV": 5.498424973541838,
+          "ln_LT_residuals": [
+            -0.8250497126394625,
+            -1.1646048680594125
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9129043654843791,
+              0.22359888767677494
+            ],
+            [
+              0.22359888767677494,
+              0.1683945004343692
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.8635102069674935,
+            -2.838014756024781
+          ],
+          "temperature_standardized_given_L": -2.855412117539562,
+          "joint_squared_distance": 8.899028238528809
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 37.81264400112161,
+          "median_Tref_keV": 6.7297783789085,
+          "median_Tref_given_observed_L_keV": 5.448173524295044,
+          "ln_LT_residuals": [
+            -0.8250497126394625,
+            -1.1646048680594125
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9129043654843791,
+              0.23375780942290247
+            ],
+            [
+              0.23375780942290247,
+              0.1683945004343692
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.8635102069674935,
+            -2.838014756024781
+          ],
+          "temperature_standardized_given_L": -2.893724023415328,
+          "joint_squared_distance": 9.119288601228039
+        }
+      ],
+      "offsets": {
+        "xray_lensing": {
+          "arcsec": 16.296121450122957,
+          "kpc": 90.41798160905195,
+          "over_r500": 0.07484932252404963
+        },
+        "xray_galaxy": {
+          "arcsec": 35.959011466037204,
+          "kpc": 199.5162620361613,
+          "over_r500": 0.1651624685729812
+        },
+        "lensing_galaxy": {
+          "arcsec": 23.167940252508824,
+          "kpc": 128.54582620057437,
+          "over_r500": 0.10641210778193243
+        },
+        "r500_from_rounded_mass_kpc": 1203.7146142647366
+      }
+    },
+    "O28": {
+      "baseline": {
+        "conditional_inputs": {
+          "intrinsic_scale": 1.0,
+          "extra_lensing_scatter": false,
+          "ln_mass_prior_slope": 0.0,
+          "measurement_LT_correlation": 0.0
+        },
+        "median_Lref_in_1e43_erg_s": 16.561525003212118,
+        "median_Tref_keV": 4.713525996423736,
+        "median_Tref_given_observed_L_keV": 3.6006416380002264,
+        "ln_LT_residuals": [
+          -0.8110223015422942,
+          -0.3872854373453103
+        ],
+        "ln_LT_covariance": [
+          [
+            0.3787214777588413,
+            0.12576578112205283
+          ],
+          [
+            0.12576578112205283,
+            0.10842550348195798
+          ]
+        ],
+        "marginal_L_T_standardized": [
+          -1.3178707805401,
+          -1.176157394307947
+        ],
+        "temperature_standardized_given_L": -0.4568806355062712,
+        "joint_squared_distance": 1.9455233093019866
+      },
+      "sensitivity_grid": [
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 16.561525003212118,
+          "median_Tref_keV": 4.713525996423736,
+          "median_Tref_given_observed_L_keV": 3.6006416380002264,
+          "ln_LT_residuals": [
+            -0.8110223015422942,
+            -0.3872854373453103
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3787214777588413,
+              0.12576578112205283
+            ],
+            [
+              0.12576578112205283,
+              0.10842550348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.3178707805401,
+            -1.176157394307947
+          ],
+          "temperature_standardized_given_L": -0.4568806355062712,
+          "joint_squared_distance": 1.9455233093019866
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 16.561525003212118,
+          "median_Tref_keV": 4.713525996423736,
+          "median_Tref_given_observed_L_keV": 3.6531577379144196,
+          "ln_LT_residuals": [
+            -0.8110223015422942,
+            -0.3872854373453103
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3787214777588413,
+              0.11900414729053109
+            ],
+            [
+              0.11900414729053109,
+              0.10842550348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.3178707805401,
+            -1.176157394307947
+          ],
+          "temperature_standardized_given_L": -0.49693312504149234,
+          "joint_squared_distance": 1.9837259249648755
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 16.561525003212118,
+          "median_Tref_keV": 4.713525996423736,
+          "median_Tref_given_observed_L_keV": 3.5488804851614293,
+          "ln_LT_residuals": [
+            -0.8110223015422942,
+            -0.3872854373453103
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3787214777588413,
+              0.13252741495357456
+            ],
+            [
+              0.13252741495357456,
+              0.10842550348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.3178707805401,
+            -1.176157394307947
+          ],
+          "temperature_standardized_given_L": -0.415424807669128,
+          "joint_squared_distance": 1.9093611650283042
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 12.509718050267088,
+          "median_Tref_keV": 4.1350547599151986,
+          "median_Tref_given_observed_L_keV": 3.4672098007440564,
+          "ln_LT_residuals": [
+            -0.5304458535357772,
+            -0.25634976160893586
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3787214777588413,
+              0.12576578112205283
+            ],
+            [
+              0.12576578112205283,
+              0.10842550348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.8619480496455854,
+            -0.7785153754092748
+          ],
+          "temperature_standardized_given_L": -0.31062351189732323,
+          "joint_squared_distance": 0.8394414064312552
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 12.509718050267088,
+          "median_Tref_keV": 4.1350547599151986,
+          "median_Tref_given_observed_L_keV": 3.500201980433187,
+          "ln_LT_residuals": [
+            -0.5304458535357772,
+            -0.25634976160893586
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3787214777588413,
+              0.11900414729053109
+            ],
+            [
+              0.11900414729053109,
+              0.10842550348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.8619480496455854,
+            -0.7785153754092748
+          ],
+          "temperature_standardized_given_L": -0.3364508503978894,
+          "joint_squared_distance": 0.8561536150212915
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 12.509718050267088,
+          "median_Tref_keV": 4.1350547599151986,
+          "median_Tref_given_observed_L_keV": 3.43452859851472,
+          "ln_LT_residuals": [
+            -0.5304458535357772,
+            -0.25634976160893586
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3787214777588413,
+              0.13252741495357456
+            ],
+            [
+              0.13252741495357456,
+              0.10842550348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.8619480496455854,
+            -0.7785153754092748
+          ],
+          "temperature_standardized_given_L": -0.2839402193461962,
+          "joint_squared_distance": 0.8235764884501946
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 9.449192973885332,
+          "median_Tref_keV": 3.6275768671840365,
+          "median_Tref_given_observed_L_keV": 3.338722653069224,
+          "ln_LT_residuals": [
+            -0.2498694055292603,
+            -0.12541408587256098
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3787214777588413,
+              0.12576578112205283
+            ],
+            [
+              0.12576578112205283,
+              0.10842550348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.4060253187510708,
+            -0.3808733565106011
+          ],
+          "temperature_standardized_given_L": -0.1643663882883735,
+          "joint_squared_distance": 0.191872869065873
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 9.449192973885332,
+          "median_Tref_keV": 3.6275768671840365,
+          "median_Tref_given_observed_L_keV": 3.3536503985789303,
+          "ln_LT_residuals": [
+            -0.2498694055292603,
+            -0.12541408587256098
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3787214777588413,
+              0.11900414729053109
+            ],
+            [
+              0.11900414729053109,
+              0.10842550348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.4060253187510708,
+            -0.3808733565106011
+          ],
+          "temperature_standardized_given_L": -0.17596857575428484,
+          "joint_squared_distance": 0.1958214991199001
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 9.449192973885332,
+          "median_Tref_keV": 3.6275768671840365,
+          "median_Tref_given_observed_L_keV": 3.3238613538373105,
+          "ln_LT_residuals": [
+            -0.2498694055292603,
+            -0.12541408587256098
+          ],
+          "ln_LT_covariance": [
+            [
+              0.3787214777588413,
+              0.13252741495357456
+            ],
+            [
+              0.13252741495357456,
+              0.10842550348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.4060253187510708,
+            -0.3808733565106011
+          ],
+          "temperature_standardized_given_L": -0.15245563102326254,
+          "joint_squared_distance": 0.1880992788976098
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 16.561525003212118,
+          "median_Tref_keV": 4.713525996423736,
+          "median_Tref_given_observed_L_keV": 3.5529746161705127,
+          "ln_LT_residuals": [
+            -0.8110223015422942,
+            -0.3872854373453103
+          ],
+          "ln_LT_covariance": [
+            [
+              0.43139172775884127,
+              0.15034523112205284
+            ],
+            [
+              0.15034523112205284,
+              0.11989591348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.2348007658272646,
+            -1.1184819414677336
+          ],
+          "temperature_standardized_given_L": -0.4027414802431553,
+          "joint_squared_distance": 1.686933631196047
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 16.561525003212118,
+          "median_Tref_keV": 4.713525996423736,
+          "median_Tref_given_observed_L_keV": 3.598428189264163,
+          "ln_LT_residuals": [
+            -0.8110223015422942,
+            -0.3872854373453103
+          ],
+          "ln_LT_covariance": [
+            [
+              0.43139172775884127,
+              0.1435835972905311
+            ],
+            [
+              0.1435835972905311,
+              0.11989591348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.2348007658272646,
+            -1.1184819414677336
+          ],
+          "temperature_standardized_given_L": -0.4370029075446517,
+          "joint_squared_distance": 1.7157044724900785
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 16.561525003212118,
+          "median_Tref_keV": 4.713525996423736,
+          "median_Tref_given_observed_L_keV": 3.5080951902317627,
+          "ln_LT_residuals": [
+            -0.8110223015422942,
+            -0.3872854373453103
+          ],
+          "ln_LT_covariance": [
+            [
+              0.43139172775884127,
+              0.15710686495357457
+            ],
+            [
+              0.15710686495357457,
+              0.11989591348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -1.2348007658272646,
+            -1.1184819414677336
+          ],
+          "temperature_standardized_given_L": -0.3671619126285223,
+          "joint_squared_distance": 1.6595408013726338
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 11.5706970564681,
+          "median_Tref_keV": 3.987189399020871,
+          "median_Tref_given_observed_L_keV": 3.405576306711158,
+          "ln_LT_residuals": [
+            -0.4524158535357772,
+            -0.2199357616089357
+          ],
+          "ln_LT_covariance": [
+            [
+              0.43139172775884127,
+              0.15034523112205284
+            ],
+            [
+              0.15034523112205284,
+              0.11989591348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.6888139097482517,
+            -0.6351753872511721
+          ],
+          "temperature_standardized_given_L": -0.23965397719582754,
+          "joint_squared_distance": 0.5318986310484509
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 11.5706970564681,
+          "median_Tref_keV": 3.987189399020871,
+          "median_Tref_given_observed_L_keV": 3.4298116403692465,
+          "ln_LT_residuals": [
+            -0.4524158535357772,
+            -0.2199357616089357
+          ],
+          "ln_LT_covariance": [
+            [
+              0.43139172775884127,
+              0.1435835972905311
+            ],
+            [
+              0.1435835972905311,
+              0.11989591348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.6888139097482517,
+            -0.6351753872511721
+          ],
+          "temperature_standardized_given_L": -0.25827935320264483,
+          "joint_squared_distance": 0.5411728265534492
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 11.5706970564681,
+          "median_Tref_keV": 3.987189399020871,
+          "median_Tref_given_observed_L_keV": 3.3815122219317564,
+          "ln_LT_residuals": [
+            -0.4524158535357772,
+            -0.2199357616089357
+          ],
+          "ln_LT_covariance": [
+            [
+              0.43139172775884127,
+              0.15710686495357457
+            ],
+            [
+              0.15710686495357457,
+              0.11989591348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.6888139097482517,
+            -0.6351753872511721
+          ],
+          "temperature_standardized_given_L": -0.22037209130649496,
+          "joint_squared_distance": 0.5230284608894709
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 8.083858844314955,
+          "median_Tref_keV": 3.3727785347373405,
+          "median_Tref_given_observed_L_keV": 3.264292947111731,
+          "ln_LT_residuals": [
+            -0.0938094055292602,
+            -0.052586085872561084
+          ],
+          "ln_LT_covariance": [
+            [
+              0.43139172775884127,
+              0.15034523112205284
+            ],
+            [
+              0.15034523112205284,
+              0.11989591348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.14282705366923892,
+            -0.1518688330346106
+          ],
+          "temperature_standardized_given_L": -0.07656647414849986,
+          "joint_squared_distance": 0.026261992223368554
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 8.083858844314955,
+          "median_Tref_keV": 3.3727785347373405,
+          "median_Tref_given_observed_L_keV": 3.2690961913617906,
+          "ln_LT_residuals": [
+            -0.0938094055292602,
+            -0.052586085872561084
+          ],
+          "ln_LT_covariance": [
+            [
+              0.43139172775884127,
+              0.1435835972905311
+            ],
+            [
+              0.1435835972905311,
+              0.11989591348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.14282705366923892,
+            -0.1518688330346106
+          ],
+          "temperature_standardized_given_L": -0.07955579886063807,
+          "joint_squared_distance": 0.026728692392189952
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 1.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 8.083858844314955,
+          "median_Tref_keV": 3.3727785347373405,
+          "median_Tref_given_observed_L_keV": 3.2594967602114626,
+          "ln_LT_residuals": [
+            -0.0938094055292602,
+            -0.052586085872561084
+          ],
+          "ln_LT_covariance": [
+            [
+              0.43139172775884127,
+              0.15710686495357457
+            ],
+            [
+              0.15710686495357457,
+              0.11989591348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.14282705366923892,
+            -0.1518688330346106
+          ],
+          "temperature_standardized_given_L": -0.07358226998446746,
+          "joint_squared_distance": 0.025813917715902718
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 16.561525003212118,
+          "median_Tref_keV": 4.713525996423736,
+          "median_Tref_given_observed_L_keV": 3.833261494409991,
+          "ln_LT_residuals": [
+            -0.8110223015422942,
+            -0.3872854373453103
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9334214777588412,
+              0.23791838112205282
+            ],
+            [
+              0.23791838112205282,
+              0.18618850348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.8394481992298752,
+            -0.8975419092440073
+          ],
+          "temperature_standardized_given_L": -0.5096040429577617,
+          "joint_squared_distance": 0.9643695597891764
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 16.561525003212118,
+          "median_Tref_keV": 4.713525996423736,
+          "median_Tref_given_observed_L_keV": 3.8558481257319817,
+          "ln_LT_residuals": [
+            -0.8110223015422942,
+            -0.3872854373453103
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9334214777588412,
+              0.2311567472905311
+            ],
+            [
+              0.2311567472905311,
+              0.18618850348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.8394481992298752,
+            -0.8975419092440073
+          ],
+          "temperature_standardized_given_L": -0.5192055084625503,
+          "joint_squared_distance": 0.9742476392081355
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 16.561525003212118,
+          "median_Tref_keV": 4.713525996423736,
+          "median_Tref_given_observed_L_keV": 3.810807170144151,
+          "ln_LT_residuals": [
+            -0.8110223015422942,
+            -0.3872854373453103
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9334214777588412,
+              0.24468001495357455
+            ],
+            [
+              0.24468001495357455,
+              0.18618850348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.8394481992298752,
+            -0.8975419092440073
+          ],
+          "temperature_standardized_given_L": -0.5000342845361587,
+          "joint_squared_distance": 0.9547075649018683
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 12.509718050267088,
+          "median_Tref_keV": 4.1350547599151986,
+          "median_Tref_given_observed_L_keV": 3.6121242507419096,
+          "ln_LT_residuals": [
+            -0.5304458535357772,
+            -0.25634976160893586
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9334214777588412,
+              0.23791838112205282
+            ],
+            [
+              0.23791838112205282,
+              0.18618850348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.5490376968583782,
+            -0.5940958070767403
+          ],
+          "temperature_standardized_given_L": -0.34190473888472883,
+          "joint_squared_distance": 0.418341243043387
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 12.509718050267088,
+          "median_Tref_keV": 4.1350547599151986,
+          "median_Tref_given_observed_L_keV": 3.626030571931597,
+          "ln_LT_residuals": [
+            -0.5304458535357772,
+            -0.25634976160893586
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9334214777588412,
+              0.2311567472905311
+            ],
+            [
+              0.2311567472905311,
+              0.18618850348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.5490376968583782,
+            -0.5940958070767403
+          ],
+          "temperature_standardized_given_L": -0.3480704641523201,
+          "joint_squared_distance": 0.422595440586764
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 12.509718050267088,
+          "median_Tref_keV": 4.1350547599151986,
+          "median_Tref_given_observed_L_keV": 3.598271262188337,
+          "ln_LT_residuals": [
+            -0.5304458535357772,
+            -0.25634976160893586
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9334214777588412,
+              0.24468001495357455
+            ],
+            [
+              0.24468001495357455,
+              0.18618850348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.5490376968583782,
+            -0.5940958070767403
+          ],
+          "temperature_standardized_given_L": -0.33576797744467024,
+          "joint_squared_distance": 0.414182527248837
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 9.449192973885332,
+          "median_Tref_keV": 3.6275768671840365,
+          "median_Tref_given_observed_L_keV": 3.403744206291367,
+          "ln_LT_residuals": [
+            -0.2498694055292603,
+            -0.12541408587256098
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9334214777588412,
+              0.23791838112205282
+            ],
+            [
+              0.23791838112205282,
+              0.18618850348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.25862719448688126,
+            -0.29064970490947206
+          ],
+          "temperature_standardized_given_L": -0.17420543481169457,
+          "joint_squared_distance": 0.09723555924608666
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 9.449192973885332,
+          "median_Tref_keV": 3.6275768671840365,
+          "median_Tref_given_observed_L_keV": 3.4099106810869486,
+          "ln_LT_residuals": [
+            -0.2498694055292603,
+            -0.12541408587256098
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9334214777588412,
+              0.2311567472905311
+            ],
+            [
+              0.2311567472905311,
+              0.18618850348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.25862719448688126,
+            -0.29064970490947206
+          ],
+          "temperature_standardized_given_L": -0.1769354198420886,
+          "joint_squared_distance": 0.09819416852285129
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": false,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 9.449192973885332,
+          "median_Tref_keV": 3.6275768671840365,
+          "median_Tref_given_observed_L_keV": 3.3975888829349175,
+          "ln_LT_residuals": [
+            -0.2498694055292603,
+            -0.12541408587256098
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9334214777588412,
+              0.24468001495357455
+            ],
+            [
+              0.24468001495357455,
+              0.18618850348195798
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.25862719448688126,
+            -0.29064970490947206
+          ],
+          "temperature_standardized_given_L": -0.17150167035318065,
+          "joint_squared_distance": 0.09630084866208616
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 16.561525003212118,
+          "median_Tref_keV": 4.713525996423736,
+          "median_Tref_given_observed_L_keV": 3.7982557004026334,
+          "ln_LT_residuals": [
+            -0.8110223015422942,
+            -0.3872854373453103
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9860917277588411,
+              0.2624978311220528
+            ],
+            [
+              0.2624978311220528,
+              0.19765891348195797
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.8167217828676099,
+            -0.8711099314803432
+          ],
+          "temperature_standardized_given_L": -0.47946134757964864,
+          "joint_squared_distance": 0.8969176544333397
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 16.561525003212118,
+          "median_Tref_keV": 4.713525996423736,
+          "median_Tref_given_observed_L_keV": 3.8194373355346056,
+          "ln_LT_residuals": [
+            -0.8110223015422942,
+            -0.3872854373453103
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9860917277588411,
+              0.2557361972905311
+            ],
+            [
+              0.2557361972905311,
+              0.19765891348195797
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.8167217828676099,
+            -0.8711099314803432
+          ],
+          "temperature_standardized_given_L": -0.4882758225994865,
+          "joint_squared_distance": 0.9054477495456523
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 0.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 16.561525003212118,
+          "median_Tref_keV": 4.713525996423736,
+          "median_Tref_given_observed_L_keV": 3.777191533271167,
+          "ln_LT_residuals": [
+            -0.8110223015422942,
+            -0.3872854373453103
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9860917277588411,
+              0.26925946495357456
+            ],
+            [
+              0.26925946495357456,
+              0.19765891348195797
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.8167217828676099,
+            -0.8711099314803432
+          ],
+          "temperature_standardized_given_L": -0.4706679763639007,
+          "joint_squared_distance": 0.8885628145849365
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 11.5706970564681,
+          "median_Tref_keV": 3.987189399020871,
+          "median_Tref_given_observed_L_keV": 3.53478816808821,
+          "ln_LT_residuals": [
+            -0.4524158535357772,
+            -0.2199357616089357
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9860917277588411,
+              0.2624978311220528
+            ],
+            [
+              0.2624978311220528,
+              0.19765891348195797
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.4555952182753169,
+            -0.4946951466559114
+          ],
+          "temperature_standardized_given_L": -0.27835532984537775,
+          "joint_squared_distance": 0.28504869256866266
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 11.5706970564681,
+          "median_Tref_keV": 3.987189399020871,
+          "median_Tref_given_observed_L_keV": 3.545770873948105,
+          "ln_LT_residuals": [
+            -0.4524158535357772,
+            -0.2199357616089357
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9860917277588411,
+              0.2557361972905311
+            ],
+            [
+              0.2557361972905311,
+              0.19765891348195797
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.4555952182753169,
+            -0.4946951466559114
+          ],
+          "temperature_standardized_given_L": -0.28312393453899304,
+          "joint_squared_distance": 0.28772616522417366
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 2.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 11.5706970564681,
+          "median_Tref_keV": 3.987189399020871,
+          "median_Tref_given_observed_L_keV": 3.523839480170333,
+          "ln_LT_residuals": [
+            -0.4524158535357772,
+            -0.2199357616089357
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9860917277588411,
+              0.26925946495357456
+            ],
+            [
+              0.26925946495357456,
+              0.19765891348195797
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.4555952182753169,
+            -0.4946951466559114
+          ],
+          "temperature_standardized_given_L": -0.2736089471914346,
+          "joint_squared_distance": 0.28242885889853886
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": 0.0
+          },
+          "median_Lref_in_1e43_erg_s": 8.083858844314955,
+          "median_Tref_keV": 3.3727785347373405,
+          "median_Tref_given_observed_L_keV": 3.289596166980516,
+          "ln_LT_residuals": [
+            -0.0938094055292602,
+            -0.052586085872561084
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9860917277588411,
+              0.2624978311220528
+            ],
+            [
+              0.2624978311220528,
+              0.19765891348195797
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.09446865368302396,
+            -0.11828036183147962
+          ],
+          "temperature_standardized_given_L": -0.07724931211110686,
+          "joint_squared_distance": 0.01489178275032231
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": -0.5
+          },
+          "median_Lref_in_1e43_erg_s": 8.083858844314955,
+          "median_Tref_keV": 3.3727785347373405,
+          "median_Tref_given_observed_L_keV": 3.2917128849239115,
+          "ln_LT_residuals": [
+            -0.0938094055292602,
+            -0.052586085872561084
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9860917277588411,
+              0.2557361972905311
+            ],
+            [
+              0.2557361972905311,
+              0.19765891348195797
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.09446865368302396,
+            -0.11828036183147962
+          ],
+          "temperature_standardized_given_L": -0.07797204647849955,
+          "joint_squared_distance": 0.015003966560728409
+        },
+        {
+          "conditional_inputs": {
+            "intrinsic_scale": 2.0,
+            "extra_lensing_scatter": true,
+            "ln_mass_prior_slope": 4.0,
+            "measurement_LT_correlation": 0.5
+          },
+          "median_Lref_in_1e43_erg_s": 8.083858844314955,
+          "median_Tref_keV": 3.3727785347373405,
+          "median_Tref_given_observed_L_keV": 3.2874808101810022,
+          "ln_LT_residuals": [
+            -0.0938094055292602,
+            -0.052586085872561084
+          ],
+          "ln_LT_covariance": [
+            [
+              0.9860917277588411,
+              0.26925946495357456
+            ],
+            [
+              0.26925946495357456,
+              0.19765891348195797
+            ]
+          ],
+          "marginal_L_T_standardized": [
+            -0.09446865368302396,
+            -0.11828036183147962
+          ],
+          "temperature_standardized_given_L": -0.07654991801896852,
+          "joint_squared_distance": 0.014784216477393914
+        }
+      ],
+      "offsets": {
+        "xray_lensing": {
+          "arcsec": 26.573713517284666,
+          "kpc": 121.86450117954494,
+          "over_r500": 0.12991951085239334
+        },
+        "xray_galaxy": {
+          "arcsec": 26.573713517284666,
+          "kpc": 121.86450117954494,
+          "over_r500": 0.12991951085239334
+        },
+        "lensing_galaxy": {
+          "arcsec": 0.0,
+          "kpc": 0.0,
+          "over_r500": 0.0
+        },
+        "r500_from_rounded_mass_kpc": 937.4450909357937
+      }
+    }
+  },
+  "SZ_pair_diagnostic": [
+    {
+      "assumed_between_mass_correlation": 0.0,
+      "observed_Y200_in_1e_6_Mpc2": [
+        8.91250938133746,
+        30.90295432513592
+      ],
+      "negative_Y200_probability_per_cluster": [
+        0.25298922518313016,
+        0.0012239781293366199
+      ],
+      "expected_Y200_ratio_at_central_masses": 4.656814864280876,
+      "observed_Y200_ratio_at_central_values": 0.2884031503126606,
+      "O19_minus_scaled_O28_Y200_in_1e_6_Mpc2": -134.9968276701485,
+      "conditional_probability_difference_negative": 0.9918417999766638,
+      "quadrature_delta": 4.440892098500626e-16
+    },
+    {
+      "assumed_between_mass_correlation": -0.5,
+      "observed_Y200_in_1e_6_Mpc2": [
+        8.91250938133746,
+        30.90295432513592
+      ],
+      "negative_Y200_probability_per_cluster": [
+        0.25298922518313016,
+        0.0012239781293366199
+      ],
+      "expected_Y200_ratio_at_central_masses": 4.656814864280876,
+      "observed_Y200_ratio_at_central_values": 0.2884031503126606,
+      "O19_minus_scaled_O28_Y200_in_1e_6_Mpc2": -134.9968276701485,
+      "conditional_probability_difference_negative": 0.9872044911105664,
+      "quadrature_delta": 6.667333352083915e-12
+    },
+    {
+      "assumed_between_mass_correlation": 0.5,
+      "observed_Y200_in_1e_6_Mpc2": [
+        8.91250938133746,
+        30.90295432513592
+      ],
+      "negative_Y200_probability_per_cluster": [
+        0.25298922518313016,
+        0.0012239781293366199
+      ],
+      "expected_Y200_ratio_at_central_masses": 4.656814864280876,
+      "observed_Y200_ratio_at_central_values": 0.2884031503126606,
+      "O19_minus_scaled_O28_Y200_in_1e_6_Mpc2": -134.9968276701485,
+      "conditional_probability_difference_negative": 0.9951221838680218,
+      "quadrature_delta": 3.3306690738754696e-16
+    }
+  ],
+  "physics_pass": false,
+  "gate_effect": "NONE",
+  "Rule9_cleared": false
+}
