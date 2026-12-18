@@ -2,7 +2,11 @@
 
 Use [RESEARCH_ROUTES.md](../../RESEARCH_ROUTES.md), the [master plan](ITSM_Master_Research_Plan.md) and the live gate owners. The prepared A09.2 coupling comparison and the bounded A16.3/A14 B1 portal response are completed components of the 27 November objective. Continue from the 1 December results.
 
-## 1. Decide whether A09.2 can certify useful evolution
+## Current decision pointer · 14 December 2026
+
+Use the [R4C1 decision charter](ITSM_R4C1_PARENT_ACTION_DECISION_CHARTER_V1_2026-12-14.md) and its Gate 1 entry record for the next bounded core-theory decision. A09.2 remains parked at the first-overlap obstruction. The December evidence-watch objective remains paused.
+
+## 1. Preserved A09.2 continuation plan
 
 Start by tracing the current certificate from the exact fixed-charge
 [clock mean reconstruction](../Gates/RES-001/RES001_RTAU_CLOCK_MEAN_ELIMINATION_V1_REPORT_2026-12-01.md)

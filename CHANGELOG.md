@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## R4C1 parent-action decision charter — 14 December 2026
+
+- Focused the next core decision on one registered unchanged R4C1 preparation and specified admission, rejection and park criteria. Preserved the moving-chart obstruction and paused broader dependent comparisons in the work order. [Charter](Theory/Core/ITSM_R4C1_PARENT_ACTION_DECISION_CHARTER_V1_2026-12-14.md).
+
 ## Three-torus optics v0.7.3 — 13 December 2026
 
 - Restored the invitation to readers who want to test geometric claims through observation. [Revision note](papers/T3-Illusion/REVISION_NOTES_v0.7.3.md).
