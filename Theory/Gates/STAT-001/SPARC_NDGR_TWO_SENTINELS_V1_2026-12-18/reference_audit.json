@@ -1,0 +1,115 @@
+{
+  "source": "https://arxiv.org/pdf/2612.15602v1",
+  "source_locations": "Figure 4 continuation, Tables 9 and 10",
+  "raw_receipt_sha256": "638a741ef54bd8f534d45d341a1d4675a8289490c0be67f8ff92be09e24213d5",
+  "cases": {
+    "CamB": {
+      "references_chi2_logZ": {
+        "appendix_cyl": [
+          1.08,
+          -26.9
+        ],
+        "figure_cyl": [
+          1.07,
+          -26.8
+        ],
+        "figure_MOND": [
+          36.12,
+          -182.3
+        ]
+      },
+      "cylindrical_differences": {
+        "signed_reject": {
+          "appendix_cyl": {
+            "chi2_per_point": 0.6256817045219023,
+            "log_evidence": -1.2729121998737334
+          },
+          "figure_cyl": {
+            "chi2_per_point": 0.6356817045219023,
+            "log_evidence": -1.3729121998737313
+          }
+        },
+        "unsigned_reject": {
+          "appendix_cyl": {
+            "chi2_per_point": 0.6256817045219023,
+            "log_evidence": -1.2729121998737334
+          },
+          "figure_cyl": {
+            "chi2_per_point": 0.6356817045219023,
+            "log_evidence": -1.3729121998737313
+          }
+        },
+        "signed_floor": {
+          "appendix_cyl": {
+            "chi2_per_point": -0.002439811281378601,
+            "log_evidence": 2.2355202877784954
+          },
+          "figure_cyl": {
+            "chi2_per_point": 0.007560188718621408,
+            "log_evidence": 2.1355202877784976
+          }
+        }
+      },
+      "MOND_differences": {
+        "chi2_per_point": 0.03175476375145081,
+        "log_evidence": -0.16290991465456273
+      }
+    },
+    "F583-1": {
+      "references_chi2_logZ": {
+        "appendix_cyl": [
+          0.58,
+          -86.6
+        ],
+        "figure_cyl": [
+          0.57,
+          -86.4
+        ],
+        "figure_MOND": [
+          1.94,
+          -98.2
+        ]
+      },
+      "cylindrical_differences": {
+        "signed_reject": {
+          "appendix_cyl": {
+            "chi2_per_point": 0.9866616843161199,
+            "log_evidence": -9.874220620625067
+          },
+          "figure_cyl": {
+            "chi2_per_point": 0.9966616843161199,
+            "log_evidence": -10.074220620625056
+          }
+        },
+        "unsigned_reject": {
+          "appendix_cyl": {
+            "chi2_per_point": 1.021599247105443,
+            "log_evidence": -10.33521499067453
+          },
+          "figure_cyl": {
+            "chi2_per_point": 1.0315992471054432,
+            "log_evidence": -10.535214990674518
+          }
+        },
+        "signed_floor": {
+          "appendix_cyl": {
+            "chi2_per_point": -0.008647121878318065,
+            "log_evidence": 2.5245557225608195
+          },
+          "figure_cyl": {
+            "chi2_per_point": 0.001352878121681944,
+            "log_evidence": 2.324555722560831
+          }
+        }
+      },
+      "MOND_differences": {
+        "chi2_per_point": 0.0025654841812594587,
+        "log_evidence": -0.0012769047708758308
+      }
+    }
+  },
+  "correction": "Initial F583-1 MOND reference 2.60 belongs to F568-3. Correct F583-1 value is 1.94. The reference does not enter integration.",
+  "physics_pass": false,
+  "gate_effect": "NONE",
+  "Rule9_cleared": false
+}

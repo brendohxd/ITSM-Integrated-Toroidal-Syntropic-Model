@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## ND-GR two-sentinel likelihood control — 18 December 2026
+
+- Checked CamB and F583-1 with the same public-input cylindrical likelihood, isolated MOND and two convention diagnostics. [Report](Theory/Gates/STAT-001/SPARC_NDGR_TWO_SENTINELS_V1_2026-12-18/REPORT.md).
+
 ## Stationary quadratic GR ringdown control — 18 December 2026
 
 - Checked the fixed quadratic child on one GR simulation at two resolutions and measured how its omission changes a synthetic residual test. [Report](Theory/Gates/COS-001/QUADRATIC_GR_RINGDOWN_V1_2026-12-18/REPORT.md).
