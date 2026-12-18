@@ -261,7 +261,11 @@ with the input checks at Medium. [Evidence and source links](ITSM_EXTERNAL_EVIDE
    treatment of the data. Record numerical tolerances and input gaps
    before interpreting any discrepant bin. The ITSM arm requires the
    physical Weyl potential and the A11 perturbation and observation map.
-2. **A12.7 · Quadratic GR ringdown.** Locate the exact waveform release
+2. **A12.7 · Quadratic GR ringdown.** The first stationary-mode control
+   checked the parent-fixed child against two resolutions of SXS:BBH:4434
+   and a masked synthetic residual test. [Report](../Gates/COS-001/QUADRATIC_GR_RINGDOWN_V1_2026-12-18/REPORT.md)
+
+   For the full control, locate the exact waveform release
    or the published equations and calibration parameters, plus the
    numerical-relativity cases for a matched control. Verify the parent
    mode and quadratic contribution in the waveform convention before
@@ -272,7 +276,7 @@ with the input checks at Medium. [Evidence and source links](ITSM_EXTERNAL_EVIDE
    unblinding. Any ITSM recovery arm requires a derived detector-domain
    signal with specified frequency, damping, polarization and amplitude.
 
-Quadratic GR ringdown is the next independent control. The physical
+The full ringdown control and independent Evidence Watch tasks remain open. The physical
 prerequisites and the parent-action decision remain in force.
 
 ## 3. Deliver a reproducible checkpoint

@@ -43,7 +43,7 @@ decisions.
 
 ## Current handoff
 
-**Evidence Watch queue.** The [Weyl posterior control](Theory/Gates/COS-001/WEYL_TOMOGRAPHIC_COMPRESSION_V1_2026-12-18/REPORT.md) is complete. The next independent control is [quadratic GR ringdown](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md#queued-evidence-watch-controls).
+**Evidence Watch queue.** Completed the [Weyl posterior control](Theory/Gates/COS-001/WEYL_TOMOGRAPHIC_COMPRESSION_V1_2026-12-18/REPORT.md) and the first [stationary quadratic GR ringdown control](Theory/Gates/COS-001/QUADRATIC_GR_RINGDOWN_V1_2026-12-18/REPORT.md). Next, extend ringdown to genuinely held-out simulations and realistic detector noise, while independent Evidence Watch tasks continue.
 
 **14 December decision priority.** Start with the [R4C1 parent-action charter](Theory/Core/ITSM_R4C1_PARENT_ACTION_DECISION_CHARTER_V1_2026-12-14.md). The [Gate 1 entry assessment](Theory/Core/ITSM_R4C1_GATE1_ENTRY_V1_2026-12-14.md) parks the registered unchanged vortical B1-frame candidate as undecided. No distinct proposed method controls the characteristic obstruction and forced tails together. A09.2 is parked at the first overlap pending a different method that controls both strong reconstruction and ordinary Schur work. New broad fits remain downstream. The native Evidence Watch goal is paused.
 
@@ -543,7 +543,7 @@ comparators.
 | A12.6 · Thermal SZ pressure | 🔴 **High** · Published Planck+SPT profile reproduced from rounded parameters. Three finite-aperture projections quantify sensitivity to published pressure slopes. | Obtain measurement covariance and selection and a physical ITSM gas solution. Advance independent dissipative-SIDM controls. [Report](Theory/Gates/STAT-001/CLUSTER_SZ_PRESSURE_V1_2026-12-12/REPORT.md) |
 | A12.6 · Gravity-selected clusters | 🟠 **Medium** · O19 and O28 | Model gravity selection and merger controls. Jointly predict lensing, gas, X-ray, SZ and offsets with shared physical parameters. |
 | A12.6 · Dissipative SIDM | 🔴 **High** · [Six archived clocks verified](Theory/Gates/STAT-001/SIDM_COOLING_CONTROL_V1_2026-12-12/REPORT.md). Published cosmological density and lensing figures audited on common support. | Complete matched particle and survey-covariance checks when inputs are available. A same-conditions ITSM test needs a physical redistribution law and lensing map. [Report](Theory/Gates/STAT-001/SIDM_STACKED_LENS_V1_2026-12-12/REPORT.md) |
-| A12.7 | Dark-siren propagation and PTA thermal history | Derive the tensor response and GW/EM distance map for sirens. For induced PTA signals, include a Standard Model thermal transfer control before evaluating a topology attribution. |
+| A12.7 · Quadratic GR ringdown | 🔴 **High** · Stationary-mode control complete for one SXS case | Two numerical resolutions and a labelled-after-scoring synthetic Gaussian control check the effect of omitting the quadratic GR child. Full waveform, catalogue, detector-noise and ITSM waveform work remain open. [Report](Theory/Gates/COS-001/QUADRATIC_GR_RINGDOWN_V1_2026-12-18/REPORT.md) |
 | A12.7 · Quadratic GR ringdown | 🔴 **High** · Second queued observational control | Verify the quadratic GR waveform and build a blinded GR-only false-positive control. ITSM injections require a derived detector-domain waveform. [Execution queue](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md#queued-evidence-watch-controls) |
 | A12.8 | Two-rung TRGB and other independent H0 branches | Preserve the reconstruction-dependent likelihood and propagate its uncertainty. Keep the observational calibration separate from the blind coefficient derivation under A04/A08. |
 
@@ -966,6 +966,8 @@ Entries are grouped by date in chronological order. Each route outcome and its e
 - **A11 / A12 · Evidence Watch** — Recorded Weyl tomography, the BAO phase diagram, quadratic GR ringdown, gravity-selected O19/O28 and full-shape–BAO cross-covariance. Source records checked on 18 December. Tests remain queued on their owning routes. [Evidence note](Theory/Core/ITSM_EXTERNAL_EVIDENCE_WATCH_2026-12-17.md)
 
 ### 18 December 2026
+
+- **A12.7 · Quadratic GR ringdown** — Tested the parent-fixed stationary child on SXS:BBH:4434 at two resolutions, with four start times and a synthetic false-alarm control. Detector and ITSM arms remain open. [Report](Theory/Gates/COS-001/QUADRATIC_GR_RINGDOWN_V1_2026-12-18/REPORT.md)
 
 - **A12.5 · Weyl tomography** — Recovered the published central amplitudes to the displayed precision from the released posterior compression. The diagonal approximation lowered the uncertainty by 17.3%. Full likelihood and ITSM response remain open. [Report](Theory/Gates/COS-001/WEYL_TOMOGRAPHIC_COMPRESSION_V1_2026-12-18/REPORT.md)
 - **A11 / A12 · Observational queue** — Weyl GR baseline first, quadratic GR ringdown second. Added input checks and acceptance criteria to the [handoff](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md#queued-evidence-watch-controls).

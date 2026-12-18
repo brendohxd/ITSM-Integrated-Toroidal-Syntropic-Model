@@ -6684,3 +6684,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## P2 sampled threshold follow-up (13 December 2026)
 
 [Owner](P2_THRESHOLD_V1_2026-12-13/REPORT.md). The mesh/tolerance discrimination and opposite-sign sampled brackets replay. The original 18/19 FAIL remains, and continuous peak precision and physical extension remain open. Inherit the P2 sensitivity review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch Weyl posterior and stationary ringdown controls (18 December 2026)
+
+[Weyl](../Gates/COS-001/WEYL_TOMOGRAPHIC_COMPRESSION_V1_2026-12-18/REPORT.md) and [ringdown](../Gates/COS-001/QUADRATIC_GR_RINGDOWN_V1_2026-12-18/REPORT.md) may be reused within their registered comparator scopes. Weyl needs the source likelihood and physical ITSM response. Ringdown needs further held-out GR simulations, noise and waveform uncertainty, and a derived ITSM detector response. Inherit Evidence Watch programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.

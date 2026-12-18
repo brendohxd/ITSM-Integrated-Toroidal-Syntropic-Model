@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Stationary quadratic GR ringdown control — 18 December 2026
+
+- Checked the fixed quadratic child on one GR simulation at two resolutions and measured how its omission changes a synthetic residual test. [Report](Theory/Gates/COS-001/QUADRATIC_GR_RINGDOWN_V1_2026-12-18/REPORT.md).
+
 ## Weyl tomography compressed GR control — 18 December 2026
 
 - Replayed the eight-bin posterior comparison, LRG1 sensitivity and covariance control. The underlying likelihood and same-action ITSM prediction remain open. [Report](Theory/Gates/COS-001/WEYL_TOMOGRAPHIC_COMPRESSION_V1_2026-12-18/REPORT.md).
