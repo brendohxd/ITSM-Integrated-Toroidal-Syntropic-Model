@@ -6708,3 +6708,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch DESI DR1 joint covariance control (26 December 2026)
 
 [Owner](../Gates/COS-001/DESI_DR1_JOINT_COVARIANCE_V1_2026-12-18/REPORT.md). Reuse the released same-bin covariance and replay within its registered scope. Matching mock and inter-release covariance, physical prediction and any joint fit remain open. Inherit Evidence Watch programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch numerical-relativity ringdown null (26 December 2026)
+
+[Owner](../Gates/COS-001/QUADRATIC_GR_RINGDOWN_NR_NULL_V2_2026-12-26/REPORT.md). One GR binary, two resolutions and white complex noise support a bounded false-alarm result. The full calibrated transition, independent binaries, detector noise and ITSM waveform remain open. Inherit programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.

@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Numerical-relativity ringdown null — 26 December 2026
+
+- **A12.7 · Quadratic GR ringdown** — Used the full numerical (4,4) GR waveform of SXS:BBH:4434 at two resolutions and calibrated a shared 1% threshold across four starts. Stationary subtraction lowers the false-alarm rate, but the 20 M start remains sensitive to residual GR structure. [Report](Theory/Gates/COS-001/QUADRATIC_GR_RINGDOWN_NR_NULL_V2_2026-12-26/REPORT.md)
+
 ## DESI DR1 joint covariance control — 26 December 2026
 
 - **A12.5 · Full-shape–BAO covariance** — Verified all six joint DR1 covariance blocks and ShapeFit products. The Gaussian factorization and independent replay show that discarding the cross block can move an interval either way. Matching mocks and the action-specific fit stay open. [Report](Theory/Gates/COS-001/DESI_DR1_JOINT_COVARIANCE_V1_2026-12-18/REPORT.md)

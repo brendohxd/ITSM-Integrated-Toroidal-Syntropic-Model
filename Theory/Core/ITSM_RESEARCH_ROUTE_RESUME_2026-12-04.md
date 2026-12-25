@@ -255,6 +255,8 @@ with the input checks at Medium. [Evidence and source links](ITSM_EXTERNAL_EVIDE
 
 1. **A12.5 / A11 · Weyl tomography.** The posterior-level control is
    complete and replayed. The full-covariance result is 0.9362 ± 0.0398.
+   The public companion tree checked on 26 December still lacks the SACC
+   observations at revision [5d295f5](https://github.com/NastassiaG/cosmosis_weyl_cmblensing/tree/5d295f54ae53e1bbe961b9f49f8cfc4da91e5e06).
    Full likelihood replay awaits SACC inputs. [Report](../Gates/COS-001/WEYL_TOMOGRAPHIC_COMPRESSION_V1_2026-12-18/REPORT.md)
 
    For full likelihood reproduction, locate the exact tomographic galaxy
@@ -268,7 +270,12 @@ with the input checks at Medium. [Evidence and source links](ITSM_EXTERNAL_EVIDE
    physical Weyl potential and the A11 perturbation and observation map.
 2. **A12.7 · Quadratic GR ringdown.** The first stationary-mode control
    checked the parent-fixed child against two resolutions of SXS:BBH:4434
-   and a masked synthetic residual test. [Report](../Gates/COS-001/QUADRATIC_GR_RINGDOWN_V1_2026-12-18/REPORT.md)
+   and a masked synthetic residual test. The follow-up injects the full
+   numerical (4,4) strain at the opposite resolution and scores a shared
+   threshold. The 20 M start drives excess false alarms after subtraction.
+   [Follow-up](../Gates/COS-001/QUADRATIC_GR_RINGDOWN_NR_NULL_V2_2026-12-26/REPORT.md)
+
+   Initial stationary benchmark: [Report](../Gates/COS-001/QUADRATIC_GR_RINGDOWN_V1_2026-12-18/REPORT.md)
 
    For the full control, locate the exact waveform release
    or the published equations and calibration parameters, plus the
