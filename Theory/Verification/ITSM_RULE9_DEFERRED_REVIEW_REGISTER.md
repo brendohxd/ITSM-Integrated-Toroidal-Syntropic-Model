@@ -6720,3 +6720,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch coupled GR waveform (26 December 2026)
 
 [Owner](../Gates/COS-001/QUADRATIC_GR_RINGDOWN_COUPLED_V4_2026-12-26/REPORT.md). Conditional numerical peak and parent inputs at two resolutions across three additional binaries support the recorded residual comparison. Full calibration split and waveform replication, detector projection and ITSM signal remain open. Inherit programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch ND-GR real-speed prior support (26 December 2026)
+
+[Owner](../Gates/STAT-001/SPARC_NDGR_SUPPORT_V1_2026-12-26/REPORT.md). Prior support over the full SPARC ledger and its normalization effect may be reused within the registered nominal-geometry scope. The published likelihood, production inference, action-derived ITSM prediction and A10 sampling hold remain open. Inherit programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.

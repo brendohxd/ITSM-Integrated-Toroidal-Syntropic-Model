@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## ND-GR SPARC prior support — 26 December 2026
+
+- **A12.1 · Cylindrical ND-GR prior support** — Integrated real-speed support on all 175 SPARC radial grids while preserving the 143-object cohort ledger. Prior normalization explains only part of the sentinel evidence gaps. [Report](Theory/Gates/STAT-001/SPARC_NDGR_SUPPORT_V1_2026-12-26/REPORT.md)
+
 ## Coupled quadratic GR waveform control — 26 December 2026
 
 - **A12.7 · Coupled quadratic GR waveform** — Used the published coupled waveform shape with numerical peak and parent inputs on three additional binaries. The four-start false-alarm rate drops, but a projection audit shows why a low rate can coexist with a large full residual. [Report](Theory/Gates/COS-001/QUADRATIC_GR_RINGDOWN_COUPLED_V4_2026-12-26/REPORT.md)
