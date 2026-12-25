@@ -6716,3 +6716,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch published ringdown activation (26 December 2026)
 
 [Owner](../Gates/COS-001/QUADRATIC_GR_RINGDOWN_ACTIVATION_V3_2026-12-26/REPORT.md). The published activation and parent-phase alignment have been tested on a stationary-linear baseline across four distinct SXS binaries. The full coupled waveform, an independent calibration split, detector response and ITSM waveform remain open. Inherit programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch coupled GR waveform (26 December 2026)
+
+[Owner](../Gates/COS-001/QUADRATIC_GR_RINGDOWN_COUPLED_V4_2026-12-26/REPORT.md). Conditional numerical peak and parent inputs at two resolutions across three additional binaries support the recorded residual comparison. Full calibration split and waveform replication, detector projection and ITSM signal remain open. Inherit programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.

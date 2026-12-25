@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Coupled quadratic GR waveform control — 26 December 2026
+
+- **A12.7 · Coupled quadratic GR waveform** — Used the published coupled waveform shape with numerical peak and parent inputs on three additional binaries. The four-start false-alarm rate drops, but a projection audit shows why a low rate can coexist with a large full residual. [Report](Theory/Gates/COS-001/QUADRATIC_GR_RINGDOWN_COUPLED_V4_2026-12-26/REPORT.md)
+
 ## Published ringdown activation control — 26 December 2026
 
 - **A12.7 · Quadratic GR ringdown activation** — Tested the published phase and sigmoid activation on four SXS binaries at two resolutions. Matching the (2,2) parent phase resolves most direction dependence. Activated false alarms still grossly exceed the nominal threshold in the stationary-linear control. [Report](Theory/Gates/COS-001/QUADRATIC_GR_RINGDOWN_ACTIVATION_V3_2026-12-26/REPORT.md)

@@ -281,8 +281,13 @@ with the input checks at Medium. [Evidence and source links](ITSM_EXTERNAL_EVIDE
    the parent phase across resolutions before attributing discrepancies,
    and use the remnant-mass clock in the sigmoid. [Activation report](../Gates/COS-001/QUADRATIC_GR_RINGDOWN_ACTIVATION_V3_2026-12-26/REPORT.md)
 
-   For the full control, reconstruct the coupled linear and quadratic
-   post-merger model on independent binaries. Verify the parent
+   A conditional coupled reconstruction now uses template-side numerical
+   peak inputs on three additional binaries. Preserve both the complete
+   residual norm and the residual after removing the linear amplitude.
+   [Coupled waveform control](../Gates/COS-001/QUADRATIC_GR_RINGDOWN_COUPLED_V4_2026-12-26/REPORT.md)
+
+   For full reproduction, use the published peak and parent fits and an
+   identified independent calibration split. Verify the parent
    mode and quadratic contribution in the waveform convention before
    staging injections. Freeze the residual statistic, noise model,
    start-time range, waveform uncertainty and simulation split. Compare
