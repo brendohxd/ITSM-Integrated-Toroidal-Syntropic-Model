@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## GRAVITAX massive-neutrino matter control — 26 December 2026
+
+- **A11 · Massive neutrinos and GRAVITAX** — Matched CAMB and GRAVITAX absolute power for two massive-neutrino inputs, then verified that the logarithmic mass response and field-ratio comparisons miss tolerance. The discrepancy persists when the GRAVITAX solve is tightened at five fixed nodes. [Report](Theory/Gates/COS-001/GRAVITAX_MASSIVE_GR_V2_2026-12-26/REPORT.md)
+
 ## Matched dissipative SIDM clocks — 26 December 2026
 
 - **A12.6 · Dissipative SIDM clocks** — Recovered six full trajectories and compared identical Knudsen and density thresholds. The anomalously fast high-strength atomic run is already ahead at Kn=3. The late stop interval is too short to account for the earlier formula discrepancy. [Report](Theory/Gates/STAT-001/SIDM_COOLING_MATCHED_CLOCKS_V2_2026-12-26/REPORT.md)

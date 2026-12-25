@@ -1,0 +1,144 @@
+{
+  "mass_eV": {
+    "0": {
+      "spectra": {
+        "cb": {
+          "absolute_max_fraction": 0.002030603387689345,
+          "response_log_max_difference": 0.0,
+          "camb_refinement_log_max_difference": 0.0005851755840282546,
+          "mass_response_at_k0p2_z0": [
+            0.0,
+            0.0
+          ]
+        },
+        "total": {
+          "absolute_max_fraction": 0.002030603387689789,
+          "response_log_max_difference": 0.0,
+          "camb_refinement_log_max_difference": 0.0005851755840282546,
+          "mass_response_at_k0p2_z0": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "diagnostics": {
+        "H_max_fraction": 2.8664182138982142e-11,
+        "cb_to_total_log_max_difference": 6.661338147750937e-16,
+        "CAMB_cb_to_total_log_max": 0.0,
+        "matched_sigma8_max_fraction": {
+          "cb": 7.798549899817875e-05,
+          "total": 7.798549899840079e-05
+        },
+        "drag_radius_difference_Mpc": -0.0012789165369326838,
+        "actual_omega_m_h2": {
+          "camb": 0.14175000000000001,
+          "gravitax": 0.14175000000000001
+        }
+      },
+      "comparison_criteria_met": true
+    },
+    "0.06": {
+      "spectra": {
+        "cb": {
+          "absolute_max_fraction": 0.007559590522005832,
+          "response_log_max_difference": 0.00607226908856854,
+          "camb_refinement_log_max_difference": 0.000528586692929984,
+          "mass_response_at_k0p2_z0": [
+            -0.023969004338310264,
+            -0.0296748544394621
+          ]
+        },
+        "total": {
+          "absolute_max_fraction": 0.0074242900879338825,
+          "response_log_max_difference": 0.0060416430862653,
+          "camb_refinement_log_max_difference": 0.000499581636978228,
+          "mass_response_at_k0p2_z0": [
+            -0.033067962984915746,
+            -0.03862883181106312
+          ]
+        }
+      },
+      "diagnostics": {
+        "H_max_fraction": 0.0005786023966691811,
+        "cb_to_total_log_max_difference": 0.003070896118573101,
+        "CAMB_cb_to_total_log_max": 0.009151161811228523,
+        "matched_sigma8_max_fraction": {
+          "cb": 0.002736357834855374,
+          "total": 0.0025642766015062657
+        },
+        "drag_radius_difference_Mpc": -0.009886621144261198,
+        "actual_omega_m_h2": {
+          "camb": 0.14175067503100736,
+          "gravitax": 0.14175070783678073
+        }
+      },
+      "comparison_criteria_met": false
+    },
+    "0.15": {
+      "spectra": {
+        "cb": {
+          "absolute_max_fraction": 0.01435682628558077,
+          "response_log_max_difference": 0.013329303274352763,
+          "camb_refinement_log_max_difference": 0.0005083959480691059,
+          "mass_response_at_k0p2_z0": [
+            -0.07133440408309875,
+            -0.08383306359312064
+          ]
+        },
+        "total": {
+          "absolute_max_fraction": 0.013753049506281423,
+          "response_log_max_difference": 0.013108060670947955,
+          "camb_refinement_log_max_difference": 0.000647218312810336,
+          "mass_response_at_k0p2_z0": [
+            -0.09394119295440893,
+            -0.10504621932005569
+          ]
+        }
+      },
+      "diagnostics": {
+        "H_max_fraction": 0.0015354274740684293,
+        "cb_to_total_log_max_difference": 0.007681489701405669,
+        "CAMB_cb_to_total_log_max": 0.02287195981657328,
+        "matched_sigma8_max_fraction": {
+          "cb": 0.005692260943409688,
+          "total": 0.004674394746909116
+        },
+        "drag_radius_difference_Mpc": -0.01482149952812506,
+        "actual_omega_m_h2": {
+          "camb": 0.14175168757751835,
+          "gravitax": 0.1417517007012322
+        }
+      },
+      "comparison_criteria_met": false
+    }
+  },
+  "reference_z": [
+    0.0,
+    1.0,
+    2.0
+  ],
+  "k_Mpc_inverse": [
+    0.005,
+    0.01,
+    0.012210553000675684,
+    0.014909760458230987,
+    0.018205642030260805,
+    0.02223009569218283,
+    0.027144176165949066,
+    0.03314454017339988,
+    0.04047131644703236,
+    0.04941771544836059,
+    0.06034176336545162,
+    0.07368062997280773,
+    0.08996812374061423,
+    0.10985605433061184,
+    0.13414031738490426,
+    0.16379274549558315,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "physics_pass": false,
+  "gate_effect": "NONE",
+  "Rule9": "DEFERRED"
+}
