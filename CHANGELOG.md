@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Matched dissipative SIDM clocks — 26 December 2026
+
+- **A12.6 · Dissipative SIDM clocks** — Recovered six full trajectories and compared identical Knudsen and density thresholds. The anomalously fast high-strength atomic run is already ahead at Kn=3. The late stop interval is too short to account for the earlier formula discrepancy. [Report](Theory/Gates/STAT-001/SIDM_COOLING_MATCHED_CLOCKS_V2_2026-12-26/REPORT.md)
+
 ## ND-GR SPARC prior support — 26 December 2026
 
 - **A12.1 · Cylindrical ND-GR prior support** — Integrated real-speed support on all 175 SPARC radial grids while preserving the 143-object cohort ledger. Prior normalization explains only part of the sentinel evidence gaps. [Report](Theory/Gates/STAT-001/SPARC_NDGR_SUPPORT_V1_2026-12-26/REPORT.md)

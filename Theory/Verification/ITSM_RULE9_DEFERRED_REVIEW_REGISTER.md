@@ -6724,3 +6724,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch ND-GR real-speed prior support (26 December 2026)
 
 [Owner](../Gates/STAT-001/SPARC_NDGR_SUPPORT_V1_2026-12-26/REPORT.md). Prior support over the full SPARC ledger and its normalization effect may be reused within the registered nominal-geometry scope. The published likelihood, production inference, action-derived ITSM prediction and A10 sampling hold remain open. Inherit programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch matched SIDM transport clocks (26 December 2026)
+
+[Owner](../Gates/STAT-001/SIDM_COOLING_MATCHED_CLOCKS_V2_2026-12-26/REPORT.md). The six archived isolated fluid trajectories support reuse of the matched fixed-shell threshold comparisons. The full simulation grid, a causal attribution and an action-derived ITSM loss or redistribution law remain open. Inherit programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
