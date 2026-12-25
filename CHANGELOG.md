@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## Published ringdown activation control — 26 December 2026
+
+- **A12.7 · Quadratic GR ringdown activation** — Tested the published phase and sigmoid activation on four SXS binaries at two resolutions. Matching the (2,2) parent phase resolves most direction dependence. Activated false alarms still grossly exceed the nominal threshold in the stationary-linear control. [Report](Theory/Gates/COS-001/QUADRATIC_GR_RINGDOWN_ACTIVATION_V3_2026-12-26/REPORT.md)
+
 ## Numerical-relativity ringdown null — 26 December 2026
 
 - **A12.7 · Quadratic GR ringdown** — Used the full numerical (4,4) GR waveform of SXS:BBH:4434 at two resolutions and calibrated a shared 1% threshold across four starts. Stationary subtraction lowers the false-alarm rate, but the 20 M start remains sensitive to residual GR structure. [Report](Theory/Gates/COS-001/QUADRATIC_GR_RINGDOWN_NR_NULL_V2_2026-12-26/REPORT.md)

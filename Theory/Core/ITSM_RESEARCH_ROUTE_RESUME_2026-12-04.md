@@ -277,9 +277,12 @@ with the input checks at Medium. [Evidence and source links](ITSM_EXTERNAL_EVIDE
 
    Initial stationary benchmark: [Report](../Gates/COS-001/QUADRATIC_GR_RINGDOWN_V1_2026-12-18/REPORT.md)
 
-   For the full control, locate the exact waveform release
-   or the published equations and calibration parameters, plus the
-   numerical-relativity cases for a matched control. Verify the parent
+   Four binaries now test the published activation in isolation. Register
+   the parent phase across resolutions before attributing discrepancies,
+   and use the remnant-mass clock in the sigmoid. [Activation report](../Gates/COS-001/QUADRATIC_GR_RINGDOWN_ACTIVATION_V3_2026-12-26/REPORT.md)
+
+   For the full control, reconstruct the coupled linear and quadratic
+   post-merger model on independent binaries. Verify the parent
    mode and quadratic contribution in the waveform convention before
    staging injections. Freeze the residual statistic, noise model,
    start-time range, waveform uncertainty and simulation split. Compare
