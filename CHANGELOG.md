@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## DESI DR1 joint covariance control — 26 December 2026
+
+- **A12.5 · Full-shape–BAO covariance** — Verified all six joint DR1 covariance blocks and ShapeFit products. The Gaussian factorization and independent replay show that discarding the cross block can move an interval either way. Matching mocks and the action-specific fit stay open. [Report](Theory/Gates/COS-001/DESI_DR1_JOINT_COVARIANCE_V1_2026-12-18/REPORT.md)
+
 ## BAO phase-diagram control — 18 December 2026
 
 - Added a six-bin acoustic-anchor phase fit and covariance controls. The free slope interval is broader than the published interval, and the original inference remains open. [Report](Theory/Gates/COS-001/BAO_PHASE_DIAGRAM_V1_2026-12-18/REPORT.md).

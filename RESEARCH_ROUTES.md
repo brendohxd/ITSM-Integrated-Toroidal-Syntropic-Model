@@ -1,8 +1,8 @@
 # ITSM research routes
 
-## Latest checkpoint — 18 December 2026
+## Latest checkpoint — 26 December 2026
 
-**Evidence Watch completed the [Weyl posterior control](Theory/Gates/COS-001/WEYL_TOMOGRAPHIC_COMPRESSION_V1_2026-12-18/REPORT.md).** The [execution plan](Theory/Core/ITSM_EVIDENCE_WATCH_EXECUTION_PLAN_2026-12-12.md) and [working handoff](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md) retain the open tasks. The table below summarizes the preceding core and observational checkpoint.
+**Evidence Watch completed the [public DESI DR1 joint covariance control](Theory/Gates/COS-001/DESI_DR1_JOINT_COVARIANCE_V1_2026-12-18/REPORT.md).** The table summarizes the current programme. The [execution plan](Theory/Core/ITSM_EVIDENCE_WATCH_EXECUTION_PLAN_2026-12-12.md) and [working handoff](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md) retain open work.
 
 | Route | What changed | What remains open |
 |---|---|---|
@@ -535,7 +535,7 @@ comparators.
 | A12.4 | DESI void catalogues | Reproduce survey selection, redshift-space treatment and reconstruction in comparable mocks. ITSM inference depends on its structure evolution. |
 | A12.5 · Weyl tomography | 🔴 **High** · Compressed GR control complete | The full eight-bin covariance gives $A_J=0.9362\pm0.0398$. Full likelihood replay awaits SACC inputs, and the ITSM comparison requires the A11 Weyl response. [Report](Theory/Gates/COS-001/WEYL_TOMOGRAPHIC_COMPRESSION_V1_2026-12-18/REPORT.md) |
 | A12.5 · BAO phase diagram | 🟠 **Medium** · Six-bin acoustic-anchor control complete | The free-shape control gives c1=1.489 with a 1.015–1.976 interval. It does not reproduce the published narrow posterior. Original parameter measure and an action-derived ITSM distance and ruler prediction remain open. [Report](Theory/Gates/COS-001/BAO_PHASE_DIAGRAM_V1_2026-12-18/REPORT.md) |
-| A12.5 · Full-shape–BAO covariance | 🟠 **Medium** · Shared-volume likelihood control | Inventory overlap and validate covariance blocks on matching mocks before any joint parameter or evidence comparison. |
+| A12.5 · Full-shape–BAO covariance | 🟠 **Medium** · Public DR1 control complete | All six bins retain substantial cross-covariance. The strongest canonical correlations span 0.581–0.764. Matching mocks, inter-release overlap and physical ITSM predictions remain open. [Report](Theory/Gates/COS-001/DESI_DR1_JOINT_COVARIANCE_V1_2026-12-18/REPORT.md) |
 | A12.6 | Strong-lens slip/curvature, Bullet Cluster, and relaxed-cluster profiles | Require a metric/lensing prediction and shared parameters. Use image-plane comparisons where applicable. |
 | A12.6 · Contrast likelihood | 🔴 **High** · Affine, SIS and [caustic controls](Theory/Gates/STAT-001/STRONG_LENS_CAUSTIC_V1_2026-12-12/REPORT.md) complete. Public Bergamini image likelihood reconciled. | Exact cluster mock replay needs the Lombardi refit inputs. VENUS release products remain pending. Continue independent cluster controls. [RXJ2248 audit](Theory/Gates/STAT-001/STRONG_LENS_RXJ2248_INPUTS_V1_2026-12-12/REPORT.md) |
 | A12.6 · Cluster gravitational redshift | 🔴 **High** · Fixed-shape and free-nuisance paired controls completed | For 5,000 members the tight-null mass is 1.659% above truth, while the paired injection changes it by 0.045%. Null-at-truth likelihood gains also occur on injection-off controls. Original posterior reproduction and a common ITSM metric remain open. [Report](Theory/Gates/STAT-001/GRAGAS_FREE_NUISANCE_V1_2026-12-18/REPORT.md) |
@@ -978,3 +978,7 @@ Entries are grouped by date in chronological order. Each route outcome and its e
 
 - **A12.5 · Weyl tomography** — Recovered the published central amplitudes to the displayed precision from the released posterior compression. The diagonal approximation lowered the uncertainty by 17.3%. Full likelihood and ITSM response remain open. [Report](Theory/Gates/COS-001/WEYL_TOMOGRAPHIC_COMPRESSION_V1_2026-12-18/REPORT.md)
 - **A11 / A12 · Observational queue** — Weyl GR baseline first, quadratic GR ringdown second. Added input checks and acceptance criteria to the [handoff](Theory/Core/ITSM_RESEARCH_ROUTE_RESUME_2026-12-04.md#queued-evidence-watch-controls).
+
+### 26 December 2026
+
+- **A12.5 · Full-shape–BAO covariance** — Verified all six joint DR1 covariance blocks and ShapeFit products. The Gaussian factorization and independent replay show that discarding the cross block can move an interval either way. Matching mocks and the action-specific fit stay open. [Report](Theory/Gates/COS-001/DESI_DR1_JOINT_COVARIANCE_V1_2026-12-18/REPORT.md)
