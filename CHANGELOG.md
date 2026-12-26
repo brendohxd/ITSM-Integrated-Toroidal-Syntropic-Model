@@ -1,5 +1,9 @@
 # ITSM Changelog & Archive History
 
+## GRAVITAX and CAMB release comparison — 26 December 2026
+
+- **A11 · GRAVITAX and CAMB release comparison** — Retested the three flat-GR cosmologies with GRAVITAX 1.1.0 and CAMB 2.0.5. The new pair improves the massless absolute-power check, but all four pairings retain the massive-response discrepancy. [Report](Theory/Gates/COS-001/GRAVITAX_MASSIVE_RELEASE_V3_2026-12-26/REPORT.md)
+
 ## GRAVITAX massive-neutrino matter control — 26 December 2026
 
 - **A11 · Massive neutrinos and GRAVITAX** — Matched CAMB and GRAVITAX absolute power for two massive-neutrino inputs, then verified that the logarithmic mass response and field-ratio comparisons miss tolerance. The discrepancy persists when the GRAVITAX solve is tightened at five fixed nodes. [Report](Theory/Gates/COS-001/GRAVITAX_MASSIVE_GR_V2_2026-12-26/REPORT.md)

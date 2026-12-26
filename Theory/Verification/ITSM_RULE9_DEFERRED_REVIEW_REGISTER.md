@@ -6732,3 +6732,7 @@ The [H4 owner](../Gates/UVIR-003/UVIR003_H4_CONTINUOUS_EXIT_V1_REPORT_2026-12-12
 ## Evidence Watch GRAVITAX massive-neutrino control (26 December 2026)
 
 [Owner](../Gates/COS-001/GRAVITAX_MASSIVE_GR_V2_2026-12-26/REPORT.md). The GR absolute spectra and the recorded response discrepancies are reproducible on the sampled grid. Massive response reconciliation, CMB spectra, physical ITSM closure and survey inference remain open. Inherit programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
+
+## Evidence Watch massive-neutrino solver releases (26 December 2026)
+
+[Owner](../Gates/COS-001/GRAVITAX_MASSIVE_RELEASE_V3_2026-12-26/REPORT.md). The four-pair release comparison and same-environment replay support the scoped response discrepancy. The physical ITSM closure, released-solver reconciliation, CMB and likelihood work remain open. Inherit programme review. Review DEFERRED, physics_pass=false, gate_effect=NONE.
